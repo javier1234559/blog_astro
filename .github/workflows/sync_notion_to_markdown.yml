@@ -1,25 +1,29 @@
 name: Sync Notion to Markdown
 
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
   repository_dispatch:
     types: [notion_publish]
+
+# Only one sync at a time. Newer dispatch cancels an older in-flight run.
+concurrency:
+  group: sync-notion-to-markdown
+  cancel-in-progress: true
 
 jobs:
   fetch_data:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '24.x'
-          
+
       - name: Install dependencies
         run: corepack pnpm install
 
@@ -33,7 +37,23 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          
+
           git add .
-          git commit -m "Sync content from Notion" || echo "No changes to commit"
-          git push
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+
+          git commit -m "Sync content from Notion"
+
+          # If another run pushed first, rebase and retry instead of failing hard
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push rejected, rebasing onto origin/main (attempt $i)"
+            git pull --rebase origin main
+          done
+
+          echo "Failed to push after retries"
+          exit 1

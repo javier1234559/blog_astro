@@ -29,10 +29,10 @@ const socials = [
     href: 'mailto:nhat1234559@example.com'
   },
   {
-    name: 'Youtube',
-    src: '/icons/youtube.svg',
-    alt: 'Youtube Logo',
-    href: 'https://www.youtube.com/@meomotech'
+    name: 'Instagram',
+    src: '/icons/instagram.png',
+    alt: 'Instagram Logo',
+    href: 'https://www.instagram.com/meomotech/'
   }
 ];
 ---
@@ -45,24 +45,41 @@ const socials = [
     share it in blog posts, and use technology to turn the good ideas into
     something of value.
   </p>
-  <div class="flex items-center gap-4">
-    {socials.map((social) => (
-      <a 
-        href={social.href} 
-        class="hover:scale-125 transition-transform duration-200"
-        aria-label={social.name}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <Image 
-          src={social.src} 
-          alt={social.alt} 
-          width={100} 
-          height={100} 
-          class="w-10 h-10"
-        />
-      </a>
-    ))}
+  <div class="flex flex-col gap-8 mt-2">
+    <div class="flex items-center gap-3">
+      {socials.map((social) => (
+        <a 
+          href={social.href} 
+          class="hover:scale-110 transition-transform duration-200"
+          aria-label={social.name}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <Image 
+            src={social.src} 
+            alt={social.alt} 
+            width={64} 
+            height={64} 
+            class="w-8 h-8"
+          />
+        </a>
+      ))}
+    </div>
+    <a
+      href="https://nhatng.waebuns.com/"
+      class="inline-block w-fit rounded-md border border-gray-200 p-1.5 hover:opacity-80 transition-opacity duration-200"
+      aria-label="Open website QR code"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <Image
+        src="/icons/qr-website.svg"
+        alt="QR code for https://nhatng.waebuns.com/"
+        width={96}
+        height={96}
+        class="w-20 h-20"
+      />
+    </a>
   </div>
 </div>
 
