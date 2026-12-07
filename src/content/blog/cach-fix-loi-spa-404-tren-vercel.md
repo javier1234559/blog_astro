@@ -97,5 +97,5 @@ Nghĩa là: bất kỳ request nào đến (dù là `/about`, v.v...)
 đều sẽ được **redirect nội bộ (rewrite)** về `/`, tức là file `index.html`Sau đó, **React Router** sẽ xử lý tiếp phần routing phía client.
 
 
-![image.png](/images/blog/f9074cbed5d0078486d2465ccf9c8dd0.png)
+![image.png](/images/blog/f7a35ee251c8a38a34077349d3883d58.png)
 
