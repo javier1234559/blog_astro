@@ -29,7 +29,7 @@ export const TextRevealTW: React.FC<TextRevealTWProps> = ({
         {words.map((word, index) => (
           <span
             key={`${word}-${index}`}
-            className="inline-block overflow-hidden align-bottom pb-[0.08em] mr-[0.28em] last:mr-0"
+            className="inline-block overflow-hidden align-bottom pt-[0.2em] pb-[0.08em] mr-[0.28em] last:mr-0"
           >
             <span
               className="inline-block whitespace-nowrap animate-title-word [animation-fill-mode:backwards]"

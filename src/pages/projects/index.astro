@@ -20,16 +20,37 @@ type Project = {
 
 const clientProjects: Project[] = [
   {
-    title: 'Cyndi Real Estate',
+    title: 'Há Cảo – Landing Page Học Tiếng Trung',
     description:
-      'Website portfolio cho môi giới bất động sản, tích hợp MLS/IDX giúp khách hàng tìm kiếm bất động sản địa phương một cách trực quan và nhanh chóng.',
-    techStack: ['Next.js', 'MLS/IDX', 'MapBox', 'TypeScript'],
+      'Landing page giới thiệu Há Cảo, thương hiệu học tiếng Trung độc lập tại Việt Nam — lộ trình từ Pinyin đến HSK 1, gói khóa học, tài liệu bổ trợ và FAQ hướng đến chuyển đổi.',
+    liveDemo: 'https://tieng-trung-khong-kho.vercel.app/',
+    techStack: ['HTML', 'CSS', 'JavaScript', 'GSAP'],
   },
   {
-    title: 'Fidelity Anna Bot',
+    title: 'FAS – Website Marketing',
     description:
-      'Chatbot AI tự động trả lời tin nhắn đến từ nhiều kênh với ngữ cảnh thống nhất.',
-    techStack: ['Chatbot', 'n8n', 'HubSpot', 'Twilio', 'Outlook', 'Chatwoot', 'Slack'],
+      'Website marketing responsive cho Funston Advisory Services, chuyển thiết kế Figma thành sản phẩm với Payload CMS để đội ngũ tự cập nhật nội dung.',
+    liveDemo: 'https://fas-landing-page-livid.vercel.app/',
+    techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Payload CMS', 'PostgreSQL'],
+  },
+  {
+    title: 'Amra Law – Soạn thảo di chúc bằng AI',
+    description:
+      'Ứng dụng full-stack hỗ trợ công ty luật tổ chức thông tin khách hàng và chuẩn bị di chúc Hồi giáo qua biểu mẫu có cấu trúc, template động, RAG knowledge base và gửi tài liệu tự động.',
+    techStack: ['Next.js', 'Fastify', 'PostgreSQL', 'OpenAI GPT-4o', 'pgvector', 'Clerk', 'Resend'],
+  },
+  {
+    title: 'Cyndi Realtor – Website cá nhân BĐS',
+    description:
+      'Website cá nhân cho REALTOR® kết hợp hồ sơ nghề nghiệp với tìm kiếm bất động sản tương tác — tìm theo vị trí/địa chỉ, bản đồ Mapbox và dữ liệu MLS Grid.',
+    techStack: ['Next.js', 'MLS Grid', 'Mapbox', 'Cloudflare Storage'],
+  },
+  {
+    title: 'Fidelity Home Group – Chatbot AI & Automation',
+    description:
+      'Tích hợp chatbot AI đa kênh (HubSpot, Outlook, Chatwoot) với knowledge base RAG, điều phối bằng n8n và ngữ cảnh theo từng contact.',
+    liveDemo: 'https://www.fidelityhomegroup.com/',
+    techStack: ['n8n', 'HubSpot', 'Chatwoot', 'Pinecone', 'Supabase', 'OpenAI GPT-4o'],
   },
   {
     title: 'Outreach Automation',
@@ -55,6 +76,18 @@ const internalProjects: Project[] = [
 ];
 
 const sideProjects: Project[] = [
+  {
+    title: '4Strand English – Plugin ChatGPT',
+    description:
+      'Plugin ChatGPT hỗ trợ học tiếng Anh có hệ thống theo Four Strands — kết nối tương tác AI với nhật ký học tập trên Google Sheets, truy xuất lại bài học qua @mention trong ChatGPT.',
+    techStack: ['Next.js', 'Google Sheets', 'Apps Script', 'MCP', 'ChatGPT Plugin'],
+  },
+  {
+    title: 'Notion Blog Template',
+    description:
+      'Template blog cá nhân dùng Notion làm CMS nhẹ — viết trong Notion Database, bấm Publish rồi GitHub Actions đồng bộ và deploy tự động lên Vercel.',
+    techStack: ['Astro', 'GitHub Actions', 'Notion'],
+  },
   {
     title: 'Echo',
     description:
