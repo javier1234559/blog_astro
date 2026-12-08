@@ -27,7 +27,7 @@ Nhưng càng nghĩ mình càng thấy câu hỏi thú vị hơn một chút. N�
 Mình bắt đầu search về chuyện này và tình cờ quay lại với _Nhà Giả Kim_ của Paulo Coelho. Mình từng nghe rất nhiều người nói về cuốn sách, đặc biệt là câu _“When you want something, all the universe conspires in helping you to achieve it.”_ Nhưng lần này mình không đọc nó như một cuốn sách tạo động lực. Mình tò mò xem câu chuyện về một cậu bé chăn cừu đi tìm kho báu thực sự muốn nói điều gì.
 
 
-![image.png](/images/blog/c22eb42e88279d26169b920dd622d759.png)
+![image.png](/images/blog/22a8dcace4a953d80559f1b5a05a466d.png)
 
 
 Và khá bất ngờ, thứ khiến mình nghĩ nhiều nhất sau khi đọc xong lại không phải là kho báu.
@@ -366,7 +366,7 @@ Mình không nghĩ _Nhà Giả Kim_ đang nói rằng cứ có một giấc mơ 
 Nhưng mình nghĩ cuốn sách đang nói về một thứ khác: **đừng để nỗi sợ về một cuộc đời chưa biết khiến mình chọn một cuộc đời đã biết.**
 
 
-Santiago phải rời khỏi đàn cừu để biết thế giới rộng đến đâu. Người bán pha lê có một giấc mơ suốt nhiều năm nhưng chưa bao giờ bước đi. Còn Paulo Coelho, một người đã biết mình muốn trở thành nhà văn từ khi còn trẻ, cũng phải đến năm 40 tuổi mới thực sự bắt đầu viết cuốn sách đầu tiên. Những câu chuyện này không chứng minh rằng cứ bước đi thì mình sẽ thành công, nhưng ít nhất chúng nhắc mình rằng **không bước đi cũng là một lựa chọn - và nó cũng có cái giá của nó.**
+Santiago phải rời khỏi đàn cừu để biết thế giới rộng đến đâu. Người bán pha lê có một giấc mơ suốt nhiều năm nhưng chưa bao giờ bước đi. Còn Paulo Coelho, một người đã biết mình muốn trở thành nhà văn từ khi còn trẻ, cũng phải đến năm 40 tuổi mới thực sự bắt đầu viết cuốn sách đầu tiên. Những câu chuyện này không chứng minh rằng cứ bước đi thì mình sẽ thành công, nhưng ít nhất chúng nhắc mình rằng **không bước đi cũng là một lựa chọn — và nó cũng có cái giá của nó.**
 
 
 Có lẽ mình không cần phải biết kho báu của mình nằm ở đâu.
@@ -400,5 +400,5 @@ Nhưng ít nhất hôm nay, mình biết một điều hơn hôm qua:
 Việc tôi bắt đầu trong năm nay đó là rời khỏi nhà …
 
 
-![image.png](/images/blog/1fc8cb12466e1238cd7b8cb7da94d99a.png)
+![image.png](/images/blog/5fac460c9b21106ec7b247340b74a39e.png)
 

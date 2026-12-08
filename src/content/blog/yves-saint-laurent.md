@@ -2,7 +2,7 @@
 external: false
 draft: false
 title: "Yves Saint Laurent"
-description: "Câu chuyện về Yves Saint Laurent - thiên tài thời trang đứng sau đế chế YSL, tình yêu với Pierre Bergé, những cuộc cách mạng nữ quyền và di sản nghệ thuật được nuôi dưỡng bởi sự lãng mạn."
+description: "Câu chuyện về Yves Saint Laurent – thiên tài thời trang đứng sau đế chế YSL, tình yêu với Pierre Bergé, những cuộc cách mạng nữ quyền và di sản nghệ thuật được nuôi dưỡng bởi sự lãng mạn."
 date: "2026-11-09"
 author: "Javier"
 slug: "yves-saint-laurent"
@@ -39,10 +39,10 @@ Nhưng thế giới bên ngoài không phải lúc nào cũng dịu dàng với 
 Ông từng bị bạn bè bắt nạt vì tính cách khác biệt và sự nhút nhát. Thời trang dần trở thành nơi trú ẩn, nơi ông có thể tự do tưởng tượng và tạo ra một thế giới không bị phán xét.
 
 
-Năm 17 tuổi, Yves chuyển đến Paris để theo đuổi giấc mơ thiết kế. Tài năng của ông nhanh chóng được chú ý, đặc biệt sau khi giành giải tại một cuộc thi thiết kế quốc tế. Những bản phác thảo của chàng trai trẻ lọt vào mắt xanh của Christian Dior - một trong những nhà thiết kế quyền lực nhất nước Pháp lúc bấy giờ.
+Năm 17 tuổi, Yves chuyển đến Paris để theo đuổi giấc mơ thiết kế. Tài năng của ông nhanh chóng được chú ý, đặc biệt sau khi giành giải tại một cuộc thi thiết kế quốc tế. Những bản phác thảo của chàng trai trẻ lọt vào mắt xanh của Christian Dior – một trong những nhà thiết kế quyền lực nhất nước Pháp lúc bấy giờ.
 
 
-![image.png](/images/blog/cdc34c40ddaded0b6f5f9b0433e77ed5.png)
+![image.png](/images/blog/38d4ae4261ed47604f900182500dbf98.png)
 
 
 Và thế là, một cánh cửa lớn đã mở ra.
@@ -66,7 +66,7 @@ Hãy thử tưởng tượng cảm giác của một chàng trai trẻ, vừa b�
 Đó vừa là một vinh dự, vừa là một áp lực khổng lồ.
 
 
-![image.png](/images/blog/1c2b4114a2e43baf84fa131a6198f725.png)
+![image.png](/images/blog/48b17a026dfea891fc98a24b48b4735c.png)
 
 
 Thế nhưng, Yves đã chứng minh rằng tài năng không phải lúc nào cũng phụ thuộc vào tuổi tác. Bộ sưu tập đầu tay Trapeze năm 1958 thành công vang dội, giúp Dior tiếp tục duy trì vị thế và đưa tên tuổi của ông trở thành hiện tượng trong giới thời trang.
@@ -87,7 +87,7 @@ Một chàng trai từng được cả thế giới thời trang tung hô, chỉ
 Có lẽ đây là một trong những nghịch lý đầu tiên trong cuộc đời Yves: người có khả năng tạo ra vẻ đẹp cho hàng triệu người lại không thể tìm thấy sự bình yên cho chính mình.
 
 
-## 3. Pierre Bergé - Người đàn ông đã cùng ông xây dựng một đế chế
+## 3. Pierre Bergé – Người đàn ông đã cùng ông xây dựng một đế chế
 
 
 Trong những ngày tháng khó khăn ấy, Pierre Bergé trở thành một nhân vật đặc biệt trong cuộc đời Yves Saint Laurent.
@@ -105,7 +105,7 @@ Hai con người với những tính cách tưởng chừng trái ngược ấy 
 Năm 1961, với sự hỗ trợ về tài chính và kinh doanh của Pierre Bergé, nhà mốt Yves Saint Laurent chính thức được thành lập.
 
 
-![image.png](/images/blog/ae92ce9f0145c4fea062c03b053a5b80.png)
+![image.png](/images/blog/ceaee420e677c51401b9d354c06bcc6b.png)
 
 
 Đây không đơn thuần là sự ra đời của một thương hiệu thời trang. Nó còn đánh dấu sự khởi đầu của một mối quan hệ cộng sinh đặc biệt: Yves sáng tạo, Pierre xây dựng nền móng để những sáng tạo ấy có thể tồn tại và phát triển.
@@ -120,7 +120,7 @@ Pierre Bergé dường như chính là người như vậy.
 Ông không chỉ hỗ trợ Yves về tài chính mà còn đảm nhận việc điều hành doanh nghiệp, đàm phán và xây dựng chiến lược phát triển thương hiệu.
 
 
-Một trong những quyết định quan trọng nhất của họ là ra mắt Saint Laurent Rive Gauche vào năm 1966 - dòng thời trang may sẵn cao cấp, đưa những thiết kế mang tinh thần haute couture đến gần hơn với cuộc sống thường nhật.
+Một trong những quyết định quan trọng nhất của họ là ra mắt Saint Laurent Rive Gauche vào năm 1966 – dòng thời trang may sẵn cao cấp, đưa những thiết kế mang tinh thần haute couture đến gần hơn với cuộc sống thường nhật.
 
 
 Đó là một bước đi táo bạo. Bởi thời trang cao cấp trước đó chủ yếu phục vụ một nhóm khách hàng giàu có thông qua những bộ trang phục được may đo riêng biệt.
@@ -147,13 +147,13 @@ Thập niên 1960 là một giai đoạn đầy biến động. Phong trào nữ
 Giữa bối cảnh ấy, Yves Saint Laurent đã tạo ra những thiết kế đi trước thời đại.
 
 
-Nổi bật nhất chính là Le Smoking - bộ tuxedo dành cho phụ nữ ra mắt năm 1966.
+Nổi bật nhất chính là Le Smoking – bộ tuxedo dành cho phụ nữ ra mắt năm 1966.
 
 
-**Le Smoking - Khi phụ nữ không còn phải mặc theo những quy tắc do đàn ông đặt ra.**
+**Le Smoking – Khi phụ nữ không còn phải mặc theo những quy tắc do đàn ông đặt ra.**
 
 
-![image.png](/images/blog/0cf3c25d1de07cae3979c534b565d56a.png)
+![image.png](/images/blog/15acb6568c64fb273875b26a28d913d1.png)
 
 
 Vào thời điểm đó, tuxedo vốn là trang phục trang trọng dành riêng cho nam giới. Việc một người phụ nữ xuất hiện trong bộ suit như vậy tại những buổi tiệc sang trọng vẫn bị xem là điều khác thường, thậm chí gây tranh cãi.
@@ -237,10 +237,10 @@ Nhưng câu chuyện về họ không kết thúc ở đó.
 Những thiết kế của Yves vẫn tiếp tục xuất hiện trên các sàn diễn. Le Smoking vẫn là một biểu tượng của thời trang nữ. Tinh thần tự do, táo bạo và không ngại phá vỡ quy chuẩn vẫn là một phần quan trọng trong bản sắc Saint Laurent.
 
 
-Ngày nay, thương hiệu tiếp tục phát triển dưới sự dẫn dắt của những nhà thiết kế mới, trong đó có Anthony Vaccarello - người đảm nhiệm vị trí giám đốc sáng tạo từ năm 2016.
+Ngày nay, thương hiệu tiếp tục phát triển dưới sự dẫn dắt của những nhà thiết kế mới, trong đó có Anthony Vaccarello – người đảm nhiệm vị trí giám đốc sáng tạo từ năm 2016.
 
 
-![image.png](/images/blog/74484cf3a6b81fef724ed34fd3b6866c.png)
+![image.png](/images/blog/6d27273df352b0ce088f7114bcc5dde5.png)
 
 
 Có thể nói, thời trang luôn thay đổi. Những xu hướng từng được xem là đỉnh cao rồi cũng sẽ nhường chỗ cho những điều mới mẻ hơn. Nhưng những ý tưởng thực sự có sức ảnh hưởng lại có khả năng sống lâu hơn chính người tạo ra chúng.
@@ -258,7 +258,7 @@ Một đóa hoa không thể chống lại thời gian. Một con người cũng
 Nhưng những gì ông tạo ra vẫn còn ở đó.
 
 
-![image.png](/images/blog/1c9814c03f4d0299fa44935e8562b8d2.png)
+![image.png](/images/blog/2dd784eb95a849e7ba3d0d2a19b0f382.png)
 
 
 Có Pierre Bergé, người đã cùng ông nuôi dưỡng giấc mơ ấy. Có những người phụ nữ từng khoác lên mình Le Smoking và cảm nhận được sự tự do theo một cách hoàn toàn mới. Có những thế hệ nhà thiết kế tiếp tục tìm thấy cảm hứng từ những di sản mà ông để lại.

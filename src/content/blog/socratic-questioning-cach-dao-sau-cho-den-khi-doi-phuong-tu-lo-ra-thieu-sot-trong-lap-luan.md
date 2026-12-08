@@ -31,7 +31,7 @@ Ban đầu mình vẫn trả lời khá tự tin. Nhưng chỉ cần anh ấy h�
 Sau này mình mới biết cách hỏi như vậy khá giống với một thứ gọi là **Socratic Questioning**.
 
 
-## 1. Socratic Questioning - dùng câu hỏi để đào sâu một suy nghĩ
+## 1. Socratic Questioning — dùng câu hỏi để đào sâu một suy nghĩ
 
 
 Hiểu đơn giản, thay vì trực tiếp nói với một người rằng họ sai hoặc đưa cho họ một câu trả lời khác, Socratic Questioning sử dụng những câu hỏi để tiếp tục đào sâu vào suy nghĩ hiện tại của họ.

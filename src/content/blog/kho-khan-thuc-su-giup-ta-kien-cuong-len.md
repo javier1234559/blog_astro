@@ -25,7 +25,7 @@ Dưới đây là những câu chuyện và lời khuyên **thấm đẫm máu v
 ### **1. Câu chuyện của J.K. Rowling - Tác giả Harry Potter**
 
 - **Khi khó khăn**: Bà từng là mẹ đơn thân, sống bằng trợ cấp xã hội, bị từ chối bản thảo 12 lần.
-- **Khi thành công**: Là tỷ phú, nhưng bà **tự nhủ**: _"Tôi sợ nhất là trở nên xa cách với con người năm ấy - người viết trong căn phòng lạnh, vì đó là lúc tôi dũng cảm nhất."_
+- **Khi thành công**: Là tỷ phú, nhưng bà **tự nhủ**: _"Tôi sợ nhất là trở nên xa cách với con người năm ấy – người viết trong căn phòng lạnh, vì đó là lúc tôi dũng cảm nhất."_
 - **Bài học**: Bà dùng tiền làm từ thiện và luôn nhắc mình: _"Giàu có không được phép xóa đi ký ức về những ngày tôi run rẩy trong siêu thị vì không đủ tiền mua sữa cho con."_
 
 ---

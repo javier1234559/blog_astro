@@ -40,13 +40,13 @@ Có lẽ đây chính là điều mình đang thiếu: không phải thêm một
 Mình không cần vứt bỏ tiêu chuẩn cao, cũng không cần biến mình thành người làm mọi thứ qua loa. Mình chỉ cần ngừng yêu cầu sự chắc chắn như một điều kiện để bắt đầu. Phiên bản đầu tiên có thể xấu, một bài viết có thể chưa hay, một video có thể chẳng ai xem, một project có thể thất bại, thậm chí một ý tưởng từng nghĩ rất hay có thể chẳng có giá trị gì ngoài đời. Nhưng ít nhất lúc đó mình đã có một thứ mà trước đó mình không có: trải nghiệm thật.
 
 
-Có lẽ mình đã dành quá nhiều thời gian sống trong phiên bản tiềm năng của bản thân. Mình biết mình có thể làm rất nhiều thứ, nghĩ ra rất nhiều ý tưởng, học rất nhiều kỹ năng - nhưng "có thể" không tạo ra kết quả. Chỉ có thứ được xây dựng mới tồn tại ngoài đời. Và có lẽ điều đáng thất vọng không phải là mình chưa đủ giỏi, mà là mình nhìn thấy quá nhiều khả năng của bản thân nhưng chưa biến chúng thành hiện thực.
+Có lẽ mình đã dành quá nhiều thời gian sống trong phiên bản tiềm năng của bản thân. Mình biết mình có thể làm rất nhiều thứ, nghĩ ra rất nhiều ý tưởng, học rất nhiều kỹ năng — nhưng "có thể" không tạo ra kết quả. Chỉ có thứ được xây dựng mới tồn tại ngoài đời. Và có lẽ điều đáng thất vọng không phải là mình chưa đủ giỏi, mà là mình nhìn thấy quá nhiều khả năng của bản thân nhưng chưa biến chúng thành hiện thực.
 
 
 ## Đổi câu hỏi
 
 
-Từ giờ mình muốn thử đổi câu hỏi. Thay vì hỏi "Mình nên làm gì?", có lẽ nên hỏi "Mình có thể bắt đầu xây cái gì ngay hôm nay?" - một video, một bài viết, một project, một sản phẩm, bất cứ thứ gì đưa một ý tưởng từ trong đầu ra ngoài thực tế. Mình vẫn có thể suy nghĩ, vẫn có thể nghiên cứu, vẫn giữ tiêu chuẩn của mình, nhưng đến một lúc nào đó phải đóng laptop lại và bắt đầu.
+Từ giờ mình muốn thử đổi câu hỏi. Thay vì hỏi "Mình nên làm gì?", có lẽ nên hỏi "Mình có thể bắt đầu xây cái gì ngay hôm nay?" — một video, một bài viết, một project, một sản phẩm, bất cứ thứ gì đưa một ý tưởng từ trong đầu ra ngoài thực tế. Mình vẫn có thể suy nghĩ, vẫn có thể nghiên cứu, vẫn giữ tiêu chuẩn của mình, nhưng đến một lúc nào đó phải đóng laptop lại và bắt đầu.
 
 
 Vì có những câu hỏi mình sẽ không bao giờ trả lời được nếu cứ đứng yên. Có những con đường chỉ xuất hiện sau khi mình bước đi. Và có những phiên bản tốt hơn của bản thân chỉ được tạo ra sau rất nhiều lần làm, sai, sửa, và làm lại.

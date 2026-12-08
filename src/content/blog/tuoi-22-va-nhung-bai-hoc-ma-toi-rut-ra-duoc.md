@@ -13,7 +13,7 @@ categories:
 readingTime: "5 min read"
 ---
 
-22 tuổi - một con số vừa chạm ngưỡng trưởng thành, vừa còn nhiều ngây ngô. Tôi hay nghĩ rằng, tuổi 22 giống như đang đứng giữa ngã ba đường: phía sau là những gì mình đã thử, đã thất bại, đã hối tiếc; phía trước là một khoảng rộng thênh thang đầy cơ hội và cả sự mơ hồ. Chính trong hành trình đó, tôi đã đúc kết cho mình những bài học nho nhỏ - những mảnh ghép giúp tôi sống có định hướng và bình thản hơn với cuộc đời.
+22 tuổi – một con số vừa chạm ngưỡng trưởng thành, vừa còn nhiều ngây ngô. Tôi hay nghĩ rằng, tuổi 22 giống như đang đứng giữa ngã ba đường: phía sau là những gì mình đã thử, đã thất bại, đã hối tiếc; phía trước là một khoảng rộng thênh thang đầy cơ hội và cả sự mơ hồ. Chính trong hành trình đó, tôi đã đúc kết cho mình những bài học nho nhỏ – những mảnh ghép giúp tôi sống có định hướng và bình thản hơn với cuộc đời.
 
 
 ## **1. Chấp nhận và đối mặt với kết quả**
@@ -26,7 +26,7 @@ Trong triết học Khắc kỉ, điều gì đã xảy ra thì không thể tha
 ## **2. Mục tiêu cuộc sống**
 
 
-Ikigai - lý do để sống - dạy tôi rằng: ý nghĩa đến từ giao điểm giữa cái mình yêu thích, cái mình giỏi, cái thế giới cần và cái nuôi sống mình.
+Ikigai – lý do để sống – dạy tôi rằng: ý nghĩa đến từ giao điểm giữa cái mình yêu thích, cái mình giỏi, cái thế giới cần và cái nuôi sống mình.
 
 - Nếu may mắn tìm thấy “Ikigai”, công việc sẽ không còn là gánh nặng mà trở thành hành trình.
 - Nhưng cũng đừng ngần ngại thay đổi, bởi con người ta trưởng thành qua từng giai đoạn, và “Ikigai” cũng có thể thay đổi cùng ta.

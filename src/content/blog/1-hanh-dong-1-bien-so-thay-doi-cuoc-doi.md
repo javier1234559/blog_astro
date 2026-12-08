@@ -1,7 +1,7 @@
 ---
 external: false
 draft: false
-title: "1% Hành Động - 1 Biến Số Thay Đổi Cuộc Đời"
+title: "1% Hành Động – 1 Biến Số Thay Đổi Cuộc Đời"
 description: "\nCó lẽ ai rồi cũng đến giai đoạn bắt đầu tự hỏi:\n“Mình đang đi đúng hướng không?”\nKhi cuộc sống không còn quá tệ, nhưng cũng chẳng đủ khiến mình thấy an yên , chúng ta nên làm gì để luôn phát triển ?"
 date: "2025-10-15"
 author: "Javier"
@@ -25,16 +25,16 @@ Khi cuộc sống không còn quá tệ, nhưng cũng chẳng đủ khiến mìn
 Trước đây, mình từng nghĩ chỉ cần có công việc, có chút ổn định là đủ.
 
 
-Nhưng rồi, khi đã có, một cảm giác khác xuất hiện - sợ mất.
+Nhưng rồi, khi đã có, một cảm giác khác xuất hiện – sợ mất.
 
 
 Người ta thường rơi vào hai kiểu đau khổ:
 
 
-Khi chưa có gì - vì thiếu.
+Khi chưa có gì – vì thiếu.
 
 
-Khi có chút gì rồi - vì sợ mất.
+Khi có chút gì rồi – vì sợ mất.
 
 
 ## **1. Ảo tưởng kiểm soát**
@@ -49,7 +49,7 @@ Ta muốn giữ, muốn biết trước, muốn chắc chắn.
 Nhưng đời vốn không chắc chắn.
 
 
-Nó như dòng nước - càng nắm chặt, càng trôi nhanh.
+Nó như dòng nước – càng nắm chặt, càng trôi nhanh.
 
 
 Mình từng cố tính toán, chuẩn bị cho mọi tình huống,
@@ -62,7 +62,7 @@ Cho đến khi mình hiểu, _bình tĩnh không đến từ việc biết trư�
 mà từ việc chấp nhận rằng có những thứ mình không thể biết._
 
 
-Từ “kiểm soát” sang “hiểu và hợp tác với dòng chảy” - đó là một chuyển mình nhỏ,
+Từ “kiểm soát” sang “hiểu và hợp tác với dòng chảy” – đó là một chuyển mình nhỏ,
 
 
 nhưng thay đổi gần như tất cả.
@@ -74,7 +74,7 @@ Cũ: “Mọi thứ phải theo ý mình.”
 Mới: “Mọi thứ đang dạy mình điều gì đó.”
 
 
-Khi mình dừng cố kiểm soát, cuộc đời không còn là kẻ thù - nó trở thành người thầy.
+Khi mình dừng cố kiểm soát, cuộc đời không còn là kẻ thù – nó trở thành người thầy.
 
 
 ## **2. Điều mình thật sự cần**
@@ -104,16 +104,16 @@ Khi thấy rõ điều đó, mình bớt chạy, bớt cố, bớt so sánh.
 Mình bắt đầu học cách “sống cùng thiếu sót của mình” thay vì cố che chúng.
 
 
-Vì thật ra, những khoảng trống đó - chính là không gian để mình lớn lên.
+Vì thật ra, những khoảng trống đó – chính là không gian để mình lớn lên.
 
 
-## **3. 1% hành động - biến số của cuộc đời**
+## **3. 1% hành động – biến số của cuộc đời**
 
 
 Có một điều nhỏ mình học được:
 
 
-Mỗi khi dám làm điều gì đó khác đi - dù chỉ 1% -
+Mỗi khi dám làm điều gì đó khác đi – dù chỉ 1% –
 
 
 là mình đang tạo ra **một biến số mới cho cuộc đời.**
@@ -134,7 +134,7 @@ một buổi sáng dậy sớm hơn thường lệ.
 Không ai biết điều gì sẽ đến,
 
 
-nhưng cảm giác sống động đó - nó khiến mình biết rằng **mình đang tiến, không đứng yên.**
+nhưng cảm giác sống động đó – nó khiến mình biết rằng **mình đang tiến, không đứng yên.**
 
 
 1% hành động là cách mình nói với vũ trụ rằng:
@@ -143,7 +143,7 @@ nhưng cảm giác sống động đó - nó khiến mình biết rằng **mình
 “Dù nhỏ thôi, nhưng mình vẫn còn muốn sống tốt hơn hôm qua.”
 
 
-![image.png](/images/blog/b4da6a82f19287f07cdaf259a98df82f.png)
+![image.png](/images/blog/eeefdf86e51df06898eddd99df1ecf4c.png)
 
 
 ## **4. Bình tĩnh trước khi bão đến**
@@ -161,7 +161,7 @@ Khi chuyện buồn đến, thay vì nói “Mình yếu quá”,
 mình nói “Mình đang người.”
 
 
-Chỉ một chữ “đang” - đã đủ để biến yếu đuối thành một phần tự nhiên của hành trình.
+Chỉ một chữ “đang” – đã đủ để biến yếu đuối thành một phần tự nhiên của hành trình.
 
 
 Không phải mọi cơn bão đều đến để phá hủy;

@@ -33,7 +33,7 @@ Thay vì chỉ xoay quanh những câu chuyện tình yêu hay các mối quan h
 Vô tình, mình bắt đầu tìm hiểu ý nghĩa của ba bài hát mà mình yêu thích nhất. Và điều thú vị là mỗi bài lại mang đến một góc nhìn rất riêng về cuộc sống.
 
 
-## Ba bài hát - Ba câu hỏi về cuộc sống
+## Ba bài hát – Ba câu hỏi về cuộc sống
 
 
 | Bài hát             | Câu hỏi lớn                                               |
@@ -46,7 +46,7 @@ Vô tình, mình bắt đầu tìm hiểu ý nghĩa của ba bài hát mà mình
 Thoạt nhìn, đây chỉ là ba bài hát với ba giai điệu khác nhau. Nhưng khi tìm hiểu sâu hơn, mình nhận ra mỗi bài đều chứa đựng một câu chuyện đáng suy ngẫm.
 
 
-## Blood Sweat & Tears - Trưởng thành là hành trình đánh đổi
+## Blood Sweat & Tears – Trưởng thành là hành trình đánh đổi
 
 
 _Album: WINGS (2016)_
@@ -76,7 +76,7 @@ Có một câu nói rất nổi tiếng trong cuốn sách:
 "Con chim đấu tranh để thoát ra khỏi quả trứng. Quả trứng là thế giới. Ai muốn được sinh ra trước tiên phải phá hủy một thế giới."
 
 
-![image.png](/images/blog/ae5af2773c103ad13477276acf85238f.png)
+![image.png](/images/blog/b2dab09e3faffe7e942a162717b38456.png)
 
 
 Mình khá thích cách diễn giải này.
@@ -115,7 +115,7 @@ Có thể Demian vốn là người dẫn đường giúp Sinclair tìm thấy c
 Bởi những điều Demian từng dạy đã trở thành một phần trong chính con người cậu.
 
 
-![image.png](/images/blog/9a2057637221e8efb1ec20181f5449a9.png)
+![image.png](/images/blog/c8692ec02ba9e0d661fbd63de6f04a4a.png)
 
 
 Và khi liên hệ với MV Blood Sweat & Tears, mình càng thấy thú vị hơn.
@@ -124,10 +124,10 @@ Và khi liên hệ với MV Blood Sweat & Tears, mình càng thấy thú vị h�
 Có một chi tiết tìm được trong các bài phân tích của fan: ở đầu MV, RM xuất hiện đọc sách cho Jungkook. 
 
 
-![image.png](/images/blog/3cbe8e5bc68e425d7286abb3d79a9008.png)
+![image.png](/images/blog/9a5cdb5dadd8891af16ded9f346c815c.png)
 
 
-Một số người cho rằng hình ảnh này tượng trưng cho mối quan hệ giữa Demian và Sinclair trong tiểu thuyết - một người đóng vai trò dẫn đường, người còn lại đang trên hành trình khám phá bản thân.
+Một số người cho rằng hình ảnh này tượng trưng cho mối quan hệ giữa Demian và Sinclair trong tiểu thuyết – một người đóng vai trò dẫn đường, người còn lại đang trên hành trình khám phá bản thân.
 
 
 Jungkook cũng xuất hiện trong những hình ảnh gợi liên tưởng đến Icarus, chàng trai trong thần thoại Hy Lạp sở hữu đôi cánh bằng sáp nhưng cuối cùng lại rơi xuống biển vì bay quá gần mặt trời.
@@ -142,7 +142,7 @@ Mình thấy những chi tiết này khá thú vị khi đặt cạnh câu chuy�
 Tất nhiên, đây là những cách diễn giải mang tính biểu tượng của fan, chứ không phải toàn bộ đều là phân vai chính thức được BTS xác nhận.
 
 
-## Pied Piper - Đừng để sự mê hoặc khiến bạn quên mất cuộc sống
+## Pied Piper – Đừng để sự mê hoặc khiến bạn quên mất cuộc sống
 
 
 _Album: Love Yourself 承 'Her' (2017)_
@@ -160,7 +160,7 @@ Trong câu chuyện, người thổi sáo sử dụng tiếng sáo ma thuật đ
 BTS đã mượn hình ảnh này để ví mình như người thổi sáo, còn người hâm mộ là những người bị âm nhạc và hình ảnh của họ mê hoặc.
 
 
-![image.png](/images/blog/fa77e2613b01d30aae1726eab211477c.png)
+![image.png](/images/blog/6263cc1de76d47f4402a4bf82ca8e508.png)
 
 
 Nhưng điều thú vị nằm ở thông điệp phía sau.
@@ -190,7 +190,7 @@ Yêu thích một điều gì đó không sai.
 Nhưng nếu nó khiến mình quên đi cuộc sống của chính mình thì có lẽ đã đến lúc cần nhìn lại.
 
 
-## Make It Right - Giá trị của những người đồng hành
+## Make It Right – Giá trị của những người đồng hành
 
 
 _Album: Map of the Soul: Persona (2019)_
@@ -211,7 +211,7 @@ MV kể về một chàng trai cô độc, trên hành trình của mình, cậu
 Sau đó, chàng trai tiếp tục hành trình và phải đối mặt với một con rồng. Cậu chiến đấu, vượt qua nỗi sợ và cuối cùng đánh bại nó. Đến cuối câu chuyện, những giọt nước mắt của chàng trai rơi xuống chiếc áo choàng, khiến cô gái xuất hiện trở lại.
 
 
-![image.png](/images/blog/8366fea35095e26d28f360ef1ba73459.png)
+![image.png](/images/blog/396cf872bbfd568076b22f7f680f4cd7.png)
 
 
 Nếu nhìn theo cách diễn giải phổ biến của người hâm mộ, chàng trai đại diện cho BTS, còn cô gái tượng trưng cho ARMY. Cô gái không trực tiếp chiến đấu thay chàng trai, nhưng luôn ở đó, trở thành nguồn sức mạnh giúp cậu có thể tiếp tục bước đi.

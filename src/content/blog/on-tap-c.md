@@ -253,7 +253,7 @@ a->speak();  // In ra "Woof" nhờ đa hình
 # Data structure
 
 
- 1. STACK (Ngăn xếp - LIFO)
+ 1. STACK (Ngăn xếp – LIFO)
 
 
 ```c++
@@ -271,7 +271,7 @@ st.size();       // số phần tử
 ---
 
 
-2. QUEUE (Hàng đợi - FIFO)
+2. QUEUE (Hàng đợi – FIFO)
 
 
 ```c++
@@ -289,7 +289,7 @@ q.empty();       // true nếu rỗng
 ---
 
 
-3. PRIORITY_QUEUE (Hàng đợi ưu tiên - Max Heap mặc định)
+3. PRIORITY_QUEUE (Hàng đợi ưu tiên – Max Heap mặc định)
 
 
 ```c++
@@ -308,7 +308,7 @@ priority_queue<int, vector<int>, greater<int>> minpq;
 ---
 
 
-4. DEQUE (Double Ended Queue - thêm/xoá 2 đầu)
+4. DEQUE (Double Ended Queue – thêm/xoá 2 đầu)
 
 
 ```c++
@@ -325,7 +325,7 @@ dq[0];           // truy cập ngẫu nhiên
 ---
 
 
-5. SET / MULTISET (Tập hợp - tự sắp xếp, không trùng / có trùng)
+5. SET / MULTISET (Tập hợp – tự sắp xếp, không trùng / có trùng)
 
 
 ```c++
@@ -372,7 +372,7 @@ for (auto [k, v] : mp) cout << k << ":" << v << "\n";
 
 ```c++
 #include <unordered_map>
-unordered_map<string, int> ump; // Hash map - truy cập trung bình O(1)
+unordered_map<string, int> ump; // Hash map – truy cập trung bình O(1)
 
 ump["test"] = 1;
 ump.find("test"); // nhanh hơn map nếu không cần sắp xếp
@@ -382,7 +382,7 @@ ump.find("test"); // nhanh hơn map nếu không cần sắp xếp
 ---
 
 
- 8. VECTOR - Như mảng động, linh hoạt
+ 8. VECTOR – Như mảng động, linh hoạt
 
 
 ```c++
@@ -418,7 +418,7 @@ b.flip();      // đảo bit
 ---
 
 
-10. LIST (danh sách liên kết đôi - ít dùng hơn deque)
+10. LIST (danh sách liên kết đôi – ít dùng hơn deque)
 
 
 ```c++

@@ -52,7 +52,7 @@ Bởi yêu thương, suy cho cùng, chính là sự chú ý. Là việc bạn gh
 Nhiều người đàn ông sẽ đọc đến đây và nghĩ: "Như vậy phiền phức quá." Có lẽ đúng. Yêu thương vốn dĩ cần sự nỗ lực. Nhưng điều thú vị là khi bạn thật lòng quan tâm đến một ai đó, những điều ấy không còn là nghĩa vụ. Chúng trở thành thói quen,  giống như việc mẹ bạn luôn nhớ món ăn bạn thích dù bạn chưa kịp nói, giống như việc bố bạn đổ đầy xăng vào xe bạn khi lấy xe đi ra chợ mua đồ. Chúng ta làm chỉ đơn giản vì chúng ta muốn làm .
 
 
-![image.png](/images/blog/4b8e176ccd7e216546ecb6dad31f95aa.png)
+![image.png](/images/blog/0c3e384383720b19ab5c217de4d59dc0.png)
 
 
 ## Nhưng còn đàn ông thì sao?
@@ -75,7 +75,7 @@ Vì vậy sự quan tâm mà đàn ông cần thường không nằm ở những
 Nhiều người đàn ông không nói ra điều mình cần, không phải vì họ không cần, mà vì họ đã quen với việc là người quan tâm chứ không phải người được quan tâm. Và đó cũng là một dạng cô đơn âm thầm trong nhiều mối quan hệ.
 
 
-Một mối quan hệ thật sự khỏe mạnh không phải là nơi chỉ một người học cách để ý, còn người kia chỉ việc được để ý. Đó là nơi cả hai đều nhìn thấy những "chi tiết nhỏ" của nhau - kể cả những chi tiết không dễ thấy như sự mệt mỏi giấu sau một câu "anh ổn mà".
+Một mối quan hệ thật sự khỏe mạnh không phải là nơi chỉ một người học cách để ý, còn người kia chỉ việc được để ý. Đó là nơi cả hai đều nhìn thấy những "chi tiết nhỏ" của nhau — kể cả những chi tiết không dễ thấy như sự mệt mỏi giấu sau một câu "anh ổn mà".
 
 
 Và có một điều tôi nghĩ cần nói thẳng ra: đàn ông không tự nhiên mà biết cách quan tâm. Đây không phải bản năng có sẵn. Rất nhiều người đàn ông phải trải qua vài mối tình, thậm chí vài lần cãi vã, chia tay, mới dần học được điều này. Và cũng đừng mặc định rằng chỉ có con trai mới cần chủ động, phải học, phải trưởng thành trong chuyện quan tâm, họ cũng là con người, cũng có cảm xúc, chỉ là quan niệm xã hội hiện tại luôn định nghĩa đàn ông phải mạnh mẽ. Nên họ thường giấu đi sự yếu đuối, và có xu hướng tự chữa lành một mình.
@@ -87,7 +87,7 @@ Tôi hay nghĩ đến hình ảnh một con sói đầu đàn. Khi bị thương
 Người phụ nữ ở lại thường không hiểu tại sao, và hay tự hỏi hoặc đổ lỗi rằng vì sao anh ấy lại thay đổi. Nhưng đôi khi lý do đơn giản chỉ là: họ đã cho đi rất nhiều rồi. Đến một giai đoạn nào đó, họ cũng rất cần được cảm nhận lại. Nếu người bên cạnh không mang đến đủ sự quan tâm ngược lại, thì sớm muộn gì, mối quan hệ ấy cũng khó mà đi được đường dài.
 
 
-![image.png](/images/blog/6bfd2c6a63a6d95bbfc95dc31192404f.png)
+![image.png](/images/blog/841b747fcdd7b1012e7966bc4d73bc20.png)
 
 
 ## Tình yêu sống trong những điều rất đời thường
@@ -121,7 +121,7 @@ Bây giờ, tường cửa hàng đã phai màu sơn, không còn được như 
 Hai anh chị ấy cho tôi thấy kết quả của một mối quan hệ lâu năm: không hào nhoáng, không còn như những tấm ảnh đẹp thuở ban đầu, nhưng vẫn đủ ấm để giữ nhau lại. Cuộc đời đáng quý nhất có lẽ là có một người luôn hiểu mình. Tôi tin rồi shop đó sẽ được nhiều người biết đến hơn, và họ sẽ lại sơn mới căn nhà ấy, miễn là tình yêu giữa họ vẫn đẹp như bây giờ.
 
 
-![image.png](/images/blog/60db61712de5838329268b4ebc576363.png)
+![image.png](/images/blog/b04f3fa5c2d285b4b32aab2dc781b9b1.png)
 
 
 ## Kết

@@ -53,7 +53,7 @@ Hơn bao giờ hết mình rất muốn sẽ nhận được một cái kết tr
 Tuy nhiên , sản phầm phần mềm ấy mà anh ta hay muốn “tối ưu” ấy sẽ luôn không có hồi kết nó chỉ đơn thuần thay đổi **luật chơi chứ không phá bỏ hệ thống** , các shipper sau khi có được công cụ này sẽ bị đặt thêm giới hạn mới để vượt qua với y như cách mà công nghệ AI hiện nay đang ảnh hưởng đến ngành lập trình và văn phòng vậy . Đây chính là mặt của sự phát triển mà ta phải chấp nhận , liệu phần mềm này của anh có bị đối thủ cạnh tranh không , liệu nó có phải vướng vào các pháp lý khi các con đường được tối ưu hóa ấy thường sẽ không đúng luật một chút vì cái yếu tố gọi là tốc độ giao hàng . Anh ta vẫn đang tiếp tục làm thuê cho công ty phần mềm mới ấy , liệu có chắc rằng công ty này sẽ không thay thế anh ta nếu họ tìm được một người làm được tốt hơn hay không .
 
 
-# "Cố gắng ắt thành công" - Một giấc mơ nguy hiểm:
+# "Cố gắng ắt thành công" – Một giấc mơ nguy hiểm:
 
 
 Câu chuyện của Cao Chí Luỹ dù có hậu nhưng vô tình **tô hồng sự khắc nghiệt của thị trường lao động**. Trên thực tế, không phải ai cũng đủ kỹ năng để tạo ra ứng dụng hay tìm lại công việc ổn định. Bộ phim quên mất những người **không có đặc quyền tri thức** như anh.
@@ -62,7 +62,7 @@ Câu chuyện của Cao Chí Luỹ dù có hậu nhưng vô tình **tô hồng 
 Một trong những bình luận mà mình đã gặp được trên reddit .
 
 
-![image.png](/images/blog/89e466b8c66e1f9811897b0ea2c02229.png)
+![image.png](/images/blog/ecdfcb609eaec2862708cdcc2a89be65.png)
 
 
 Anh bạn này chỉ ra được một số góc nhìn rằng kết phim vẫn đang cố thỏa mãn khát khao được thành công của chúng ta . Cứ cố gắng rồi sẽ tới cái kết có hậu . Nhưng liệu cuộc đời này có dễ dàng như vậy ? 
@@ -93,8 +93,8 @@ Chúng ta sẽ không thể thay đổi được nhiều điều nếu chỉ là
 Vấn đề của Cao Chí Luỹ không thể giải quyết bằng nỗ lực cá nhân hay kết thúc có hậu giản đơn. Nó đòi hỏi **sự thay đổi từ gốc rễ**: phá bỏ định kiến văn hóa, cải cách hệ thống giáo dục, xây dựng mô hình kinh tế công bằng, và quan trọng nhất là **nuôi dưỡng tinh thần đoàn kết**.
 
 
-Như nhà xã hội học Zygmunt Bauman từng nói: _"Trong thế giới phiền muộn này, sự tử tế là cuộc cách mạng cuối cùng"_ - có lẽ, tử tế với chính mình và đồng loại mới là chìa khóa thoát khỏi "vực" xã hội.
+Như nhà xã hội học Zygmunt Bauman từng nói: _"Trong thế giới phiền muộn này, sự tử tế là cuộc cách mạng cuối cùng"_ — có lẽ, tử tế với chính mình và đồng loại mới là chìa khóa thoát khỏi "vực" xã hội.
 
 
-Một cái kết có thể sẽ tốt hơn, Cao Chí Luỹ tự mình tạo app để "sống sót", nhưng điều này duy trì tư duy **cạnh tranh đơn lẻ**. Trong khi đó, nếu các shipper hợp tác để **đàm phán tập thể** với công ty, họ có thể đòi hỏi mức lương công bằng hơn hoặc thành lập **các hiệp hội lao động tự quản**, nơi người lao động cùng nhau đấu tranh cho quyền lợi thay vì chạy đua leo thang cá nhân. Như lời nhân vật chính: _"Khi ở đáy vực, cách duy nhất là bò lên"_ - nhưng sẽ tốt hơn nếu xã hội không để ai rơi xuống vực ngay từ đầu.
+Một cái kết có thể sẽ tốt hơn, Cao Chí Luỹ tự mình tạo app để "sống sót", nhưng điều này duy trì tư duy **cạnh tranh đơn lẻ**. Trong khi đó, nếu các shipper hợp tác để **đàm phán tập thể** với công ty, họ có thể đòi hỏi mức lương công bằng hơn hoặc thành lập **các hiệp hội lao động tự quản**, nơi người lao động cùng nhau đấu tranh cho quyền lợi thay vì chạy đua leo thang cá nhân. Như lời nhân vật chính: _"Khi ở đáy vực, cách duy nhất là bò lên"_ – nhưng sẽ tốt hơn nếu xã hội không để ai rơi xuống vực ngay từ đầu.
 

@@ -15,13 +15,13 @@ categories:
 readingTime: "11 min read"
 ---
 
-Từ giả thuyết Sapir-Whorf mà mình đã liên tưởng đến cách sử dụng AI, mình nhận ra một vấn đề: chúng ta thường hình dung nhiều hơn những gì mình có thể diễn đạt. Và để AI hiểu đúng điều mình muốn, trước hết mình cần học cách suy nghĩ và giao tiếp rõ ràng hơn.
+Từ giả thuyết Sapir–Whorf mà mình đã liên tưởng đến cách sử dụng AI, mình nhận ra một vấn đề: chúng ta thường hình dung nhiều hơn những gì mình có thể diễn đạt. Và để AI hiểu đúng điều mình muốn, trước hết mình cần học cách suy nghĩ và giao tiếp rõ ràng hơn.
 
 
-## SAPIR-WHORF LÀ GÌ?
+## SAPIR–WHORF LÀ GÌ?
 
 
-Đầu thế kỷ XX, nhà ngôn ngữ học Edward Sapir và Benjamin Lee Whorf nghiên cứu mối quan hệ giữa ngôn ngữ, văn hóa và tư duy. Từ đó, giả thuyết Sapir-Whorf được biết đến rộng rãi.
+Đầu thế kỷ XX, nhà ngôn ngữ học Edward Sapir và Benjamin Lee Whorf nghiên cứu mối quan hệ giữa ngôn ngữ, văn hóa và tư duy. Từ đó, giả thuyết Sapir–Whorf được biết đến rộng rãi.
 
 > “Ngôn ngữ mà chúng ta sử dụng có thể ảnh hưởng đến cách chúng ta suy nghĩ, nhận thức và diễn giải thế giới.”
 
@@ -37,7 +37,7 @@ Chúng ta vẫn có thể cảm nhận được những khác biệt ấy dù ch
 Giả thuyết này cũng truyền cảm hứng cho bộ phim khoa học viễn tưởng nổi tiếng _Arrival_ (2016), kể về nỗ lực giải mã hệ thống chữ viết hình tròn của người ngoài hành tinh,  một nhiệm vụ có thể quyết định liệu nhân loại sẽ tìm được cách giao tiếp hay đẩy thế giới đến bờ vực chiến tranh.
 
 
-![image.png](/images/blog/a1220f34ded3be7f1f8d252b299b33aa.png)
+![image.png](/images/blog/c40d11ad4027c07111f6f00e92ac10fe.png)
 
 
 ## VÀI BÀI HỌC NHỎ TỪ MỘT VIDEO CHIA SẺ VỀ GIẢ THUYẾT NÀY
@@ -111,10 +111,10 @@ Ví dụ, thay vì yêu cầu “làm cho tôi một website đẹp để bán �
 Khi giải thích vấn đề cho chính mình bằng ngôn ngữ dễ hiểu, chúng ta có thể phát hiện những chỗ thiếu logic, loại bỏ thông tin thừa và rút gọn ý tưởng thành thông điệp rõ ràng hơn.
 
 
-Bốn bài học này không phải những nguyên lý được Sapir-Whorf trực tiếp đề xuất, nhưng chúng giúp mình suy ngẫm về cách ngôn ngữ liên hệ với khả năng tư duy và diễn đạt.
+Bốn bài học này không phải những nguyên lý được Sapir–Whorf trực tiếp đề xuất, nhưng chúng giúp mình suy ngẫm về cách ngôn ngữ liên hệ với khả năng tư duy và diễn đạt.
 
 
-![image.png](/images/blog/7333264b58f2156468fff08b083eb20d.png)
+![image.png](/images/blog/e943e6cf128ad35eaf755598a5746033.png)
 
 
 ## KHI AI XUẤT HIỆN, KHOẢNG CÁCH GIỮA Ý TƯỞNG VÀ NGÔN NGỮ TRỞ NÊN RÕ RÀNG HƠN
@@ -191,7 +191,7 @@ Trong thời đại AI, lợi thế không chỉ thuộc về người biết s�
 ## ĐIỀU MÌNH RÚT RA
 
 
-Khi nhìn lại giả thuyết Sapir-Whorf, mình thấy điều đáng suy ngẫm nhất là mối liên hệ giữa những gì mình nghĩ, những gì mình có thể diễn đạt và những gì mình thực sự hiểu.
+Khi nhìn lại giả thuyết Sapir–Whorf, mình thấy điều đáng suy ngẫm nhất là mối liên hệ giữa những gì mình nghĩ, những gì mình có thể diễn đạt và những gì mình thực sự hiểu.
 
 
 Trong giao tiếp, mình cần làm rõ điều muốn truyền đạt trước khi tìm cách nói hay.

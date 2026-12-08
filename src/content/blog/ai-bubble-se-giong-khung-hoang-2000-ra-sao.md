@@ -34,7 +34,7 @@ Rồi năm 2000, bong bóng Dot-com vỡ.
 Vậy điều gì đã xảy ra? Tại sao có những công ty biến mất, trong khi Amazon và Google vẫn tồn tại và phát triển? Và nếu một bong bóng AI thực sự xuất hiện, chúng ta có thể học được gì từ câu chuyện đó?
 
 
-## 1. Dot-com Bubble 2000 - Khi kỳ vọng đi trước thực tế
+## 1. Dot-com Bubble 2000 – Khi kỳ vọng đi trước thực tế
 
 
 Cuối những năm 1990, Internet là một công nghệ mới khiến mọi người vô cùng hào hứng. Họ tin rằng trong tương lai, mọi hoạt động kinh doanh sẽ diễn ra trên Internet.
@@ -69,7 +69,7 @@ Vậy những công ty sống sót sau Dot-com đã làm gì?
 ## 2. Những doanh nghiệp đã vượt qua Dot-com như thế nào?
 
 
-### Amazon - Không thể cứ tăng trưởng bằng mọi giá
+### Amazon – Không thể cứ tăng trưởng bằng mọi giá
 
 
 Cuối những năm 1990, Amazon đang phát triển rất nhanh. Ban đầu chỉ là một website bán sách trực tuyến, sau đó công ty mở rộng sang nhiều loại hàng hóa khác. Amazon đầu tư mạnh vào kho hàng, trung tâm phân phối và hệ thống vận hành để phục vụ lượng khách hàng ngày càng tăng.
@@ -84,7 +84,7 @@ Tháng 1/2001, Amazon cắt giảm khoảng 1.300 nhân viên, tương đương 
 Điều đáng chú ý là doanh thu Amazon vẫn tăng trong năm 2001, nhưng công ty vẫn ghi nhận khoản lỗ lớn. Họ không lập tức trở thành một doanh nghiệp có lợi nhuận ổn định. Thay vào đó, Amazon phải tiếp tục điều chỉnh và xây dựng hoạt động kinh doanh bền vững hơn.
 
 
-![file-7e7c5f1c1dc85506150d0a03ab096e96.png](/images/blog/b429ca831ad3fe4b0c176598e69ca1bb.png)
+![file-7e7c5f1c1dc85506150d0a03ab096e96.png](/images/blog/94724e6adf0597a4b39e9355541c1b2f.png)
 
 
 Sau này, Amazon tiếp tục phát triển Marketplace và xây dựng AWS, trở thành những mảng kinh doanh quan trọng của công ty.
@@ -96,7 +96,7 @@ Câu chuyện Amazon khiến tôi nghĩ đến nhiều startup AI hiện tại. 
 **Tăng trưởng rất quan trọng, nhưng khả năng tồn tại mới cho doanh nghiệp thời gian để phát triển.**
 
 
-### Google - Tìm được cách kiếm tiền từ thứ mọi người thực sự cần
+### Google – Tìm được cách kiếm tiền từ thứ mọi người thực sự cần
 
 
 Google được thành lập năm 1998, ngay trong thời kỳ bong bóng Internet.
@@ -111,7 +111,7 @@ Sản phẩm có giá trị, nhưng làm thế nào để kiếm tiền từ nó
 Năm 2000, Google ra mắt AdWords, cho phép doanh nghiệp trả tiền để quảng cáo xuất hiện bên cạnh kết quả tìm kiếm. Thay vì chỉ tạo ra một công cụ hữu ích, Google tìm được cách kết nối nhu cầu tìm kiếm của người dùng với nhu cầu quảng cáo của doanh nghiệp.
 
 
-![file-811e811ab03cdac603ed8ccedb8dca18.png](/images/blog/275d0812bca37ab97e24e101bac20d7c.png)
+![file-811e811ab03cdac603ed8ccedb8dca18.png](/images/blog/f956e0074a43909b0dcf91922bc5dd36.png)
 
 
 Năm 2001, Google bắt đầu có lợi nhuận và tiếp tục phát triển sau khi bong bóng Dot-com vỡ. Công ty IPO vào năm 2004.
@@ -156,7 +156,7 @@ Tôi nghĩ có thể nhìn tình huống này qua hai nhóm người.
 Họ không nhất thiết phải giàu có. Nhưng họ có một khoản tiền dự phòng, không mang quá nhiều khoản nợ và không đặt toàn bộ tài chính vào một loại tài sản.
 
 
-![image.png](/images/blog/a85ffd61a21c5a7b0516e2e096cd537c.png)
+![image.png](/images/blog/01af631c6abea848e49600118da74f4a.png)
 
 
 Khi mất việc hoặc thu nhập giảm, họ vẫn có thời gian để tìm công việc mới mà không phải lập tức bán tài sản hay vay tiền để trang trải cuộc sống.
@@ -168,7 +168,7 @@ Khi mất việc hoặc thu nhập giảm, họ vẫn có thời gian để tìm
 Hãy tưởng tượng một người vẫn giữ được công việc, có một khoản tiết kiệm và không bị áp lực nợ lớn. Khi thị trường thay đổi, họ có thể dành thời gian học kỹ năng mới, tìm cơ hội việc làm hoặc bắt đầu một công việc kinh doanh nhỏ.
 
 
-![image.png](/images/blog/7d9b41def44b58dbae8a7bebc8be0a3a.png)
+![image.png](/images/blog/bc05b521ca75a728cd42e108e0019272.png)
 
 
 Trong khi một số người buộc phải thu hẹp mọi thứ để tồn tại, người khác vẫn có đủ nguồn lực để thử nghiệm và xây dựng những thứ mới.
@@ -204,7 +204,7 @@ Nhưng thay vì cố đoán chính xác thời điểm, tôi nghĩ có một và
 Đầu tiên là hạn chế nợ và đòn bẩy tài chính. Đừng vay quá nhiều để đầu tư vào một tài sản chỉ vì tin rằng giá sẽ tiếp tục tăng. Khi thu nhập bị gián đoạn, khoản nợ vẫn phải trả.
 
 
-Tiếp theo là có quỹ dự phòng. Một khoản tiền đủ trang trải chi phí thiết yếu trong khoảng 6-12 tháng có thể giúp mình không phải bán tài sản hoặc vay nóng khi gặp biến cố.
+Tiếp theo là có quỹ dự phòng. Một khoản tiền đủ trang trải chi phí thiết yếu trong khoảng 6–12 tháng có thể giúp mình không phải bán tài sản hoặc vay nóng khi gặp biến cố.
 
 
 Ngoài ra, nên kiểm soát chi phí cố định và tránh đặt toàn bộ tiền tiết kiệm vào một loại tài sản duy nhất.
