@@ -3,7 +3,7 @@ import PageLayout from "../layouts/PageLayout.astro";
 import PageMeta from "../components/PageMeta.astro";
 import siteMetadata from "@/content/sideMetaData";
 import { TextRevealTW } from "@/components/feature/TextRevealTW";
-// import MyCVButton from "@/components/feature/MyCVButton";
+import MyCVButton from "@/components/feature/MyCVButton";
 const metaData = {
   title: 'About',
   description: siteMetadata.description
@@ -32,7 +32,9 @@ const metaData = {
         "Learn. Share. Grow."
       </p>
 
-      <!-- <MyCVButton /> -->
+      <div class="pt-2 flex justify-center">
+        <MyCVButton />
+      </div>
     </div>
   </section>
 </PageLayout>

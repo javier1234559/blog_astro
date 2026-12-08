@@ -4,6 +4,10 @@ dist/
 .astro/
 .vercel/
 
+# RenderCV
+cv/.venv/
+cv/rendercv_output/
+
 # dependencies
 node_modules/
 

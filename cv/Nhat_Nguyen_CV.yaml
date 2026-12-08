@@ -1,0 +1,86 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+# Edit this file, then run: pnpm cv
+cv:
+  name: Nguyen Bui Minh Nhat
+  headline: Freelance Product Builder / Full-stack Developer
+  location: Vietnam
+  email: nhat1234559@gmail.com
+  website: https://nhatng.waebuns.com
+  social_networks:
+    - network: LinkedIn
+      username: minh-nhat-nguyen-044535242
+    - network: GitHub
+      username: javier1234559
+  sections:
+    summary:
+      - Solo product builder shipping websites and AI workflows end-to-end - from stakeholder discovery to production. Focused on Next.js products, RAG systems, and automation that saves client time.
+    experience:
+      - company: Freelance
+        position: Product Builder / Full-stack Developer
+        start_date: 2025-06
+        end_date: present
+        location: Remote
+        summary: Sole developer working directly with founders and leads - owned scoping, build, and delivery.
+        highlights:
+          - Shipped marketing sites, AI workflows, CRM automation, and CMS-backed systems.
+    selected_client_work:
+      - name: Amra Law
+        date: 2025
+        summary: AI will-preparation system that turns client intake into reviewed legal documents faster.
+        highlights:
+          - "Next.js, Fastify, GPT-4o, pgvector, Clerk, Resend"
+      - name: Fidelity Home Group
+        date: 2025
+        summary: Multi-channel AI chatbot that answers support messages with shared knowledge and contact context.
+        highlights:
+          - "n8n, HubSpot, Chatwoot, Pinecone, Supabase, OpenAI"
+      - name: Cyndi Realtor
+        date: 2025
+        summary: Personal realtor site that lets visitors search nearby listings and contact the agent.
+        highlights:
+          - "Next.js, MLS Grid, Mapbox, Cloudflare Storage"
+      - name: FAS
+        date: 2025
+        summary: Marketing site from Figma that the team can update without developers via CMS.
+        highlights:
+          - "Next.js, Tailwind CSS, Payload CMS, PostgreSQL"
+      - name: Internal tools
+        date: 2025
+        summary: Company website and lead-analysis app to help sales understand customer pain points faster.
+        highlights:
+          - "Next.js, GSAP, Payload, n8n, Apify, OpenAI"
+    projects:
+      - name: "[4Strand English](https://www.meomotech.com/vi/products)"
+        start_date: 2025
+        end_date: present
+        summary: ChatGPT plugin that keeps English learning notes organized in Google Sheets for easy review.
+        highlights:
+          - "Next.js, Google Sheets, Apps Script, MCP"
+    skills:
+      - label: Frontend
+        details: Next.js, Astro, React, TypeScript, Tailwind CSS, GSAP
+      - label: Backend
+        details: Node.js, Fastify, Nest.js, PostgreSQL, Supabase
+      - label: AI & Automation
+        details: OpenAI, RAG, n8n, HubSpot, Chatwoot, MCP
+      - label: Product delivery
+        details: Payload CMS, Figma-to-code, GitHub Actions, Vercel, Railway
+design:
+  theme: classic
+  colors:
+    name: rgb(15, 23, 42)
+    headline: rgb(51, 65, 85)
+    connections: rgb(51, 65, 85)
+    section_titles: rgb(15, 23, 42)
+    links: rgb(37, 99, 235)
+locale:
+  language: english
+settings:
+  render_command:
+    output_folder: rendercv_output
+    pdf_path: ../public/cv/mycv.pdf
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_png: true
+    dont_generate_typst: false
+  pdf_title: Nhat Nguyen - CV

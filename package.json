@@ -14,7 +14,9 @@
     "preview": "astro preview",
     "astro": "astro",
     "clean": "rm -rf dist",
-    "sync": "node scripts/sync_notion.js"
+    "sync": "node scripts/sync_notion.js",
+    "cv": "node scripts/render_cv.js",
+    "cv:watch": "node scripts/render_cv.js --watch"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.4",
