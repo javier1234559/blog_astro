@@ -57,7 +57,7 @@ Khi quan sát các hành vi trên, tôi thử chia nhu cầu chi tiêu thành 5 
 Người tiêu dùng muốn giữ lại nhiều tiền hơn và tránh những khoản chi không cần thiết.
 
 
-![image.png](/images/blog/ca3e5ebc365e6aef206d3ff2b0af86e9.png)
+![image.png](/images/blog/81857a7bb372d4e86d6072e45e22dc10.png)
 
 
 **Pain points:**
@@ -75,7 +75,7 @@ Người tiêu dùng muốn giữ lại nhiều tiền hơn và tránh những k
 Khi thu nhập trở nên thiếu ổn định, nhu cầu tìm thêm nguồn thu và tăng năng suất trở nên quan trọng.
 
 
-![image.png](/images/blog/8ee8a90cacb4e7df1468ff5fbb418d8e.png)
+![image.png](/images/blog/ff73639277c3a84726fde72eb7cdd07d.png)
 
 
 **Pain points:**
@@ -93,7 +93,7 @@ Khi thu nhập trở nên thiếu ổn định, nhu cầu tìm thêm nguồn thu
 Dù kinh tế khó khăn, con người vẫn muốn vui chơi, giải trí và tự thưởng cho bản thân.
 
 
-![image.png](/images/blog/eb6800733465e40ca78a05f233f82352.png)
+![image.png](/images/blog/c3919a255274fd90657e83e6403fe6c8.png)
 
 
 **Pain points:**
@@ -111,7 +111,7 @@ Dù kinh tế khó khăn, con người vẫn muốn vui chơi, giải trí và t
 Người tiêu dùng muốn giảm thiểu rủi ro và bảo vệ những gì mình đang có.
 
 
-![image.png](/images/blog/d84db7fb42aadd30db67a6980e0d9cce.png)
+![image.png](/images/blog/26596f2fb070ccff3c9b7871f648d10f.png)
 
 
 **Pain points:**
@@ -129,7 +129,7 @@ Người tiêu dùng muốn giảm thiểu rủi ro và bảo vệ những gì m
 Đây là những khoản chi khó có thể loại bỏ hoàn toàn trong cuộc sống.
 
 
-![image.png](/images/blog/26da2708df476129605e7240273ea6a9.png)
+![image.png](/images/blog/a2cdc6f7caf656cdf41efe4875d0ff9b.png)
 
 
 **Pain points:**
