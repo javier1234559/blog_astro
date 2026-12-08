@@ -41,9 +41,9 @@ readingTime: "2 min read"
 - Email: hello@example.com
 
 ### Featured Projects
-- Creative Portfolio — A curated collection of design work.
-- Design System — A scalable UI kit for modern products.
-- Creator Journal — A blog sharing design insights and creative processes.
+- Creative Portfolio - A curated collection of design work.
+- Design System - A scalable UI kit for modern products.
+- Creator Journal - A blog sharing design insights and creative processes.
 
 ### Skills
 - UI/UX Design
@@ -81,6 +81,6 @@ Create a premium, minimalist personal bio landing page using the information abo
 
 ## Result
 
-The page should look modern, elegant, and realistic—as if it were a real personal website ready to deploy on GitHub Pages.
+The page should look modern, elegant, and realistic-as if it were a real personal website ready to deploy on GitHub Pages.
 ```
 

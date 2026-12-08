@@ -366,7 +366,7 @@ Mình không nghĩ _Nhà Giả Kim_ đang nói rằng cứ có một giấc mơ 
 Nhưng mình nghĩ cuốn sách đang nói về một thứ khác: **đừng để nỗi sợ về một cuộc đời chưa biết khiến mình chọn một cuộc đời đã biết.**
 
 
-Santiago phải rời khỏi đàn cừu để biết thế giới rộng đến đâu. Người bán pha lê có một giấc mơ suốt nhiều năm nhưng chưa bao giờ bước đi. Còn Paulo Coelho, một người đã biết mình muốn trở thành nhà văn từ khi còn trẻ, cũng phải đến năm 40 tuổi mới thực sự bắt đầu viết cuốn sách đầu tiên. Những câu chuyện này không chứng minh rằng cứ bước đi thì mình sẽ thành công, nhưng ít nhất chúng nhắc mình rằng **không bước đi cũng là một lựa chọn — và nó cũng có cái giá của nó.**
+Santiago phải rời khỏi đàn cừu để biết thế giới rộng đến đâu. Người bán pha lê có một giấc mơ suốt nhiều năm nhưng chưa bao giờ bước đi. Còn Paulo Coelho, một người đã biết mình muốn trở thành nhà văn từ khi còn trẻ, cũng phải đến năm 40 tuổi mới thực sự bắt đầu viết cuốn sách đầu tiên. Những câu chuyện này không chứng minh rằng cứ bước đi thì mình sẽ thành công, nhưng ít nhất chúng nhắc mình rằng **không bước đi cũng là một lựa chọn - và nó cũng có cái giá của nó.**
 
 
 Có lẽ mình không cần phải biết kho báu của mình nằm ở đâu.

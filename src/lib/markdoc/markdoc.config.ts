@@ -9,7 +9,7 @@ const { nodes, Tag } = Markdoc;
   to configure and use custom syntax to render your own
   components. 
 
-  This is how it works —
+  This is how it works -
   1. It takes a config (this file)
   2. It parses the content (markdown)
   3. It generates a tree-like data structure of content

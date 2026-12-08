@@ -33,7 +33,7 @@ Thay vì chỉ xoay quanh những câu chuyện tình yêu hay các mối quan h
 Vô tình, mình bắt đầu tìm hiểu ý nghĩa của ba bài hát mà mình yêu thích nhất. Và điều thú vị là mỗi bài lại mang đến một góc nhìn rất riêng về cuộc sống.
 
 
-## Ba bài hát – Ba câu hỏi về cuộc sống
+## Ba bài hát - Ba câu hỏi về cuộc sống
 
 
 | Bài hát             | Câu hỏi lớn                                               |
@@ -46,7 +46,7 @@ Vô tình, mình bắt đầu tìm hiểu ý nghĩa của ba bài hát mà mình
 Thoạt nhìn, đây chỉ là ba bài hát với ba giai điệu khác nhau. Nhưng khi tìm hiểu sâu hơn, mình nhận ra mỗi bài đều chứa đựng một câu chuyện đáng suy ngẫm.
 
 
-## Blood Sweat & Tears – Trưởng thành là hành trình đánh đổi
+## Blood Sweat & Tears - Trưởng thành là hành trình đánh đổi
 
 
 _Album: WINGS (2016)_
@@ -127,7 +127,7 @@ Có một chi tiết tìm được trong các bài phân tích của fan: ở đ
 ![image.png](/images/blog/3cbe8e5bc68e425d7286abb3d79a9008.png)
 
 
-Một số người cho rằng hình ảnh này tượng trưng cho mối quan hệ giữa Demian và Sinclair trong tiểu thuyết – một người đóng vai trò dẫn đường, người còn lại đang trên hành trình khám phá bản thân.
+Một số người cho rằng hình ảnh này tượng trưng cho mối quan hệ giữa Demian và Sinclair trong tiểu thuyết - một người đóng vai trò dẫn đường, người còn lại đang trên hành trình khám phá bản thân.
 
 
 Jungkook cũng xuất hiện trong những hình ảnh gợi liên tưởng đến Icarus, chàng trai trong thần thoại Hy Lạp sở hữu đôi cánh bằng sáp nhưng cuối cùng lại rơi xuống biển vì bay quá gần mặt trời.
@@ -142,7 +142,7 @@ Mình thấy những chi tiết này khá thú vị khi đặt cạnh câu chuy�
 Tất nhiên, đây là những cách diễn giải mang tính biểu tượng của fan, chứ không phải toàn bộ đều là phân vai chính thức được BTS xác nhận.
 
 
-## Pied Piper – Đừng để sự mê hoặc khiến bạn quên mất cuộc sống
+## Pied Piper - Đừng để sự mê hoặc khiến bạn quên mất cuộc sống
 
 
 _Album: Love Yourself 承 'Her' (2017)_
@@ -190,7 +190,7 @@ Yêu thích một điều gì đó không sai.
 Nhưng nếu nó khiến mình quên đi cuộc sống của chính mình thì có lẽ đã đến lúc cần nhìn lại.
 
 
-## Make It Right – Giá trị của những người đồng hành
+## Make It Right - Giá trị của những người đồng hành
 
 
 _Album: Map of the Soul: Persona (2019)_

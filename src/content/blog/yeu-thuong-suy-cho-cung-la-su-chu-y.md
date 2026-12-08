@@ -75,7 +75,7 @@ Vì vậy sự quan tâm mà đàn ông cần thường không nằm ở những
 Nhiều người đàn ông không nói ra điều mình cần, không phải vì họ không cần, mà vì họ đã quen với việc là người quan tâm chứ không phải người được quan tâm. Và đó cũng là một dạng cô đơn âm thầm trong nhiều mối quan hệ.
 
 
-Một mối quan hệ thật sự khỏe mạnh không phải là nơi chỉ một người học cách để ý, còn người kia chỉ việc được để ý. Đó là nơi cả hai đều nhìn thấy những "chi tiết nhỏ" của nhau — kể cả những chi tiết không dễ thấy như sự mệt mỏi giấu sau một câu "anh ổn mà".
+Một mối quan hệ thật sự khỏe mạnh không phải là nơi chỉ một người học cách để ý, còn người kia chỉ việc được để ý. Đó là nơi cả hai đều nhìn thấy những "chi tiết nhỏ" của nhau - kể cả những chi tiết không dễ thấy như sự mệt mỏi giấu sau một câu "anh ổn mà".
 
 
 Và có một điều tôi nghĩ cần nói thẳng ra: đàn ông không tự nhiên mà biết cách quan tâm. Đây không phải bản năng có sẵn. Rất nhiều người đàn ông phải trải qua vài mối tình, thậm chí vài lần cãi vã, chia tay, mới dần học được điều này. Và cũng đừng mặc định rằng chỉ có con trai mới cần chủ động, phải học, phải trưởng thành trong chuyện quan tâm, họ cũng là con người, cũng có cảm xúc, chỉ là quan niệm xã hội hiện tại luôn định nghĩa đàn ông phải mạnh mẽ. Nên họ thường giấu đi sự yếu đuối, và có xu hướng tự chữa lành một mình.

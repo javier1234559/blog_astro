@@ -28,7 +28,7 @@ Chỉ toàn chữ. Không nhân vật, không âm nhạc, không có những c�
 Vậy mình bắt đầu tò mò: **Phim và việc đọc đang thay đổi góc nhìn của chúng ta bằng cách nào?**
 
 
-## 1. Phim — cho ta mượn cuộc sống của một người khác
+## 1. Phim - cho ta mượn cuộc sống của một người khác
 
 
 Nếu một người nói với mình: _“Đừng dành cả cuộc đời chỉ để chạy theo công việc.”_ Hmm, nghe cũng hợp lý. Mình có thể gật đầu, nghĩ rằng đây là một lời khuyên hay, và rồi năm phút sau mở laptop tiếp tục làm việc.
@@ -43,7 +43,7 @@ Trong khoảng hai tiếng, mình gần như được mượn cuộc sống củ
 Có lẽ đây là lý do một số bài học trong phim lại ở trong đầu mình lâu đến vậy. Phim không nói với mình rằng một góc nhìn là đúng, nó cho mình nhìn thấy một cuộc đời được xây dựng xung quanh góc nhìn đó. Còn mình tự quan sát.
 
 
-## 2. Đọc — bước vào suy nghĩ của một người khác
+## 2. Đọc - bước vào suy nghĩ của một người khác
 
 
 Việc đọc thì gần như ngược lại. Không có nhân vật để mình theo dõi, một người chỉ đang ngồi đâu đó và dùng chữ để cố giải thích cách họ nhìn một vấn đề. Nghe có vẻ khô khan hơn phim khá nhiều, nhưng đổi lại mình có thể dừng.
@@ -76,7 +76,7 @@ Có lẽ chúng ta thường nhầm giữa **“mình vừa hiểu một ý tư�
 Mình có thể đọc một bài viết về việc trân trọng thời gian với gia đình và hoàn toàn đồng ý với nó, nhưng ngày mai mình vẫn có thể dành mười hai tiếng cho công việc. Vậy rốt cuộc mình đã thực sự thay đổi góc nhìn chưa, hay mình chỉ vừa bị thuyết phục trong vài phút?
 
 
-## 4. Viết — cuộc tranh luận với chính suy nghĩ của mình
+## 4. Viết - cuộc tranh luận với chính suy nghĩ của mình
 
 
 Có lẽ đây là lý do mình thích viết blog. Mình có một thói quen là khi gặp một topic thú vị, mình thường muốn viết lại nó. Không hẳn vì muốn có nhiều người đọc, mình vẫn hay nghĩ những bài blog này giống một nơi lưu lại suy nghĩ cho bản thân trong tương lai hơn. Biết đâu vài năm nữa mình đọc lại và nghĩ: _“Ồ, hồi đó mình từng nghĩ như vậy à?”_
@@ -94,7 +94,7 @@ Có những ý tưởng trước khi viết mình nghĩ bản thân đã hiểu 
 Khá buồn cười. Nhưng có lẽ đó mới là lúc ý tưởng thực sự đi qua suy nghĩ của mình, thay vì chỉ đi ngang qua mắt.
 
 
-## 5. Kết luận — Vậy đọc hay xem phim tốt hơn?
+## 5. Kết luận - Vậy đọc hay xem phim tốt hơn?
 
 
 Ban đầu mình thực sự định viết một bài để so sánh hai thứ này. Điểm mạnh của việc đọc, điểm mạnh của phim, sau đó tìm ra một hoạt động tốt hơn để dành thời gian rảnh cho nó. Một câu trả lời khá gọn gàng.

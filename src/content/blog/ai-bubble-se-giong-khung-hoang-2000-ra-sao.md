@@ -34,7 +34,7 @@ Rồi năm 2000, bong bóng Dot-com vỡ.
 Vậy điều gì đã xảy ra? Tại sao có những công ty biến mất, trong khi Amazon và Google vẫn tồn tại và phát triển? Và nếu một bong bóng AI thực sự xuất hiện, chúng ta có thể học được gì từ câu chuyện đó?
 
 
-## 1. Dot-com Bubble 2000 – Khi kỳ vọng đi trước thực tế
+## 1. Dot-com Bubble 2000 - Khi kỳ vọng đi trước thực tế
 
 
 Cuối những năm 1990, Internet là một công nghệ mới khiến mọi người vô cùng hào hứng. Họ tin rằng trong tương lai, mọi hoạt động kinh doanh sẽ diễn ra trên Internet.
@@ -69,7 +69,7 @@ Vậy những công ty sống sót sau Dot-com đã làm gì?
 ## 2. Những doanh nghiệp đã vượt qua Dot-com như thế nào?
 
 
-### Amazon – Không thể cứ tăng trưởng bằng mọi giá
+### Amazon - Không thể cứ tăng trưởng bằng mọi giá
 
 
 Cuối những năm 1990, Amazon đang phát triển rất nhanh. Ban đầu chỉ là một website bán sách trực tuyến, sau đó công ty mở rộng sang nhiều loại hàng hóa khác. Amazon đầu tư mạnh vào kho hàng, trung tâm phân phối và hệ thống vận hành để phục vụ lượng khách hàng ngày càng tăng.
@@ -96,7 +96,7 @@ Câu chuyện Amazon khiến tôi nghĩ đến nhiều startup AI hiện tại. 
 **Tăng trưởng rất quan trọng, nhưng khả năng tồn tại mới cho doanh nghiệp thời gian để phát triển.**
 
 
-### Google – Tìm được cách kiếm tiền từ thứ mọi người thực sự cần
+### Google - Tìm được cách kiếm tiền từ thứ mọi người thực sự cần
 
 
 Google được thành lập năm 1998, ngay trong thời kỳ bong bóng Internet.
@@ -204,7 +204,7 @@ Nhưng thay vì cố đoán chính xác thời điểm, tôi nghĩ có một và
 Đầu tiên là hạn chế nợ và đòn bẩy tài chính. Đừng vay quá nhiều để đầu tư vào một tài sản chỉ vì tin rằng giá sẽ tiếp tục tăng. Khi thu nhập bị gián đoạn, khoản nợ vẫn phải trả.
 
 
-Tiếp theo là có quỹ dự phòng. Một khoản tiền đủ trang trải chi phí thiết yếu trong khoảng 6–12 tháng có thể giúp mình không phải bán tài sản hoặc vay nóng khi gặp biến cố.
+Tiếp theo là có quỹ dự phòng. Một khoản tiền đủ trang trải chi phí thiết yếu trong khoảng 6-12 tháng có thể giúp mình không phải bán tài sản hoặc vay nóng khi gặp biến cố.
 
 
 Ngoài ra, nên kiểm soát chi phí cố định và tránh đặt toàn bộ tiền tiết kiệm vào một loại tài sản duy nhất.
