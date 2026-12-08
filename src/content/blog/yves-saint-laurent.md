@@ -42,7 +42,7 @@ Nhưng thế giới bên ngoài không phải lúc nào cũng dịu dàng với 
 Năm 17 tuổi, Yves chuyển đến Paris để theo đuổi giấc mơ thiết kế. Tài năng của ông nhanh chóng được chú ý, đặc biệt sau khi giành giải tại một cuộc thi thiết kế quốc tế. Những bản phác thảo của chàng trai trẻ lọt vào mắt xanh của Christian Dior – một trong những nhà thiết kế quyền lực nhất nước Pháp lúc bấy giờ.
 
 
-![image.png](/images/blog/890e2f7208eb91e4edebe96110f9d62a.png)
+![image.png](/images/blog/cdc34c40ddaded0b6f5f9b0433e77ed5.png)
 
 
 Và thế là, một cánh cửa lớn đã mở ra.
@@ -66,7 +66,7 @@ Hãy thử tưởng tượng cảm giác của một chàng trai trẻ, vừa b�
 Đó vừa là một vinh dự, vừa là một áp lực khổng lồ.
 
 
-![image.png](/images/blog/6dde5099545c056d775248a92669fa5d.png)
+![image.png](/images/blog/1c2b4114a2e43baf84fa131a6198f725.png)
 
 
 Thế nhưng, Yves đã chứng minh rằng tài năng không phải lúc nào cũng phụ thuộc vào tuổi tác. Bộ sưu tập đầu tay Trapeze năm 1958 thành công vang dội, giúp Dior tiếp tục duy trì vị thế và đưa tên tuổi của ông trở thành hiện tượng trong giới thời trang.
@@ -105,7 +105,7 @@ Hai con người với những tính cách tưởng chừng trái ngược ấy 
 Năm 1961, với sự hỗ trợ về tài chính và kinh doanh của Pierre Bergé, nhà mốt Yves Saint Laurent chính thức được thành lập.
 
 
-![image.png](/images/blog/e121e94d39e4f83414c32072ab2bb5ac.png)
+![image.png](/images/blog/ae92ce9f0145c4fea062c03b053a5b80.png)
 
 
 Đây không đơn thuần là sự ra đời của một thương hiệu thời trang. Nó còn đánh dấu sự khởi đầu của một mối quan hệ cộng sinh đặc biệt: Yves sáng tạo, Pierre xây dựng nền móng để những sáng tạo ấy có thể tồn tại và phát triển.
@@ -153,7 +153,7 @@ Nổi bật nhất chính là Le Smoking – bộ tuxedo dành cho phụ nữ ra
 **Le Smoking – Khi phụ nữ không còn phải mặc theo những quy tắc do đàn ông đặt ra.**
 
 
-![image.png](/images/blog/dee785cac1926fbdb94d3f01c4d933dc.png)
+![image.png](/images/blog/0cf3c25d1de07cae3979c534b565d56a.png)
 
 
 Vào thời điểm đó, tuxedo vốn là trang phục trang trọng dành riêng cho nam giới. Việc một người phụ nữ xuất hiện trong bộ suit như vậy tại những buổi tiệc sang trọng vẫn bị xem là điều khác thường, thậm chí gây tranh cãi.
@@ -240,7 +240,7 @@ Những thiết kế của Yves vẫn tiếp tục xuất hiện trên các sàn
 Ngày nay, thương hiệu tiếp tục phát triển dưới sự dẫn dắt của những nhà thiết kế mới, trong đó có Anthony Vaccarello – người đảm nhiệm vị trí giám đốc sáng tạo từ năm 2016.
 
 
-![image.png](/images/blog/a1ba40df99e03568ae1f6534b8b13c77.png)
+![image.png](/images/blog/74484cf3a6b81fef724ed34fd3b6866c.png)
 
 
 Có thể nói, thời trang luôn thay đổi. Những xu hướng từng được xem là đỉnh cao rồi cũng sẽ nhường chỗ cho những điều mới mẻ hơn. Nhưng những ý tưởng thực sự có sức ảnh hưởng lại có khả năng sống lâu hơn chính người tạo ra chúng.
@@ -258,7 +258,7 @@ Một đóa hoa không thể chống lại thời gian. Một con người cũng
 Nhưng những gì ông tạo ra vẫn còn ở đó.
 
 
-![image.png](/images/blog/3594af72663936b96623e56522c77060.png)
+![image.png](/images/blog/1c9814c03f4d0299fa44935e8562b8d2.png)
 
 
 Có Pierre Bergé, người đã cùng ông nuôi dưỡng giấc mơ ấy. Có những người phụ nữ từng khoác lên mình Le Smoking và cảm nhận được sự tự do theo một cách hoàn toàn mới. Có những thế hệ nhà thiết kế tiếp tục tìm thấy cảm hứng từ những di sản mà ông để lại.

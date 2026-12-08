@@ -143,7 +143,7 @@ nhưng cảm giác sống động đó – nó khiến mình biết rằng **mì
 “Dù nhỏ thôi, nhưng mình vẫn còn muốn sống tốt hơn hôm qua.”
 
 
-![image.png](/images/blog/810624133a29d9f26bb6c96e04edbf9e.png)
+![image.png](/images/blog/b4da6a82f19287f07cdaf259a98df82f.png)
 
 
 ## **4. Bình tĩnh trước khi bão đến**

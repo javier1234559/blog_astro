@@ -84,7 +84,7 @@ Tháng 1/2001, Amazon cắt giảm khoảng 1.300 nhân viên, tương đương 
 Điều đáng chú ý là doanh thu Amazon vẫn tăng trong năm 2001, nhưng công ty vẫn ghi nhận khoản lỗ lớn. Họ không lập tức trở thành một doanh nghiệp có lợi nhuận ổn định. Thay vào đó, Amazon phải tiếp tục điều chỉnh và xây dựng hoạt động kinh doanh bền vững hơn.
 
 
-![file-7e7c5f1c1dc85506150d0a03ab096e96.png](/images/blog/288ec2e6a8907cdc559a363222178e9f.png)
+![file-7e7c5f1c1dc85506150d0a03ab096e96.png](/images/blog/b429ca831ad3fe4b0c176598e69ca1bb.png)
 
 
 Sau này, Amazon tiếp tục phát triển Marketplace và xây dựng AWS, trở thành những mảng kinh doanh quan trọng của công ty.
@@ -111,7 +111,7 @@ Sản phẩm có giá trị, nhưng làm thế nào để kiếm tiền từ nó
 Năm 2000, Google ra mắt AdWords, cho phép doanh nghiệp trả tiền để quảng cáo xuất hiện bên cạnh kết quả tìm kiếm. Thay vì chỉ tạo ra một công cụ hữu ích, Google tìm được cách kết nối nhu cầu tìm kiếm của người dùng với nhu cầu quảng cáo của doanh nghiệp.
 
 
-![file-811e811ab03cdac603ed8ccedb8dca18.png](/images/blog/b931d9d924180e95471e7508d15693ef.png)
+![file-811e811ab03cdac603ed8ccedb8dca18.png](/images/blog/275d0812bca37ab97e24e101bac20d7c.png)
 
 
 Năm 2001, Google bắt đầu có lợi nhuận và tiếp tục phát triển sau khi bong bóng Dot-com vỡ. Công ty IPO vào năm 2004.
@@ -156,7 +156,7 @@ Tôi nghĩ có thể nhìn tình huống này qua hai nhóm người.
 Họ không nhất thiết phải giàu có. Nhưng họ có một khoản tiền dự phòng, không mang quá nhiều khoản nợ và không đặt toàn bộ tài chính vào một loại tài sản.
 
 
-![image.png](/images/blog/2f4a1448bb3d910cade0c579338a688b.png)
+![image.png](/images/blog/a85ffd61a21c5a7b0516e2e096cd537c.png)
 
 
 Khi mất việc hoặc thu nhập giảm, họ vẫn có thời gian để tìm công việc mới mà không phải lập tức bán tài sản hay vay tiền để trang trải cuộc sống.
@@ -168,7 +168,7 @@ Khi mất việc hoặc thu nhập giảm, họ vẫn có thời gian để tìm
 Hãy tưởng tượng một người vẫn giữ được công việc, có một khoản tiết kiệm và không bị áp lực nợ lớn. Khi thị trường thay đổi, họ có thể dành thời gian học kỹ năng mới, tìm cơ hội việc làm hoặc bắt đầu một công việc kinh doanh nhỏ.
 
 
-![image.png](/images/blog/4bc54faf1c78583f77969374fcd6218c.png)
+![image.png](/images/blog/7d9b41def44b58dbae8a7bebc8be0a3a.png)
 
 
 Trong khi một số người buộc phải thu hẹp mọi thứ để tồn tại, người khác vẫn có đủ nguồn lực để thử nghiệm và xây dựng những thứ mới.
