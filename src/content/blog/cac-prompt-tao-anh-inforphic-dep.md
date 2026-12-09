@@ -21,7 +21,7 @@ readingTime: "7 min read"
 Các dùng rất đơn giản chỉ cần thay đổi nội dung và chọn style vào template sau → mở 1 chat hoàn toàn mới trên gemini chọn tạo ảnh và paste prompt đầy đủ
 
 
-![image.png](/images/blog/8e2ecb5fa97ff5e225099251283690f1.png)
+![image.png](/images/blog/de8b3b256701afbd4f39eb21ec8139ca.png)
 
 
 ```json
@@ -55,7 +55,7 @@ Transform the content above into this style
 # SketchFrame Style
 
 
-![image.png](/images/blog/7a01970832060e7d353294c57501e9a9.png)
+![image.png](/images/blog/594a03b80c0994b0c1e0ee2264d61061.png)
 
 
 ```json
@@ -219,7 +219,7 @@ Tags:
 # Canvas Notes
 
 
-![image.png](/images/blog/3b5adc3ac475e5b6a0f6cf2379ae721a.png)
+![image.png](/images/blog/1cce6f0d6c08cc9fbfb2a6cab03b5477.png)
 
 
 ```json
@@ -375,7 +375,7 @@ Tags:
 # Marker Atlas
 
 
-![image.png](/images/blog/d4e8b50cef948e366ea34861e71973b4.png)
+![image.png](/images/blog/15c5fc474dc43b21d71ad3fbe9a2a687.png)
 
 
 ```json

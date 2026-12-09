@@ -36,7 +36,7 @@ Mình tò mò về những ý tưởng này nên bắt đầu tìm hiểu và bi
 Con mèo Schrödinger là một thí nghiệm tư tưởng trong vật lý lượng tử. Một con mèo được đặt trong chiếc hộp kín cùng một cơ chế có thể khiến nó sống hoặc chết. Thí nghiệm này thường được dùng để minh họa cho khái niệm chồng chập lượng tử, khi một hệ thống được mô tả bằng nhiều trạng thái trước khi được quan sát.
 
 
-![image.png](/images/blog/d2870e800fd470ed259a41453fc16ead.png)
+![image.png](/images/blog/11f0143aaed8e5bb8f203e3ac2bb6cc8.png)
 
 
 Mình thấy hình ảnh này khá thú vị khi liên hệ với cuộc sống. Trước khi đưa ra một quyết định, chúng ta thường đứng trước nhiều khả năng khác nhau. Có những con đường mà mình chưa từng đi, những cơ hội mà mình chưa từng thử, và những phiên bản của bản thân mà mình chưa có cơ hội trở thành.
@@ -72,7 +72,7 @@ Trong cuộc sống, chúng ta thường muốn có một câu trả lời rõ r
 Mình nghĩ đây là một góc nhìn khá hữu ích. Không phải lúc nào cũng cần phải quyết định thật nhanh. Có những lúc, việc tiếp tục học hỏi, thử nghiệm và giữ thêm những cánh cửa mở cũng chính là một quyết định.
 
 
-![image.png](/images/blog/98cff7563fbb2a84b7221350d41dd5f6.png)
+![image.png](/images/blog/0259ff06431a58713acd63d105b37a5d.png)
 
 
 **3. Xác suất và những ngã rẽ cuộc đời**
@@ -87,7 +87,7 @@ Một quyết định tốt không đồng nghĩa với việc chắc chắn s�
 Nếu chỉ đánh giá một lựa chọn dựa trên kết quả cuối cùng, chúng ta rất dễ đưa ra những kết luận sai lầm. Điều cần quan tâm không chỉ là mình đã thắng hay thua, mà còn là quyết định đó được đưa ra dựa trên những thông tin nào, mức độ rủi ro ra sao và liệu nó có hợp lý ở thời điểm ấy hay không.
 
 
-![image.png](/images/blog/9325a381bab8b69dab66a437164123f4.png)
+![image.png](/images/blog/c997871ca7fd522aedd0cb33aa65ea24.png)
 
 
 Điều này khiến mình nghĩ rằng có lẽ nên học cách đánh giá quyết định thay vì chỉ đánh giá kết quả. Bởi nếu một phương pháp tốt nhưng chưa mang lại kết quả ngay lập tức, việc từ bỏ quá sớm có thể khiến mình bỏ lỡ những cơ hội mà chỉ cần kiên trì thêm một chút đã có thể đạt được.
@@ -114,7 +114,7 @@ Mình thấy điều này khá đúng trong việc học và làm bất cứ th�
 Mặc dù không thể kiểm soát mọi yếu tố xảy ra trong cuộc sống, chúng ta vẫn có thể chủ động gia tăng cơ hội gặp được những điều tốt đẹp bằng cách tạo ra nhiều cơ hội hơn, học hỏi, thử nghiệm và kết nối với thế giới xung quanh.
 
 
-![image.png](/images/blog/09722933f172766eda845a77ce329993.png)
+![image.png](/images/blog/43d298a8fd7c6ba0a239bacec53c6288.png)
 
 
 Một người có thể không gặp may trong lần thử đầu tiên, nhưng nếu họ liên tục thử những phương án hợp lý, học từ những sai lầm và không đặt tất cả hy vọng vào một kết quả duy nhất, xác suất tìm được cơ hội phù hợp sẽ dần tăng lên.
@@ -135,7 +135,7 @@ Cuối cùng, vẫn phải có hành động.
 Mình nghĩ đây là phần quan trọng nhất, bởi đôi khi chúng ta đọc rất nhiều sách, học rất nhiều phương pháp và có thể giải thích mọi thứ khá rõ ràng, nhưng cuộc sống lại không thay đổi tương ứng.
 
 
-![image.png](/images/blog/3b4713ce47e441cc1913740eece6a422.png)
+![image.png](/images/blog/854f81ff4fb8ae6fdb6fb6efdd2e0235.png)
 
 
 Một lựa chọn không cần phải hoàn hảo ngay từ đầu. Điều quan trọng có lẽ là bắt đầu, quan sát kết quả, điều chỉnh và tiếp tục. Nếu cứ chờ đến khi hiểu hết mọi thứ mới hành động, có thể chúng ta sẽ chẳng bao giờ thực sự bắt đầu.

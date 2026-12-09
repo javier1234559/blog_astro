@@ -72,13 +72,13 @@ Câu hỏi cần giải quyết là: nên chọn (r) bằng bao nhiêu để (P(
 Công thức xác suất của chiến lược là:
 
 
-![image.png](/images/blog/8516c3a03bf7413abf888d8b67169e94.png)
+![image.png](/images/blog/63300d7d8a725f1fdc98740b797d14fc.png)
 
 
 Công thức trông khá phức tạp, nhưng có thể hiểu đơn giản qua từng phần:
 
 
-![image.png](/images/blog/73ca502820959a30aa6ed461417dbada.png)
+![image.png](/images/blog/2ed4fd20bd26706d770e09cf586a1edd.png)
 
 
 Nói cách khác, công thức này cộng các trường hợp có thể giúp chúng ta chọn đúng người giỏi nhất để tính ra xác suất thành công chung.
@@ -90,7 +90,7 @@ Nói cách khác, công thức này cộng các trường hợp có thể giúp 
 Khi số ứng viên đủ lớn, ta có thể dùng tích phân để xấp xỉ tổng trong công thức. Đây là cách chuyển một phép cộng nhiều số hạng thành một biểu thức gọn hơn.
 
 
-![image.png](/images/blog/430e42495b34af0c0aee855f813e4d2e.png)
+![image.png](/images/blog/f2abe58f7b1665420c5218f5fbec839f.png)
 
 
 Tức là khoảng **36,8%, thường được làm tròn thành 37%**.
