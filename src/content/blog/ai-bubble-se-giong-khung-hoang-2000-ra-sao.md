@@ -3,7 +3,7 @@ external: false
 draft: false
 title: "AI Bubble sẽ giống khủng hoảng 2000 ra sao?"
 description: "Nhìn lại những cuộc khủng hoảng trong quá khứ để chuẩn bị cho những gì có thể xảy ra tiếp theo."
-date: "2026-12-07"
+date: "2026-12-08"
 author: "Javier"
 slug: "ai-bubble-se-giong-khung-hoang-2000-ra-sao"
 status: "Published"
@@ -84,7 +84,7 @@ Tháng 1/2001, Amazon cắt giảm khoảng 1.300 nhân viên, tương đương 
 Điều đáng chú ý là doanh thu Amazon vẫn tăng trong năm 2001, nhưng công ty vẫn ghi nhận khoản lỗ lớn. Họ không lập tức trở thành một doanh nghiệp có lợi nhuận ổn định. Thay vào đó, Amazon phải tiếp tục điều chỉnh và xây dựng hoạt động kinh doanh bền vững hơn.
 
 
-![file-7e7c5f1c1dc85506150d0a03ab096e96.png](/images/blog/de5fb386a5c622b255ea747adca2a531.png)
+![file-7e7c5f1c1dc85506150d0a03ab096e96.png](/images/blog/740887511953e1f90571a13ba3f6d3e6.png)
 
 
 Sau này, Amazon tiếp tục phát triển Marketplace và xây dựng AWS, trở thành những mảng kinh doanh quan trọng của công ty.
@@ -111,7 +111,7 @@ Sản phẩm có giá trị, nhưng làm thế nào để kiếm tiền từ nó
 Năm 2000, Google ra mắt AdWords, cho phép doanh nghiệp trả tiền để quảng cáo xuất hiện bên cạnh kết quả tìm kiếm. Thay vì chỉ tạo ra một công cụ hữu ích, Google tìm được cách kết nối nhu cầu tìm kiếm của người dùng với nhu cầu quảng cáo của doanh nghiệp.
 
 
-![file-811e811ab03cdac603ed8ccedb8dca18.png](/images/blog/72b22f15c87fdeb80a55cb61785bfbb6.png)
+![file-811e811ab03cdac603ed8ccedb8dca18.png](/images/blog/ebc4f4765d05afd9d35afbe71559af9d.png)
 
 
 Năm 2001, Google bắt đầu có lợi nhuận và tiếp tục phát triển sau khi bong bóng Dot-com vỡ. Công ty IPO vào năm 2004.
@@ -156,7 +156,7 @@ Tôi nghĩ có thể nhìn tình huống này qua hai nhóm người.
 Họ không nhất thiết phải giàu có. Nhưng họ có một khoản tiền dự phòng, không mang quá nhiều khoản nợ và không đặt toàn bộ tài chính vào một loại tài sản.
 
 
-![image.png](/images/blog/755d361eafd31dfd3156b419d68a948b.png)
+![image.png](/images/blog/75cb0e7430b2572423a6059dfd2ed5d6.png)
 
 
 Khi mất việc hoặc thu nhập giảm, họ vẫn có thời gian để tìm công việc mới mà không phải lập tức bán tài sản hay vay tiền để trang trải cuộc sống.
@@ -168,7 +168,7 @@ Khi mất việc hoặc thu nhập giảm, họ vẫn có thời gian để tìm
 Hãy tưởng tượng một người vẫn giữ được công việc, có một khoản tiết kiệm và không bị áp lực nợ lớn. Khi thị trường thay đổi, họ có thể dành thời gian học kỹ năng mới, tìm cơ hội việc làm hoặc bắt đầu một công việc kinh doanh nhỏ.
 
 
-![image.png](/images/blog/956f6799741d3bf748649842de6a3dd7.png)
+![image.png](/images/blog/d90002fb72ee0abb5c703c1a98b55bcc.png)
 
 
 Trong khi một số người buộc phải thu hẹp mọi thứ để tồn tại, người khác vẫn có đủ nguồn lực để thử nghiệm và xây dựng những thứ mới.

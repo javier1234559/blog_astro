@@ -3,14 +3,16 @@ external: false
 draft: false
 title: "20 Repo Skill Làm Video Motion Graphics Bằng Code Với Claude Opus 5.5"
 description: "Tìm hiểu về cách tạo Motion Graphic bằng AI"
-date: "2026-12-08"
+date: "2026-12-09"
 author: "Javier"
 slug: "20-repo-skill-lam-video-motion-graphics-bang-code-voi-claude-opus-5-5"
 status: "Published"
 categories:
-  - name: "algorithm"
-    color: "orange"
-  - name: "tool"
+  - name: "it"
+    color: "blue"
+  - name: "ai"
+    color: "red"
+  - name: "prompt"
     color: "purple"
 readingTime: "13 min read"
 ---
