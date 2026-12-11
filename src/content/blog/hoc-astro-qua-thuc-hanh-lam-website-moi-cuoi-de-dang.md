@@ -268,26 +268,26 @@ Ví dụ
 ```
 
 
-![image.png](/images/blog/ad0d84f4b4ab8ca0993dbea7ada555d5.png)
+![image.png](/images/blog/3c951a009849ec1ba123d0a894a7aa58.png)
 
 
 Thì ta sẽ được 
 
 
 
-![image.png](/images/blog/7b4c64dc910555d046307d5ea47f3308.png)
+![image.png](/images/blog/48f0f101d543164272519f50fae0dc95.png)
 
 
 Tuy nhiên với định dạng file `ts/js` thì được dùng để chỉ định endpoint . Thường đây sẽ là nơi định nghĩa các function tương tự như các file được đặt bên trong folder `/api` bên nextjs vậy 
 
 
-![image.png](/images/blog/bb5c8152ccf8c2896e44ccf9e59c5edf.png)
+![image.png](/images/blog/386b011271842fddfb44228a93ae54c8.png)
 
 
 Kết quả 
 
 
-![image.png](/images/blog/c446b2e9ed312db7306754e8bde378d1.png)
+![image.png](/images/blog/f61e0df0cb0946d5e67d42fef91a887a.png)
 
 
 > 💡 Chi tiết có thể xem tại : [https://docs.astro.build/en/basics/astro-pages/](https://docs.astro.build/en/basics/astro-pages/)
@@ -421,13 +421,13 @@ npm create astro@latest -- --template basics
 Sau khi chạy lệnh trên xong ta tiếp tục yes để tải các packages cần thiết
 
 
-![image.png](/images/blog/d33b7463e52daec6912286430dc2965e.png)
+![image.png](/images/blog/a09fcd0e3072e3375fcb11f696466643.png)
 
 
 Mình tổ chức thư mục trông như thế này 
 
 
-![image.png](/images/blog/6f5f0f9623072d45b4b08477d5022a5c.png)
+![image.png](/images/blog/a2b37b36e7b78175cdd910ca1fb342ea.png)
 
 
 Mình chỉ làm một trang duy nhất thôi nên sẽ đặt là `index.astro`
@@ -613,7 +613,7 @@ const ISOString = nextDay.toISOString();
 À có điều thú vị khi phát triển với astro , họ có sẵn một tool bar để check những lỗi tìm ẩn ảnh hưởng đến SEO  của  trang web 
 
 
-![image.png](/images/blog/2e614b5247ab90c96c3c8232b7fc334d.png)
+![image.png](/images/blog/e268e3113a4debbb2c593627a3665f1f.png)
 
 
 Họ cảnh báo mình không nên dùng tại chữ image bên trong alt attribute và nên dùng component `Image` cả astro để tối ưu ảnh 

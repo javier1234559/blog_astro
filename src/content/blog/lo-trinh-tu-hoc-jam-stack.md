@@ -31,7 +31,7 @@ Theo định nghĩa ở trên thì jamstack là một kiến trúc sử dụng 3
 Thuật ngữ này được đặt ra bởi Mathias Biilmann, người đồng sáng lập Netlify.
 
 
-![image.png](/images/blog/b49c20a75177d3f4a9e045587f4546eb.png)
+![image.png](/images/blog/38f2c6ce86be90ce18060c3935787574.png)
 
 
 # Điểm qua sự khác biệt của nó so với kiến trúc truyền thống
@@ -66,7 +66,7 @@ Ok hãy cùng nhìn lại xem sự khác biệt của nó so với kiến trúc 
 | **Chi phí vận hành**  | Cao (máy chủ mạnh, bảo trì phức tạp) | Thấp hơn (chỉ cần hosting CDN)          |
 
 
-![image.png](/images/blog/3004af1d09c724fab2782a89824f2126.png)
+![image.png](/images/blog/82fd193dfff9a1f576a222d386965e63.png)
 
 
 # Những lợi ích khi sử dụng Jamstack

@@ -85,7 +85,7 @@ Và rồi mình phát hiện ra rằng ngoài Agape, còn có ba từ khác thư
 Bốn từ này xuất hiện trong cách C.S. Lewis phân tích tình yêu trong cuốn _The Four Loves_.
 
 
-![image.png](/images/blog/c8d5a550a895e8a0b71aa98f7e176a76.png)
+![image.png](/images/blog/81be3b932c6586b1880dbff2bced88b6.png)
 
 
 # C.S. LEWIS VÀ BỐN LOẠI TÌNH YÊU
@@ -250,7 +250,7 @@ Và trong số những điều Lewis viết về Agape, có một đoạn khiế
 
 > "There is no safe investment. To love at all is to be vulnerable. Love anything, and your heart will certainly be wrung and possibly be broken."
 
-![image.png](/images/blog/e0881e5e864d591a7d1403a667b1ca9d.png)
+![image.png](/images/blog/9cb7d335a2927a96a5270d2cfe900fc1.png)
 
 
 Lewis tiếp tục nói rằng nếu muốn giữ trái tim mình hoàn toàn nguyên vẹn, cách an toàn nhất là không trao nó cho bất kỳ ai. Hãy bọc nó lại bằng những sở thích, những tiện nghi nhỏ và sự ích kỷ của chính mình.
@@ -268,7 +268,7 @@ Tình yêu không phải là một khoản đầu tư an toàn. Nếu yêu một
 Nhưng có lẽ điều ngược lại còn đáng sợ hơn: sống cả đời chỉ để bảo vệ mình khỏi khả năng bị tổn thương, đến mức không còn để bất kỳ ai hay bất kỳ điều gì thực sự bước vào bên trong.
 
 
-![image.png](/images/blog/3cc38a8231a36f00e889fd58d2907dbf.png)
+![image.png](/images/blog/2ad719a966e5ea8c0b8674ce1b0962d8.png)
 
 
 Có lẽ tình yêu luôn có một phần rủi ro như vậy.

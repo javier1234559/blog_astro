@@ -90,7 +90,7 @@ Mình thấy chi tiết này khá buồn. Đôi khi, điều khiến chúng ta �
 Câu hát này khiến mình rất ấn tượng. Nếu hiểu theo nghĩa đen, tình yêu có thể khiến một người làm nên những điều phi thường, như xây dựng cả một đế chế. Đồng thời, câu hát cũng khiến mình liên tưởng trở lại hình ảnh ông lão ở đầu bài.
 
 
-![image.png](/images/blog/3332222ccb4f86c3522cc64e9a646985.png)
+![image.png](/images/blog/5cd79f6c1aef491f1e7d63e4da6cf857.png)
 
 
 Mình thích hình ảnh _một kẻ điên trở thành vị vua_ ở chỗ đó. Người khác có thể không hiểu thế giới của ông, nhưng họ cũng không thể biết hết những gì ông đã trải qua. Bên ngoài, họ chỉ thấy “một kẻ điên” trong mắt người đời vì cứ đứng chờ người đã khuất, nhưng không ai biết ông ấy đang là “một vị vua” trong vương quốc tình yêu của chính mình.
@@ -128,7 +128,7 @@ Indila từng chia sẻ rằng cô muốn âm nhạc của mình mang tính _Cin
 Indila cũng chia sẻ về tư duy âm nhạc của mình: cô luôn coi cuộc đời là những vòng lặp của sự tái sinh.
 
 
-![image.png](/images/blog/765485e886083d9cf45ab9add63c3471.png)
+![image.png](/images/blog/1a56358d2f51baee401b0226789533b1.png)
 
 
 Cô ấy coi mỗi ngày là một cuộc đời nhỏ, giống như cách mình đang nhìn nhận hiện tại. Không nhất thiết phải là một cuộc đời mới, mà có thể đơn giản là mỗi ngày, chúng ta lại có cơ hội thử sống lại một điều mình mong muốn nhất , điều mà mình đã không kịp làm trong “cuộc đời trước”.

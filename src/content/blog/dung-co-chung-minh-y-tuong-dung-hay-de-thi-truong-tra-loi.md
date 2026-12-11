@@ -12,7 +12,7 @@ categories:
     color: "purple"
   - name: "startup"
     color: "orange"
-readingTime: "22 min read"
+readingTime: "29 min read"
 ---
 Mình đang có một sản phẩm số muốn bán: 4Strand, một công cụ hỗ trợ học tiếng Anh bằng cách kết nối ChatGPT với Google Sheets. Người dùng có thể lưu từ vựng, tạo bài tập, quiz và luyện nói dựa trên dữ liệu của chính mình.
 
@@ -26,7 +26,7 @@ Ban đầu, mình khá hào hứng với ý tưởng này. Nhưng khi bắt đ�
 Càng tìm hiểu thị trường, mình càng nhìn thấy những lỗ hổng trong 4Strand.
 
 
-![image.png](/images/blog/f6ca7c558a80d075108e6dce6b87ce3f.png)
+![image.png](/images/blog/860397af46230602489f6e093953493e.png)
 
 
 **Đầu tiên là khả năng bị sao chép.**
@@ -74,7 +74,7 @@ Thay vì dành nhiều tháng xây dựng một sản phẩm hoàn chỉnh rồi
 Con số này là 7.000 lượt đăng ký chờ, không phải 7.000 USD doanh thu hay 7.000 khách hàng trả tiền.
 
 
-![image.png](/images/blog/eed91880ce1ddf6732c64b9f365dac9d.png)
+![image.png](/images/blog/6b7803aa46832da83f308d04ecd83715.png)
 
 
 Điều khiến mình chú ý không chỉ là con số đó, mà là cách một founder có thể sử dụng một thử nghiệm tương đối đơn giản để kiểm tra sự quan tâm của thị trường trước khi đầu tư nhiều nguồn lực vào sản phẩm.
@@ -86,7 +86,7 @@ Nhưng không phải lúc nào một ý tưởng chưa được thị trường 
 Mình nhớ đến một câu chuyện khác về Sam Altman và startup đầu tiên của ông, **Loopt**.
 
 
-![image.png](/images/blog/963e0c5585a3ce8a7dab91418b123722.png)
+![image.png](/images/blog/44223cd3de377934fce73fbc51e2ddcb.png)
 
 
 Ra mắt năm 2005, Loopt là một ứng dụng cho phép người dùng chia sẻ vị trí và tìm bạn bè ở gần mình. Nghe có vẻ khá quen thuộc với chúng ta ngày nay, nhưng vào thời điểm đó, smartphone và GPS vẫn chưa phổ biến. Việc chia sẻ vị trí cũng chưa phải một thói quen thông thường của người dùng.
@@ -270,28 +270,136 @@ Thay vì chỉ hỏi mọi người có thích ý tưởng hay không, chiến d
 Founder và đội ngũ trò chuyện với khách hàng, tìm hiểu cách họ làm việc, những vấn đề họ gặp phải và lý do họ cần sản phẩm. Từ đó, họ có thể nhận ra những điểm chưa hợp lý trong trải nghiệm.
 
 
-**Kết quả:** Những hiểu biết từ quá trình onboarding trực tiếp được sử dụng để cải thiện trải nghiệm và xây dựng quy trình onboarding tốt hơn.
+**Kết quả:** Rahul Vohra và đội ngũ đã trực tiếp onboarding những khách hàng đầu tiên. Quá trình này giúp họ phát hiện lỗi, thu thập yêu cầu tính năng và cải thiện sản phẩm. Theo chia sẻ của đội ngũ, họ từng chủ động giới hạn số người dùng mới được onboarding mỗi tuần để có đủ thời gian xử lý phản hồi.
 
 
 **Bài học:** Khi sản phẩm còn ở giai đoạn đầu, phục vụ thủ công một nhóm nhỏ khách hàng có thể giúp founder hiểu nhu cầu thực tế tốt hơn việc cố tự động hóa mọi thứ ngay từ đầu.
 
 
-### 4.6. Tóm tắt các chiến lược
+### 4.6. Build in Public: Pieter Levels
 
 
-Ngoài những câu chuyện trên, còn nhiều phương pháp khác mà founder có thể áp dụng tùy vào mục tiêu.
+**Cách làm:** Thay vì âm thầm phát triển sản phẩm rồi chỉ xuất hiện khi ra mắt, founder chia sẻ quá trình xây dựng công khai trên mạng xã hội. Nội dung có thể bao gồm tiến độ, tính năng mới, doanh thu, những thử nghiệm thất bại và các bài học trong quá trình phát triển.
 
 
-| Chiến lược         | Cách thực hiện                                 | Mục đích                                           |
-| ------------------ | ---------------------------------------------- | -------------------------------------------------- |
-| Build in Public    | Chia sẻ quá trình xây dựng sản phẩm            | Tạo sự quen thuộc và thu hút người quan tâm        |
-| Waitlist           | Thu thập đăng ký trước khi sản phẩm hoàn thiện | Kiểm chứng sự quan tâm                             |
-| Concierge MVP      | Trực tiếp hỗ trợ một nhóm khách hàng nhỏ       | Hiểu sâu vấn đề và nhu cầu                         |
-| Pre-sale           | Bán trước quyền truy cập sản phẩm              | Kiểm chứng khả năng chi trả                        |
-| Community-led      | Xây dựng cộng đồng quanh một vấn đề            | Tạo mối quan hệ với người dùng                     |
-| Founder-led Sales  | Founder trực tiếp trò chuyện và bán hàng       | Tìm hiểu khách hàng và có những giao dịch đầu tiên |
-| Open-source        | Chia sẻ công cụ hoặc template miễn phí         | Tạo giá trị và mở rộng khả năng tiếp cận           |
-| Product-led Growth | Để người dùng tự trải nghiệm giá trị sản phẩm  | Tăng khả năng sử dụng và duy trì                   |
+**Câu chuyện thực tế:** Pieter Levels là một trong những ví dụ nổi bật. Anh từng thực hiện thử thách xây dựng 12 startup trong 12 tháng và công khai quá trình này trên Internet.
+
+
+Với dự án Hoodmaps, anh ghi lại quá trình phát triển từ những dòng code đầu tiên đến khi có một ứng dụng hoạt động hoàn chỉnh. Anh chia sẻ quá trình đó trên Twitch và Twitter, sau đó sản phẩm được đưa lên trang đầu Reddit và thu hút hơn 300.000 lượt sử dụng.
+
+
+**Kết quả và bài học:** Việc chia sẻ công khai giúp Pieter xây dựng một nhóm người theo dõi quan tâm đến sản phẩm và hành trình của mình. Những người này có thể trở thành người dùng đầu tiên, người góp ý hoặc khách hàng cho các dự án tiếp theo.
+
+
+Build in Public không đơn thuần là đăng bài thường xuyên. Giá trị nằm ở việc biến quá trình xây dựng sản phẩm thành một kênh phân phối và tạo niềm tin theo thời gian.
+
+
+### 4.7. Community-led Growth: Notion
+
+
+**Cách làm:** Thay vì chỉ tập trung vào quảng cáo và bán sản phẩm, founder xây dựng một cộng đồng xoay quanh vấn đề mà sản phẩm giải quyết.
+
+
+Người dùng có thể chia sẻ kinh nghiệm, hướng dẫn nhau sử dụng sản phẩm, tạo tài nguyên và giúp những người mới tiếp cận dễ dàng hơn.
+
+
+**Câu chuyện thực tế:** Notion là một ví dụ đáng chú ý. Trong giai đoạn đầu, người dùng tự chia sẻ mẹo sử dụng Notion trên Twitter và Reddit, thậm chí có những người xây dựng website cộng đồng riêng về sản phẩm.
+
+
+Nhận thấy hoạt động này có tiềm năng, Notion đã đầu tư phát triển cộng đồng và hệ sinh thái template. Người dùng không chỉ sử dụng sản phẩm mà còn tạo template, chia sẻ và giới thiệu chúng cho những người khác.
+
+
+**Kết quả và bài học:** Cộng đồng dần trở thành một kênh giúp Notion thu hút người dùng mới, hỗ trợ người dùng hiện tại và thúc đẩy việc khám phá các trường hợp sử dụng mới.
+
+
+Điểm thú vị là người dùng không chỉ nhận giá trị từ sản phẩm mà còn tạo ra giá trị cho những người dùng khác. Điều này giúp cộng đồng trở thành một phần của hệ sinh thái sản phẩm.
+
+
+### 4.8. Founder-led Sales: Stripe
+
+
+**Cách làm:** Thay vì thuê đội ngũ bán hàng ngay từ đầu, founder trực tiếp tìm kiếm khách hàng, trò chuyện, giới thiệu sản phẩm và hỗ trợ họ bắt đầu sử dụng.
+
+
+Cách tiếp cận này giúp founder hiểu rõ lý do khách hàng mua hoặc từ chối sản phẩm, đồng thời nhận được phản hồi trực tiếp từ thị trường.
+
+
+**Câu chuyện thực tế:** Khi Stripe mới bắt đầu, Patrick và John Collison không chỉ gửi đường link đăng ký cho các nhà phát triển quan tâm.
+
+
+Họ thường trực tiếp đến gặp người dùng tiềm năng, thậm chí xin sử dụng laptop của họ để cài đặt Stripe ngay tại chỗ. Cách làm này sau đó được cộng đồng Y Combinator gọi là "Collison installation".
+
+
+**Kết quả và bài học:** Stripe có được những người dùng đầu tiên thông qua cách tiếp cận trực tiếp và truyền miệng. Việc tự tay cài đặt sản phẩm còn giúp hai founder quan sát những khó khăn mà nhà phát triển gặp phải trong quá trình tích hợp.
+
+
+Bài học ở đây là founder không nên vội vàng thuê người khác bán một sản phẩm mà chính mình chưa hiểu rõ cách khách hàng ra quyết định mua. Những cuộc trò chuyện bán hàng đầu tiên cũng chính là cơ hội để học về thị trường.
+
+
+### 4.9. Open-source: PostHog
+
+
+**Cách làm:** Thay vì giữ toàn bộ mã nguồn đóng và chỉ cho phép người dùng trải nghiệm qua một dịch vụ trả phí, founder công khai mã nguồn để cộng đồng có thể kiểm tra, sử dụng, tự triển khai và đóng góp cải tiến.
+
+
+Chiến lược này đặc biệt phù hợp với sản phẩm dành cho developer, khi nhóm khách hàng mục tiêu thường quan tâm đến tính minh bạch, khả năng tùy chỉnh và quyền kiểm soát dữ liệu.
+
+
+**Câu chuyện thực tế:** PostHog, nền tảng phân tích hành vi người dùng, lựa chọn phát triển theo hướng open-source và ưu tiên phiên bản self-hosted trong giai đoạn đầu.
+
+
+Founder James Hawkins chia sẻ rằng họ chọn mã nguồn mở vì muốn developer có thể kiểm tra code trước khi tự triển khai. Thay vì tập trung kiếm tiền ngay lập tức, đội ngũ ưu tiên giúp người dùng tiếp cận và sử dụng sản phẩm.
+
+
+**Kết quả:** Theo bài viết của chính PostHog, sau khi ra mắt trên Hacker News, họ đạt khoảng 300 lượt triển khai trong vài ngày. Sau đó, đội ngũ tiếp tục phát triển và đạt 1.000 người dùng trong khoảng ba tháng.
+
+
+**Bài học:** Open-source có thể trở thành một kênh phân phối mạnh nếu sản phẩm giải quyết đúng vấn đề của cộng đồng kỹ thuật. Người dùng có thể tự kiểm tra, chia sẻ và giới thiệu sản phẩm mà không cần founder thuyết phục từng người.
+
+
+Tuy nhiên, mã nguồn mở không tự động tạo ra doanh thu. Founder vẫn cần một mô hình kinh doanh phù hợp để chuyển đổi giá trị miễn phí thành doanh thu bền vững.
+
+
+### 4.10. Product-led Growth: Canva
+
+
+**Cách làm:** Thay vì phụ thuộc hoàn toàn vào đội ngũ bán hàng hoặc quảng cáo, founder tập trung tạo ra một sản phẩm đủ dễ sử dụng để người dùng có thể tự trải nghiệm giá trị ngay từ lần đầu tiên.
+
+
+Một mô hình phổ biến là Freemium: cung cấp phiên bản miễn phí với những tính năng cốt lõi, sau đó thu phí cho các tính năng nâng cao hoặc nhu cầu sử dụng chuyên sâu hơn.
+
+
+**Câu chuyện thực tế:** Canva là một ví dụ tiêu biểu. Thay vì yêu cầu người dùng phải có kỹ năng thiết kế chuyên nghiệp, Canva tập trung giúp mọi người tạo ra thiết kế bằng giao diện trực quan và các mẫu có sẵn.
+
+
+Người dùng có thể đăng ký và sử dụng phiên bản miễn phí để tạo thiết kế, chia sẻ sản phẩm và giới thiệu công cụ cho người khác.
+
+
+**Kết quả:** Theo chia sẻ của Melanie Perkins với Bessemer Venture Partners, mô hình Freemium đã giúp Canva đạt một triệu người dùng trong 18 tháng đầu tiên. Trải nghiệm miễn phí đủ hữu ích cũng tạo ra hiệu ứng truyền miệng và sự lan tỏa tự nhiên.
+
+
+**Bài học:** Khi sản phẩm có thể tự chứng minh giá trị thông qua trải nghiệm, người dùng không cần phải được thuyết phục quá nhiều trước khi sử dụng. Sản phẩm có thể trở thành một phần của chính quá trình thu hút và giữ chân khách hàng.
+
+
+Tuy nhiên, Product-led Growth không đơn giản là cung cấp sản phẩm miễn phí. Sản phẩm phải có trải nghiệm đủ tốt, thời gian nhận được giá trị đủ ngắn và lý do hợp lý để người dùng tiếp tục sử dụng hoặc nâng cấp.
+
+
+### 4.11. Tóm tắt các chiến lược
+
+
+Sau khi nhìn vào những câu chuyện trên, mình có thể tổng hợp các chiến lược thành bảng dưới đây:
+
+
+| Chiến lược         | Cách thực hiện                                     | Mục đích                                           |
+| ------------------ | -------------------------------------------------- | -------------------------------------------------- |
+| Build in Public    | Chia sẻ quá trình xây dựng sản phẩm                | Tạo sự quen thuộc và thu hút người quan tâm        |
+| Waitlist           | Thu thập đăng ký trước khi sản phẩm hoàn thiện     | Kiểm chứng sự quan tâm                             |
+| Concierge MVP      | Trực tiếp hỗ trợ một nhóm khách hàng nhỏ           | Hiểu sâu vấn đề và nhu cầu                         |
+| Pre-sale           | Bán trước quyền truy cập sản phẩm                  | Kiểm chứng khả năng chi trả                        |
+| Community-led      | Xây dựng cộng đồng quanh một vấn đề                | Tạo mối quan hệ với người dùng                     |
+| Founder-led Sales  | Founder trực tiếp tìm kiếm, trò chuyện và bán hàng | Tìm hiểu khách hàng và có những giao dịch đầu tiên |
+| Open-source        | Chia sẻ mã nguồn hoặc công cụ miễn phí             | Tạo niềm tin và mở rộng khả năng tiếp cận          |
+| Product-led Growth | Để người dùng tự trải nghiệm giá trị sản phẩm      | Tăng khả năng sử dụng, chuyển đổi và duy trì       |
 
 
 Điều mình rút ra là không có chiến lược nào tốt nhất cho tất cả mọi người. Nếu chưa ai biết đến sản phẩm, mình cần tìm cách thu hút sự chú ý. Nếu có người quan tâm nhưng chưa ai sử dụng, mình cần kiểm chứng trải nghiệm. Nếu có người dùng nhưng không ai trả tiền, mình cần xem lại giá trị thương mại.
@@ -309,7 +417,7 @@ Một bên là tâm lý người mua: điều gì khiến họ chú ý, tin tư�
 Một bên là chiến lược của founder: những hành động thực tế để tiếp cận, kiểm chứng và chuyển đổi khách hàng.
 
 
-![image.png](/images/blog/d9b1ac51ca59484f0031afdc231c4539.png)
+![image.png](/images/blog/d13c204d68e2ff49fe3b5cad0e1c5234.png)
 
 
 Khi đặt chúng cạnh nhau, mình có thể hiểu rõ hơn mỗi chiến lược đang tác động đến giai đoạn nào trong hành trình khách hàng.

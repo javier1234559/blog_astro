@@ -51,7 +51,7 @@ Bởi yêu thương, suy cho cùng, chính là sự chú ý. Là việc bạn gh
 Nhiều người đàn ông sẽ đọc đến đây và nghĩ: "Như vậy phiền phức quá." Có lẽ đúng. Yêu thương vốn dĩ cần sự nỗ lực. Nhưng điều thú vị là khi bạn thật lòng quan tâm đến một ai đó, những điều ấy không còn là nghĩa vụ. Chúng trở thành thói quen,  giống như việc mẹ bạn luôn nhớ món ăn bạn thích dù bạn chưa kịp nói, giống như việc bố bạn đổ đầy xăng vào xe bạn khi lấy xe đi ra chợ mua đồ. Chúng ta làm chỉ đơn giản vì chúng ta muốn làm .
 
 
-![image.png](/images/blog/d4ec9c6cd0dd23abd4064d6893c3a27b.png)
+![image.png](/images/blog/67d3cf6beef4a7791486d3ef89c22072.png)
 
 
 ## Nhưng còn đàn ông thì sao?
@@ -86,7 +86,7 @@ Tôi hay nghĩ đến hình ảnh một con sói đầu đàn. Khi bị thương
 Người phụ nữ ở lại thường không hiểu tại sao, và hay tự hỏi hoặc đổ lỗi rằng vì sao anh ấy lại thay đổi. Nhưng đôi khi lý do đơn giản chỉ là: họ đã cho đi rất nhiều rồi. Đến một giai đoạn nào đó, họ cũng rất cần được cảm nhận lại. Nếu người bên cạnh không mang đến đủ sự quan tâm ngược lại, thì sớm muộn gì, mối quan hệ ấy cũng khó mà đi được đường dài.
 
 
-![image.png](/images/blog/3a05cfa68d8b0e4f9c2539e00276a64b.png)
+![image.png](/images/blog/3ef14289c397f5af1be97ca785c8c5c5.png)
 
 
 ## Tình yêu sống trong những điều rất đời thường
@@ -120,7 +120,7 @@ Bây giờ, tường cửa hàng đã phai màu sơn, không còn được như 
 Hai anh chị ấy cho tôi thấy kết quả của một mối quan hệ lâu năm: không hào nhoáng, không còn như những tấm ảnh đẹp thuở ban đầu, nhưng vẫn đủ ấm để giữ nhau lại. Cuộc đời đáng quý nhất có lẽ là có một người luôn hiểu mình. Tôi tin rồi shop đó sẽ được nhiều người biết đến hơn, và họ sẽ lại sơn mới căn nhà ấy, miễn là tình yêu giữa họ vẫn đẹp như bây giờ.
 
 
-![image.png](/images/blog/9bcf02f839b54ccf94f5a570011bf896.png)
+![image.png](/images/blog/f4c110c4c82faaf369a8e5f695335df0.png)
 
 
 ## Kết

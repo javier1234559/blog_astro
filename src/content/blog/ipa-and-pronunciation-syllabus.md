@@ -109,7 +109,7 @@ IPA & PHÁT ÂM
 Có thể dựa vào bảng IPA nổi tiếng sau để dò nhanh loại âm 
 
 
-![image.png](/images/blog/c4e291516b922338054ccad29736051f.png)
+![image.png](/images/blog/a67a6f09d51c5d6180678f4463869fcb.png)
 
 
 và youtube playlist để follow
