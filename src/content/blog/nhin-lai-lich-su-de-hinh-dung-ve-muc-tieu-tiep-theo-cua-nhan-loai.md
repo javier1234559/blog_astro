@@ -51,7 +51,7 @@ Hãy thử hình dung một thế giới mà phần lớn sản phẩm chúng ta
 Muốn sản xuất nhiều hơn, cách đơn giản nhất là cần thêm người, thêm thời gian và thêm sức lao động. Một người thợ dệt có thể làm ra một lượng vải nhất định trong ngày, nhưng để tăng sản lượng, người ta cần thêm thợ và thêm máy móc thủ công. Quy mô sản xuất vì thế bị giới hạn bởi khả năng của con người.
 
 
-![image.png](/images/blog/51ea7cfa30ddf0231a250081aaa94fe8.png)
+![image.png](/images/blog/05dcdfe69e96803c8ed0e628c41b59b9.png)
 
 
 Rồi cuộc Cách mạng Công nghiệp bắt đầu xuất hiện ở Anh vào khoảng nửa sau thế kỷ 18.
@@ -78,7 +78,7 @@ Sản xuất nhiều hơn không có nhiều ý nghĩa nếu hàng hóa không t
 Ở giai đoạn tiếp theo, giao thông và kết nối bắt đầu đóng vai trò ngày càng quan trọng. Đường sắt được mở rộng, tàu hơi nước giúp vận chuyển hàng hóa trên sông và biển thuận tiện hơn. Những tuyến kênh đào, cảng biển và mạng lưới vận tải dần kết nối các khu vực kinh tế.
 
 
-![image.png](/images/blog/dd46fbf13f9b3b4739958fb3e809c702.png)
+![image.png](/images/blog/f938bec0879411b095355ffcbee21c26.png)
 
 
 Không chỉ hàng hóa, thông tin cũng bắt đầu di chuyển nhanh hơn nhờ điện báo.
@@ -105,7 +105,7 @@ Nhưng khi mạng lưới vận tải và sản xuất mở rộng, nhu cầu v�
 Máy phát điện, động cơ điện và hệ thống phân phối điện được phát triển. Cùng lúc đó, ngành luyện thép và công nghiệp hóa chất cũng tiến bộ mạnh mẽ. Điện thoại bắt đầu xuất hiện, giúp con người giao tiếp thuận tiện hơn.
 
 
-![image.png](/images/blog/8246893f2d2ac6dad7ea04c2ca296783.png)
+![image.png](/images/blog/46e419ffcb571fc47c43b62b8ea2a878.png)
 
 
 Một thay đổi đáng chú ý nằm ở cách nhà máy sử dụng năng lượng.
@@ -132,7 +132,7 @@ Khi năng lực sản xuất tiếp tục tăng lên, câu hỏi tiếp theo l�
 Ô tô, xe tải và máy bay mở ra những phương thức vận tải mới. Ngành công nghiệp dầu mỏ phát triển để cung cấp nhiên liệu cho các phương tiện và hoạt động sản xuất. Cùng lúc đó, dây chuyền lắp ráp giúp việc sản xuất hàng hóa được tổ chức theo quy mô lớn hơn.
 
 
-![image.png](/images/blog/954c1b281615bca4e04f413815b5158e.png)
+![image.png](/images/blog/ba911fba8fb825b64ca8e435627775b5.png)
 
 
 Một ví dụ dễ hình dung là ngành công nghiệp ô tô.
@@ -162,7 +162,7 @@ Sau Thế chiến thứ hai, điện tử và máy tính phát triển nhanh ch�
 Transistor ra đời, tiếp theo là mạch tích hợp và những tiến bộ trong công nghệ bán dẫn. Máy tính điện tử dần trở nên mạnh hơn, nhỏ gọn hơn và có khả năng thực hiện nhiều phép tính phức tạp.
 
 
-![image.png](/images/blog/63c5abcae9712a7b8aea20907e0ba5b5.png)
+![image.png](/images/blog/5290d0046dd4a6af4ddeb09b3a346f43.png)
 
 
 Trước đó, máy móc chủ yếu giúp con người thực hiện các công việc cơ học. Nhưng với máy tính, chúng ta bắt đầu có một loại công cụ mới có thể xử lý thông tin theo những quy tắc được lập trình.
@@ -183,7 +183,7 @@ Dù vậy, máy tính vẫn còn đắt đỏ, kích thước lớn và chủ y�
 Từ khoảng thập niên 1970, máy vi xử lý, máy tính cá nhân, hệ điều hành và phần mềm tiếp tục phát triển.
 
 
-![image.png](/images/blog/df945530153fc955749d0d1a18666c8e.png)
+![image.png](/images/blog/816338ea199d60a76b8a5af266596a25.png)
 
 
 Máy tính dần đi từ những trung tâm nghiên cứu và tổ chức lớn đến văn phòng, trường học và sau đó là gia đình. Những công việc từng phải thực hiện thủ công như tính toán, lưu trữ dữ liệu hay xử lý văn bản bắt đầu được số hóa.
@@ -216,7 +216,7 @@ Internet không còn là thứ chúng ta chỉ truy cập khi ngồi trước m�
 Cùng lúc đó, Cloud Computing phát triển, cho phép doanh nghiệp sử dụng hạ tầng tính toán và lưu trữ thông qua Internet thay vì phải tự xây dựng toàn bộ hệ thống máy chủ.
 
 
-![image.png](/images/blog/9c9b522813f608eeabb46031c0a8bb77.png)
+![image.png](/images/blog/eae3de00d57f657931320bf6b425b107.png)
 
 
 Social Media, App Economy, SaaS và thương mại điện tử cũng mở rộng nhanh chóng. Những nền tảng số kết nối hàng triệu người dùng, doanh nghiệp và nhà cung cấp dịch vụ.
@@ -243,7 +243,7 @@ Thực ra, AI không phải một công nghệ hoàn toàn mới xuất hiện v
 Nhưng những tiến bộ trong Machine Learning, Deep Learning, sức mạnh tính toán, dữ liệu và đặc biệt là các Foundation Models đã giúp AI tiến gần hơn đến những ứng dụng phổ thông.
 
 
-![image.png](/images/blog/998e183581d71fc681af03491c865371.png)
+![image.png](/images/blog/36cc19541d3d1acf63579080de0dcc07.png)
 
 
 Generative AI có thể tạo văn bản, hình ảnh, âm thanh và mã nguồn. Các mô hình ngôn ngữ lớn có thể hiểu và phản hồi những yêu cầu bằng ngôn ngữ tự nhiên. AI Copilots bắt đầu hỗ trợ con người trong nhiều công việc, còn AI Agents mở ra khả năng thực hiện nhiều tác vụ liên tiếp thay vì chỉ trả lời một câu hỏi.
@@ -291,7 +291,7 @@ Mỗi bậc là một lần con người vượt qua một giới hạn cũ và 
 Mình thử gọi cách nhìn này là **Bậc thang tiến hóa kinh tế**.
 
 
-![image.png](/images/blog/ffa8dd17a887a398993e851da6b00e2d.png)
+![image.png](/images/blog/be9ca1f467969dff4aa6952cb7b3a7ec.png)
 
 
 Đây không phải một mô hình kinh tế chính thức hay một quy luật mà mọi giai đoạn lịch sử đều phải tuân theo. Nó đơn giản là cách mình thử sắp xếp những gì đã quan sát được để nhìn thấy mối liên hệ giữa các đợt phát triển.
@@ -372,7 +372,7 @@ Mình thử đưa cả tám giai đoạn đã kể vào mô hình này. Từ cơ
 Khi đặt chúng cạnh nhau, mình có thể nhìn thấy một bức tranh tổng thể hơn về cách năng lực sản xuất và tổ chức kinh tế của con người đã thay đổi.
 
 
-![image.png](/images/blog/e3694629d82d3cdae4eff57501ac02b5.png)
+![image.png](/images/blog/eb9dfff09eef0faa35a408a1e1507c91.png)
 
 
 Một lưu ý nhỏ là các giai đoạn trong hình không phải những khoảng thời gian tách biệt tuyệt đối. Nhiều công nghệ phát triển song song, có giai đoạn chồng lấn và mỗi quốc gia cũng tiếp nhận chúng ở những thời điểm khác nhau. Chiếc bậc thang này chỉ là một cách đơn giản hóa để mình dễ quan sát những chuyển đổi lớn.

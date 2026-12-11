@@ -76,7 +76,7 @@ Có một câu nói rất nổi tiếng trong cuốn sách:
 "Con chim đấu tranh để thoát ra khỏi quả trứng. Quả trứng là thế giới. Ai muốn được sinh ra trước tiên phải phá hủy một thế giới."
 
 
-![image.png](/images/blog/aebc0292a5a3d1d110d1e1e56ee8b793.png)
+![image.png](/images/blog/757c5335c02916a6c1c54a82ad14ae1a.png)
 
 
 Mình khá thích cách diễn giải này.
@@ -115,7 +115,7 @@ Có thể Demian vốn là người dẫn đường giúp Sinclair tìm thấy c
 Bởi những điều Demian từng dạy đã trở thành một phần trong chính con người cậu.
 
 
-![image.png](/images/blog/3310e9d818fe9ef63fb25b8a4ff3b272.png)
+![image.png](/images/blog/f71c5361b16f4957e6d5596ba2eb56a4.png)
 
 
 Và khi liên hệ với MV Blood Sweat & Tears, mình càng thấy thú vị hơn.
@@ -124,7 +124,7 @@ Và khi liên hệ với MV Blood Sweat & Tears, mình càng thấy thú vị h�
 Có một chi tiết tìm được trong các bài phân tích của fan: ở đầu MV, RM xuất hiện đọc sách cho Jungkook. 
 
 
-![image.png](/images/blog/1ec8c94799a9130cda0aeefacc701a0a.png)
+![image.png](/images/blog/77dee22629d42dee4e57a3e2dd2f4c59.png)
 
 
 Một số người cho rằng hình ảnh này tượng trưng cho mối quan hệ giữa Demian và Sinclair trong tiểu thuyết – một người đóng vai trò dẫn đường, người còn lại đang trên hành trình khám phá bản thân.
@@ -160,7 +160,7 @@ Trong câu chuyện, người thổi sáo sử dụng tiếng sáo ma thuật đ
 BTS đã mượn hình ảnh này để ví mình như người thổi sáo, còn người hâm mộ là những người bị âm nhạc và hình ảnh của họ mê hoặc.
 
 
-![image.png](/images/blog/61980021e23018e13ff9c5082bb85af7.png)
+![image.png](/images/blog/2a57a947c03ab875a15fd4b0a6cbf2e6.png)
 
 
 Nhưng điều thú vị nằm ở thông điệp phía sau.
@@ -211,7 +211,7 @@ MV kể về một chàng trai cô độc, trên hành trình của mình, cậu
 Sau đó, chàng trai tiếp tục hành trình và phải đối mặt với một con rồng. Cậu chiến đấu, vượt qua nỗi sợ và cuối cùng đánh bại nó. Đến cuối câu chuyện, những giọt nước mắt của chàng trai rơi xuống chiếc áo choàng, khiến cô gái xuất hiện trở lại.
 
 
-![image.png](/images/blog/62d444f5624b01e83f85b6ba3fa3f52e.png)
+![image.png](/images/blog/05620c48a04c46a1ea6a9c01e28f7342.png)
 
 
 Nếu nhìn theo cách diễn giải phổ biến của người hâm mộ, chàng trai đại diện cho BTS, còn cô gái tượng trưng cho ARMY. Cô gái không trực tiếp chiến đấu thay chàng trai, nhưng luôn ở đó, trở thành nguồn sức mạnh giúp cậu có thể tiếp tục bước đi.
