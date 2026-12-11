@@ -50,7 +50,7 @@ Thay vì hỏi “hãy cho tôi những định nghĩa hay”, mình thử zoom 
 Từ đó mình mới bắt đầu lọc ra một vài từ mà mình nghĩ mình thực sự cần xây dựng, rồi thử định nghĩa lại chúng theo cách của riêng mình.
 
 
-![image.png](/images/blog/1ca900245df7553356412ed16d652e8e.png)
+![image.png](/images/blog/f964f76943a31adf6a01b498d584e9ed.png)
 
 
 ## 1. Can đảm
@@ -285,7 +285,7 @@ Nhưng cuối cùng thứ mình tìm được lại không phải là những c�
 Nó giống như một bộ lăng kính hơn.
 
 
-![image.png](/images/blog/f156d1b0c12bea0a75bfc8382d0013d9.png)
+![image.png](/images/blog/e0330421e45d9bb51d87aa9014a5fd1b.png)
 
 
 Khi sợ, mình có một cách khác để nhìn về **can đảm**.

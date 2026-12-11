@@ -33,7 +33,7 @@ Mình hiểu _stalemate_ là một trạng thái bế tắc, khi mọi thứ dư
 Khi ấy, cuộc sống của mình khá đơn điệu. Mọi thứ cứ lặp đi lặp lại, công việc cũng không ổn định. Mình thường nghĩ đến chuyện nếu một ngày mất việc thì sẽ thế nào, rồi lại loay hoay không biết bản thân có thể làm gì tiếp theo.
 
 
-![image.png](/images/blog/0cea85d408b9504b89c9afcc2035cf4b.png)
+![image.png](/images/blog/cf5ea583e7d95acf6d0d1bce52831e92.png)
 
 
 Mình biết mình muốn thay đổi, nhưng lại không biết phải bắt đầu từ đâu.
@@ -90,7 +90,7 @@ Tháng 7, mình chuyển ra ngoài sống.
 Những ngày đầu có khá nhiều thứ mới mẻ. Từ việc sắp xếp đồ đạc, đi chợ, nấu ăn cho đến tự giải quyết những vấn đề nhỏ trong sinh hoạt. Những việc tưởng chừng rất bình thường ấy trước đây mình không phải bận tâm quá nhiều.
 
 
-![image.png](/images/blog/9ea998d32ab41790ef0522d3e0d69712.png)
+![image.png](/images/blog/4f9885f453cc17972d31a631604a9eaa.png)
 
 
 Mình cũng gặp được những người mới. Môi trường xung quanh có năng lượng khá tích cực, mọi người thường tham gia nhiều hoạt động và sẵn sàng thử những điều khác nhau. Điều đó cũng ảnh hưởng đến mình.
@@ -111,7 +111,7 @@ _“Feet planted beneath / My compass, my transport”_
 Mình hiểu câu hát này như một lời nhắc rằng đôi khi, thứ đưa mình đến một nơi khác không phải là một phép màu hay một cơ hội từ bên ngoài. Chính đôi chân của mình mới là phương tiện để bắt đầu hành trình đó.
 
 
-![image.png](/images/blog/79e0e2189385b7914cfe40d1f4788a38.png)
+![image.png](/images/blog/9f388bc82f3279a845f8ba2bd8afda49.png)
 
 
 Mình không cần phải biết trước mọi thứ sẽ đi về đâu. Cũng không cần phải có một kế hoạch hoàn hảo. Chỉ cần có một hướng để thử và đủ can đảm để bước những bước đầu tiên.
@@ -180,13 +180,13 @@ Có một hình ảnh trong bài hát khiến mình đặc biệt ấn tượng:
 Evergreen có thể hiểu là cây thường xanh. Trong tự nhiên, cây thường xanh vẫn giữ màu xanh quanh năm, bất chấp những mùa khắc nghiệt. Chúng âm thầm lớn lên qua từng ngày, từng mùa, từ một mầm cây nhỏ bé đến khi trở thành cây đại thụ. Hình ảnh này tượng trưng cho sự bền bỉ, vươn lên bất chấp những đổi thay của hoàn cảnh và sức mạnh của những thay đổi âm thầm theo thời gian.
 
 
-![image.png](/images/blog/a0e957dd3a55dc8f92a512fc1846c272.png)
+![image.png](/images/blog/542e43a2f8a4ea8704a4cf5688a0e54f.png)
 
 
 Mình thích cách hình ảnh ấy xuất hiện trong bài hát. Những hàng cây thường xanh vẫn đứng yên ở đó, nhưng người nhìn qua khung cửa sổ lại đang trên một hành trình dịch chuyển. Một bên là sự bền bỉ, một bên là sự thay đổi. Có lẽ chính sự đối lập này khiến mình liên tưởng đến hành trình của bản thân trong 5 tháng vừa qua.
 
 
-![image.png](/images/blog/3fab559fc82d64399883da2e3f54076d.png)
+![image.png](/images/blog/f5590be135b834c6cbff812a6ad433b3.png)
 
 
 Nhìn lại, mình không nghĩ bản thân đã thay đổi hoàn toàn hay tìm được một con đường rõ ràng cho tương lai. Mình vẫn có những lúc lo lắng, hoang mang và không biết điều gì đang chờ phía trước. Nhưng có một điều đã khác: mình không còn quá ngần ngại trước những điều mới mẻ như trước đây.
@@ -201,7 +201,7 @@ Thực tế, những thay đổi trong 5 tháng qua không bắt đầu từ đi
 Từng việc một có thể chẳng đáng kể, nhưng khi nhìn lại, mình nhận ra chúng đã mở ra rất nhiều trải nghiệm mà nếu vẫn tiếp tục sống trong vòng lặp cũ, có lẽ mình sẽ không bao giờ có được.
 
 
-![image.png](/images/blog/ee66d8471653525c170f77fddbc65e82.png)
+![image.png](/images/blog/04a714d2af6eb26235f526a9861a4d51.png)
 
 
 Có lẽ mình không cần phải trở thành một con người hoàn toàn khác sau mỗi lần thay đổi. Mình chỉ muốn giữ lại sự tò mò, tinh thần dám thử và những giá trị khiến bản thân muốn tiếp tục bước đi, giống như màu xanh của những cây thường xanh vẫn còn đó qua bao mùa thay đổi.

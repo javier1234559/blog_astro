@@ -43,7 +43,7 @@ Trước khi bắt đầu, chúng ta cần chuẩn bị một vài tài khoản 
 Đối với Github cli thì cần cài thông qua Terminal. Mở giao diện Window Search tìm “PowerShell”
 
 
-![image.png](/images/blog/e6755bba3d562314aaaa2ca7887d137e.png)
+![image.png](/images/blog/8d6727f7bf92415f2051fe4a0b616057.png)
 
 
 ### Đăng nhập
@@ -65,7 +65,7 @@ gh auth login
 ```
 
 
-![image.png](/images/blog/bcbf1dcfa191148c84ea766e5dea87b1.png)
+![image.png](/images/blog/4812a19279be7ae53d9dedda742f7617.png)
 
 
 Cuối cùng kiểm tra trạng thái:
@@ -76,7 +76,7 @@ gh auth status
 ```
 
 
-![image.png](/images/blog/94a030df4db64d1f6a156f781c31415c.png)
+![image.png](/images/blog/04815ab7963201f262c81ba0083b5081.png)
 
 
 Nếu mọi thứ đã sẵn sàng, chúng ta có thể bắt đầu.
@@ -172,7 +172,7 @@ Bạn sẽ thấy những file mà Codex vừa tạo đang được lưu trên G
 **Folder → Codex → Website → GitHub**
 
 
-![image.png](/images/blog/17cf058acc35321dbc9640fcf5d29d02.png)
+![image.png](/images/blog/2e801664a01430723717314ce7e0f256.png)
 
 
 ## 5. Bắt đầu xây dựng website thật
@@ -216,7 +216,7 @@ Nếu có phần nào chưa đúng, bạn có thể tiếp tục nói cho Codex 
 **Yêu cầu → Generate → Kiểm tra → Feedback → Sửa → Kiểm tra lại.**
 
 
-![image.png](/images/blog/81ad4cdf02a29746bc3256cbabede2d4.png)
+![image.png](/images/blog/387deef27caad1cd108b04f4414aa52f.png)
 
 
 ## 6. Push website lên GitHub
@@ -239,7 +239,7 @@ Codex sẽ thực hiện các thao tác cần thiết dựa trên project hiện
 Sau đó mở repository trên GitHub và kiểm tra xem code đã được push thành công hay chưa.
 
 
-![image.png](/images/blog/926319d6db462513b2645490a8cb925d.png)
+![image.png](/images/blog/8c033309a6e5e7a0df984975f78314ea.png)
 
 
 ## 7. Publish website với GitHub Pages
@@ -272,7 +272,7 @@ Nếu website xuất hiện, vậy là xong.
 🎉 **Bạn vừa đi từ một folder trống đến một website được publish online bằng Codex.**
 
 
-![image.png](/images/blog/06f77d08b19657db4687a2e5fe56dfb0.png)
+![image.png](/images/blog/cffd4237a39f82d56a182eb6a2e391bc.png)
 
 
 ## Kết Luận
