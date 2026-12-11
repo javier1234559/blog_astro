@@ -36,7 +36,7 @@ _Tại sao tình yêu thế hệ trước thật đẹp ?_
 _Tại vì đời ông bà hư thì cùng sửa chứ không có bỏ …_
 
 
-![image.png](/images/blog/b8cc9455b2ffa4bd56855c5105831bd8.png)
+![image.png](/images/blog/149feb8ba2cc0faf39774d764bb0c056.png)
 
 
 Không phải vì tình yêu của thế hệ trước luôn đúng, cũng không phải vì họ chưa từng có những cuộc chia ly, mà bởi điều đó khiến tôi tự hỏi: liệu đôi khi chúng ta có quá nhiều lựa chọn đến mức luôn nghĩ về việc mình có thể tìm một người khác, thay vì thật sự sống với người đang ở trước mặt mình?
