@@ -16,10 +16,15 @@ dotenv.config();
 const NOTION_TOKEN = process.env.NOTION_TOKEN;
 const NOTION_DATABASE_ID = process.env.NOTION_DATABASE_ID;
 
-// Keep well under Notion's ~3 req/s average for free/plus workspaces.
-const PAGE_CONCURRENCY = Number(process.env.NOTION_PAGE_CONCURRENCY || 2);
-const MAX_RETRIES = Number(process.env.NOTION_MAX_RETRIES || 5);
+// Each pageToMarkdown issues many block requests, so keep page concurrency at 1
+// unless the workspace plan clearly allows a higher Notion rate budget.
+const PAGE_CONCURRENCY = Number(process.env.NOTION_PAGE_CONCURRENCY || 1);
+const MAX_RETRIES = Number(process.env.NOTION_MAX_RETRIES || 8);
 const BASE_RETRY_MS = Number(process.env.NOTION_RETRY_BASE_MS || 1000);
+const PAGE_GAP_MS = Number(process.env.NOTION_PAGE_GAP_MS || 350);
+
+// Shared cooldown so parallel retries don't stampede after a 429.
+let rateLimitPauseUntil = 0;
 
 if (!NOTION_TOKEN || !NOTION_DATABASE_ID) {
   throw new Error(
@@ -80,10 +85,24 @@ function getRetryDelayMs(error, attempt) {
   return expo + jitter;
 }
 
+function noteRateLimitPause(delayMs) {
+  rateLimitPauseUntil = Math.max(rateLimitPauseUntil, Date.now() + delayMs);
+}
+
+async function waitForSharedRateLimitPause() {
+  const waitMs = rateLimitPauseUntil - Date.now();
+  if (waitMs > 0) {
+    console.warn(`Shared Notion cooldown active. Waiting ${waitMs}ms...`);
+    await sleep(waitMs);
+  }
+}
+
 async function withRetry(label, fn) {
   let lastError;
 
   for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
+    await waitForSharedRateLimitPause();
+
     try {
       return await fn();
     } catch (error) {
@@ -94,6 +113,13 @@ async function withRetry(label, fn) {
       }
 
       const delayMs = getRetryDelayMs(error, attempt);
+      if (
+        isNotionClientError(error) &&
+        error.code === APIErrorCode.RateLimited
+      ) {
+        noteRateLimitPause(delayMs);
+      }
+
       console.warn(
         `Retryable error on ${label} (attempt ${attempt + 1}/${MAX_RETRIES + 1}). Waiting ${delayMs}ms...`
       );
@@ -190,6 +216,9 @@ export const extractPosts = async (response) => {
 
       console.log(`Fetching content: ${title}`);
       const content = await fetchPageContent(postInDB.id, title);
+      if (PAGE_GAP_MS > 0) {
+        await sleep(PAGE_GAP_MS);
+      }
       return buildPostFromDatabaseItem(postInDB, content);
     }
   );

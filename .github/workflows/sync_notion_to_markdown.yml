@@ -13,6 +13,9 @@ concurrency:
 jobs:
   fetch_data:
     runs-on: ubuntu-latest
+    # Default hosted limit is 6h (timeout-minutes: 360). No need to raise it.
+    # Explicit 90m is enough for ~50 pages with Notion retries, without hanging for hours.
+    timeout-minutes: 90
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -31,9 +34,10 @@ jobs:
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
-          # Stay under Notion rate limits; raise only if the workspace plan allows more
-          NOTION_PAGE_CONCURRENCY: "2"
-          NOTION_MAX_RETRIES: "5"
+          # Page fetch is sequential: each page already fans out many block API calls
+          NOTION_PAGE_CONCURRENCY: "1"
+          NOTION_MAX_RETRIES: "8"
+          NOTION_PAGE_GAP_MS: "350"
         run: corepack pnpm sync
 
       # Only reached when sync exits 0 (every Published page returned non-empty content)
