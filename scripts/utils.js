@@ -64,6 +64,14 @@ export async function clearContentDirectory() {
 }
 
 export async function generateMarkdownFile(post) {
+  const content = typeof post.content === "string" ? post.content.trim() : "";
+  if (!content) {
+    return {
+      success: false,
+      error: `Refusing to write empty content for "${post.slug || post.title}"`,
+    };
+  }
+
   // Escape special characters in strings
   const escapeString = (str) => {
     if (!str) return "";
@@ -92,7 +100,7 @@ export async function generateMarkdownFile(post) {
     `readingTime: "${post.readingTime}"`,
     "---",
     "",
-    post.content || "No content available.",
+    content,
     "",
   ]
     .filter(Boolean) // Remove null values

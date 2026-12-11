@@ -31,8 +31,12 @@ jobs:
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+          # Stay under Notion rate limits; raise only if the workspace plan allows more
+          NOTION_PAGE_CONCURRENCY: "2"
+          NOTION_MAX_RETRIES: "5"
         run: corepack pnpm sync
 
+      # Only reached when sync exits 0 (every Published page returned non-empty content)
       - name: Commit and Push changes
         run: |
           git config --global user.name "github-actions[bot]"
