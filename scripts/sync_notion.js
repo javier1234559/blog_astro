@@ -16,14 +16,20 @@ dotenv.config();
 const NOTION_TOKEN = process.env.NOTION_TOKEN;
 const NOTION_DATABASE_ID = process.env.NOTION_DATABASE_ID;
 
-// Each pageToMarkdown issues many block requests, so keep page concurrency at 1
-// unless the workspace plan clearly allows a higher Notion rate budget.
+// Page-level concurrency. Keep at 1; real limiting happens per HTTP request below.
 const PAGE_CONCURRENCY = Number(process.env.NOTION_PAGE_CONCURRENCY || 1);
-const MAX_RETRIES = Number(process.env.NOTION_MAX_RETRIES || 8);
+const MAX_RETRIES = Number(process.env.NOTION_MAX_RETRIES || 5);
 const BASE_RETRY_MS = Number(process.env.NOTION_RETRY_BASE_MS || 1000);
-const PAGE_GAP_MS = Number(process.env.NOTION_PAGE_GAP_MS || 350);
+const PAGE_GAP_MS = Number(process.env.NOTION_PAGE_GAP_MS || 200);
+// Official free/plus budget: 180 req / 60s (~3/s avg). Stay slightly under.
+const REQUESTS_PER_SECOND = Number(process.env.NOTION_REQUESTS_PER_SECOND || 2.5);
+const MIN_RATE_LIMIT_WAIT_MS = Number(
+  process.env.NOTION_MIN_RATE_LIMIT_WAIT_MS || 15000
+);
+const SDK_MAX_RETRIES = Number(process.env.NOTION_SDK_MAX_RETRIES || 5);
 
-// Shared cooldown so parallel retries don't stampede after a 429.
+// Shared cooldown so retries don't stampede after a 429.
+// Docs: avoid independent retry loops creating a second traffic spike.
 let rateLimitPauseUntil = 0;
 
 if (!NOTION_TOKEN || !NOTION_DATABASE_ID) {
@@ -32,14 +38,106 @@ if (!NOTION_TOKEN || !NOTION_DATABASE_ID) {
   );
 }
 
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function waitForSharedRateLimitPause() {
+  const waitMs = rateLimitPauseUntil - Date.now();
+  if (waitMs > 0) {
+    console.warn(`Shared Notion cooldown active. Waiting ${waitMs}ms...`);
+    await sleep(waitMs);
+  }
+}
+
+function noteRateLimitPause(delayMs) {
+  rateLimitPauseUntil = Math.max(rateLimitPauseUntil, Date.now() + delayMs);
+}
+
+/**
+ * Serialize + pace every Notion HTTP call.
+ * Notion docs: put outgoing requests through a queue so a burst does not
+ * consume the connection's full request budget.
+ * notion-to-md fans out many blocks.children calls inside one pageToMarkdown().
+ */
+function createThrottledFetch(baseFetch, requestsPerSecond) {
+  const minIntervalMs = Math.ceil(1000 / Math.max(requestsPerSecond, 0.5));
+  let chain = Promise.resolve();
+  let nextAvailableAt = 0;
+
+  return (url, init) => {
+    const run = chain.then(async () => {
+      await waitForSharedRateLimitPause();
+
+      const waitMs = Math.max(0, nextAvailableAt - Date.now());
+      if (waitMs > 0) {
+        await sleep(waitMs);
+      }
+
+      nextAvailableAt = Date.now() + minIntervalMs;
+      return baseFetch(url, init);
+    });
+
+    // Keep the queue moving even when a request fails.
+    chain = run.then(
+      () => undefined,
+      () => undefined
+    );
+    return run;
+  };
+}
+
 export const notion = new Client({
   auth: NOTION_TOKEN,
+  // SDK 5+: automatic Retry-After handling for 429 / 529
+  // https://github.com/makenotion/notion-sdk-js#automatic-retries
+  retry: {
+    maxRetries: SDK_MAX_RETRIES,
+    initialRetryDelayMs: 1000,
+    maxRetryDelayMs: 60000,
+  },
+  fetch: createThrottledFetch(
+    (...args) => fetch(...args),
+    REQUESTS_PER_SECOND
+  ),
 });
 
 const n2m = new NotionToMarkdown({ notionClient: notion });
 
-function sleep(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
+function readHeader(headers, name) {
+  if (!headers) return null;
+  if (typeof headers.get === "function") {
+    return headers.get(name);
+  }
+  return headers[name] || headers[name.toLowerCase()] || null;
+}
+
+function readRetryAfterSeconds(error) {
+  const headerValue = readHeader(error?.headers, "retry-after");
+  const fromHeader = Number(headerValue);
+  if (Number.isFinite(fromHeader) && fromHeader > 0) {
+    return fromHeader;
+  }
+
+  try {
+    const body =
+      typeof error?.body === "string" ? JSON.parse(error.body) : error?.body;
+    const fromBody = Number(body?.additional_data?.retry_after);
+    if (Number.isFinite(fromBody) && fromBody > 0) {
+      return fromBody;
+    }
+  } catch {
+    // ignore malformed bodies
+  }
+
+  return null;
+}
+
+function isRateLimitedError(error) {
+  if (isNotionClientError(error) && error.code === APIErrorCode.RateLimited) {
+    return true;
+  }
+  return error?.status === 429 || error?.statusCode === 429;
 }
 
 function isRetryableError(error) {
@@ -50,12 +148,19 @@ function isRetryableError(error) {
       error.code === APIErrorCode.RateLimited ||
       error.code === APIErrorCode.ServiceUnavailable ||
       error.code === APIErrorCode.InternalServerError ||
-      error.code === APIErrorCode.ConflictError
+      error.code === APIErrorCode.ConflictError ||
+      error.code === APIErrorCode.ServiceOverload
     );
   }
 
   const status = error.status || error.statusCode;
-  if (status === 429 || status === 502 || status === 503 || status === 504) {
+  if (
+    status === 429 ||
+    status === 502 ||
+    status === 503 ||
+    status === 504 ||
+    status === 529
+  ) {
     return true;
   }
 
@@ -64,6 +169,7 @@ function isRetryableError(error) {
     message.includes("rate_limited") ||
     message.includes("rate limit") ||
     message.includes("too many requests") ||
+    message.includes("service_overload") ||
     message.includes("econnreset") ||
     message.includes("etimedout") ||
     message.includes("socket hang up")
@@ -71,30 +177,18 @@ function isRetryableError(error) {
 }
 
 function getRetryDelayMs(error, attempt) {
-  const retryAfterHeader =
-    error?.headers?.["retry-after"] || error?.headers?.get?.("retry-after");
-  const retryAfterSeconds = Number(retryAfterHeader);
-
-  if (Number.isFinite(retryAfterSeconds) && retryAfterSeconds > 0) {
-    return retryAfterSeconds * 1000;
-  }
-
-  // Exponential backoff with light jitter
+  const retryAfterSeconds = readRetryAfterSeconds(error);
+  const fromRetryAfter =
+    retryAfterSeconds != null ? retryAfterSeconds * 1000 : 0;
   const expo = BASE_RETRY_MS * 2 ** attempt;
   const jitter = Math.floor(Math.random() * 250);
-  return expo + jitter;
-}
 
-function noteRateLimitPause(delayMs) {
-  rateLimitPauseUntil = Math.max(rateLimitPauseUntil, Date.now() + delayMs);
-}
-
-async function waitForSharedRateLimitPause() {
-  const waitMs = rateLimitPauseUntil - Date.now();
-  if (waitMs > 0) {
-    console.warn(`Shared Notion cooldown active. Waiting ${waitMs}ms...`);
-    await sleep(waitMs);
+  // Never resume a large pageToMarkdown burst after only ~1s.
+  if (isRateLimitedError(error)) {
+    return Math.max(fromRetryAfter, expo, MIN_RATE_LIMIT_WAIT_MS) + jitter;
   }
+
+  return Math.max(fromRetryAfter, expo) + jitter;
 }
 
 async function withRetry(label, fn) {
@@ -113,10 +207,7 @@ async function withRetry(label, fn) {
       }
 
       const delayMs = getRetryDelayMs(error, attempt);
-      if (
-        isNotionClientError(error) &&
-        error.code === APIErrorCode.RateLimited
-      ) {
+      if (isRateLimitedError(error)) {
         noteRateLimitPause(delayMs);
       }
 
@@ -147,6 +238,35 @@ async function mapWithConcurrency(items, concurrency, mapper) {
   );
   await Promise.all(workers);
   return results;
+}
+
+/**
+ * SDK 5 / API 2025-09-03: databases.query -> dataSources.query.
+ * Discover data_source_id from the database container first.
+ * https://developers.notion.com/guides/get-started/upgrade-guide-2025-09-03
+ */
+async function resolveDataSourceId(databaseId) {
+  const database = await withRetry("databases.retrieve", () =>
+    notion.databases.retrieve({ database_id: databaseId })
+  );
+
+  const dataSources = database.data_sources || [];
+  if (!dataSources.length) {
+    throw new Error(
+      `Database ${databaseId} has no data_sources. Share the database with the integration and confirm API version supports data sources.`
+    );
+  }
+
+  if (dataSources.length > 1) {
+    console.warn(
+      `Database has ${dataSources.length} data sources; using the first ("${dataSources[0].name || dataSources[0].id}").`
+    );
+  }
+
+  console.log(
+    `Resolved data_source_id=${dataSources[0].id} from database_id=${databaseId}`
+  );
+  return dataSources[0].id;
 }
 
 async function fetchPageContent(pageId, title = pageId) {
@@ -228,13 +348,14 @@ export const extractPosts = async (response) => {
 
 export async function getListPost() {
   const databaseId = process.env.NOTION_DATABASE_ID || "";
+  const dataSourceId = await resolveDataSourceId(databaseId);
   const posts = [];
   let cursor;
 
   do {
-    const response = await withRetry("databases.query", () =>
-      notion.databases.query({
-        database_id: databaseId,
+    const response = await withRetry("dataSources.query", () =>
+      notion.dataSources.query({
+        data_source_id: dataSourceId,
         filter: {
           property: "Status",
           status: {
@@ -253,8 +374,11 @@ export async function getListPost() {
 }
 
 async function main() {
+  console.log(
+    `Notion sync starting (sdkRetry=${SDK_MAX_RETRIES}, pageConcurrency=${PAGE_CONCURRENCY}, req/s=${REQUESTS_PER_SECOND}, min429wait=${MIN_RATE_LIMIT_WAIT_MS}ms)`
+  );
+
   // Fetch first. Only clear + write after every Published page has real content.
-  // A failed sync must not wipe previously good markdown.
   const posts = await getListPost();
   console.log(`Fetched ${posts.length} posts with content. Writing files...`);
 

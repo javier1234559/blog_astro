@@ -27,7 +27,7 @@
     "@astrojs/tailwind": "^5.1.4",
     "@astrojs/vercel": "^8.0.2",
     "@markdoc/markdoc": "^0.2.1",
-    "@notionhq/client": "^2.2.16",
+    "@notionhq/client": "^5.35.0",
     "@radix-ui/react-slot": "^1.1.1",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",

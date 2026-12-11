@@ -34,10 +34,13 @@ jobs:
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
-          # Page fetch is sequential: each page already fans out many block API calls
+          # Docs-aligned: queue HTTP calls + SDK Retry-After + page concurrency 1
           NOTION_PAGE_CONCURRENCY: "1"
-          NOTION_MAX_RETRIES: "8"
-          NOTION_PAGE_GAP_MS: "350"
+          NOTION_REQUESTS_PER_SECOND: "2.5"
+          NOTION_SDK_MAX_RETRIES: "5"
+          NOTION_MAX_RETRIES: "5"
+          NOTION_MIN_RATE_LIMIT_WAIT_MS: "15000"
+          NOTION_PAGE_GAP_MS: "200"
         run: corepack pnpm sync
 
       # Only reached when sync exits 0 (every Published page returned non-empty content)
