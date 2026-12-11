@@ -14,7 +14,6 @@ categories:
     color: "red"
 readingTime: "4 min read"
 ---
-
 Không phải vì tôi nghĩ tình yêu ngày trước đẹp hơn, mà vì tôi nhận ra mình không muốn lúc nào cũng yêu trong tâm thế phải giữ lại một phần để phòng khi người ấy rời đi.
 
 
@@ -36,7 +35,7 @@ _Tại sao tình yêu thế hệ trước thật đẹp ?_
 _Tại vì đời ông bà hư thì cùng sửa chứ không có bỏ …_
 
 
-![image.png](/images/blog/3ceaee514a0d116c1112186a90759dd6.png)
+![image.png](/images/blog/08abe64cdeffed208f61402e1980dd7f.png)
 
 
 Không phải vì tình yêu của thế hệ trước luôn đúng, cũng không phải vì họ chưa từng có những cuộc chia ly, mà bởi điều đó khiến tôi tự hỏi: liệu đôi khi chúng ta có quá nhiều lựa chọn đến mức luôn nghĩ về việc mình có thể tìm một người khác, thay vì thật sự sống với người đang ở trước mặt mình?
@@ -58,4 +57,3 @@ Yêu hết mình không có nghĩa là đánh mất bản thân. Cũng không c�
 
 
 Nó chỉ có nghĩa là khi còn ở bên nhau, ta đủ can đảm để sống thật với tình cảm của mình, đủ rộng lòng để tôn trọng lựa chọn của người kia, và đủ bình thản để chấp nhận rằng có những tình yêu dù đã trao đi tất cả, cuối cùng vẫn không thuộc về mình.
-

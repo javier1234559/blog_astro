@@ -12,7 +12,6 @@ categories:
     color: "purple"
 readingTime: "13 min read"
 ---
-
 Gần đây, tôi bắt đầu tò mò về những dự đoán kinh tế trong vài năm tới. Đặc biệt là khi nhìn vào thị trường AI hiện tại.
 
 
@@ -84,7 +83,7 @@ Tháng 1/2001, Amazon cắt giảm khoảng 1.300 nhân viên, tương đương 
 Điều đáng chú ý là doanh thu Amazon vẫn tăng trong năm 2001, nhưng công ty vẫn ghi nhận khoản lỗ lớn. Họ không lập tức trở thành một doanh nghiệp có lợi nhuận ổn định. Thay vào đó, Amazon phải tiếp tục điều chỉnh và xây dựng hoạt động kinh doanh bền vững hơn.
 
 
-![file-7e7c5f1c1dc85506150d0a03ab096e96.png](/images/blog/60fea640b61b3cc0ad332005d74fed4f.png)
+![file-7e7c5f1c1dc85506150d0a03ab096e96.png](/images/blog/4d80a4b4947d611fe05788e1ea5afaa9.png)
 
 
 Sau này, Amazon tiếp tục phát triển Marketplace và xây dựng AWS, trở thành những mảng kinh doanh quan trọng của công ty.
@@ -111,7 +110,7 @@ Sản phẩm có giá trị, nhưng làm thế nào để kiếm tiền từ nó
 Năm 2000, Google ra mắt AdWords, cho phép doanh nghiệp trả tiền để quảng cáo xuất hiện bên cạnh kết quả tìm kiếm. Thay vì chỉ tạo ra một công cụ hữu ích, Google tìm được cách kết nối nhu cầu tìm kiếm của người dùng với nhu cầu quảng cáo của doanh nghiệp.
 
 
-![file-811e811ab03cdac603ed8ccedb8dca18.png](/images/blog/6113bb265521eff7ffdca76a8c06ca4e.png)
+![file-811e811ab03cdac603ed8ccedb8dca18.png](/images/blog/2e2695e18179db72b983e90640024ab0.png)
 
 
 Năm 2001, Google bắt đầu có lợi nhuận và tiếp tục phát triển sau khi bong bóng Dot-com vỡ. Công ty IPO vào năm 2004.
@@ -156,7 +155,7 @@ Tôi nghĩ có thể nhìn tình huống này qua hai nhóm người.
 Họ không nhất thiết phải giàu có. Nhưng họ có một khoản tiền dự phòng, không mang quá nhiều khoản nợ và không đặt toàn bộ tài chính vào một loại tài sản.
 
 
-![image.png](/images/blog/0b747b0763ebc8aab7e7b82c793937e6.png)
+![image.png](/images/blog/00504abc747a11c6db5312c5a4b399a3.png)
 
 
 Khi mất việc hoặc thu nhập giảm, họ vẫn có thời gian để tìm công việc mới mà không phải lập tức bán tài sản hay vay tiền để trang trải cuộc sống.
@@ -168,7 +167,7 @@ Khi mất việc hoặc thu nhập giảm, họ vẫn có thời gian để tìm
 Hãy tưởng tượng một người vẫn giữ được công việc, có một khoản tiết kiệm và không bị áp lực nợ lớn. Khi thị trường thay đổi, họ có thể dành thời gian học kỹ năng mới, tìm cơ hội việc làm hoặc bắt đầu một công việc kinh doanh nhỏ.
 
 
-![image.png](/images/blog/1303d91a709289134250f314152af8b7.png)
+![image.png](/images/blog/5bb16b744b4fae84f76f9a63fb969ed1.png)
 
 
 Trong khi một số người buộc phải thu hẹp mọi thứ để tồn tại, người khác vẫn có đủ nguồn lực để thử nghiệm và xây dựng những thứ mới.
@@ -244,4 +243,3 @@ Tôi không muốn chỉ chuẩn bị để giữ những gì mình đang có. T
 
 
 **Bởi vì mình không thể kiểm soát khi nào bong bóng vỡ, nhưng có thể chủ động chuẩn bị để không bị nó cuốn đi.**
-

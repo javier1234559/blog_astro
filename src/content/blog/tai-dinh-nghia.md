@@ -14,7 +14,6 @@ categories:
     color: "brown"
 readingTime: "13 min read"
 ---
-
 Dạo gần đây cuộc sống của mình dần thay đổi khi mình hiểu một định nghĩa khác về **can đảm**. Hôm nay mình lại vô tình thấy một cách định nghĩa khác về **tự tin**.
 
 
@@ -50,7 +49,7 @@ Thay vì hỏi “hãy cho tôi những định nghĩa hay”, mình thử zoom 
 Từ đó mình mới bắt đầu lọc ra một vài từ mà mình nghĩ mình thực sự cần xây dựng, rồi thử định nghĩa lại chúng theo cách của riêng mình.
 
 
-![image.png](/images/blog/ddbfbc16a6e805ce86aa7e312f0b32c5.png)
+![image.png](/images/blog/ae18957591918c3e9d1bf2ca576b7bca.png)
 
 
 ## 1. Can đảm
@@ -285,7 +284,7 @@ Nhưng cuối cùng thứ mình tìm được lại không phải là những c�
 Nó giống như một bộ lăng kính hơn.
 
 
-![image.png](/images/blog/663f308c2126d631a1a360fa2a20b50a.png)
+![image.png](/images/blog/41c9f4f65dd8811c97c335e2f8babe34.png)
 
 
 Khi sợ, mình có một cách khác để nhìn về **can đảm**.
@@ -334,4 +333,3 @@ Không phải để tìm ra những định nghĩa hoàn hảo.
 
 
 Mà để thử tìm những cách nhìn phù hợp hơn với con người mình đang trở thành.
-

@@ -14,7 +14,6 @@ categories:
     color: "brown"
 readingTime: "9 min read"
 ---
-
 Hôm nay, mình tình cờ xem được một video Reel nói về _Secretary Problem_, hay còn gọi là bài toán thư ký. Điều khiến mình chú ý là một bài toán xác suất có thể đưa ra một chiến lược giúp chúng ta tăng cơ hội lựa chọn được ứng viên tốt nhất, ngay cả khi không thể biết trước tương lai.
 
 
@@ -72,13 +71,13 @@ Câu hỏi cần giải quyết là: nên chọn (r) bằng bao nhiêu để (P(
 Công thức xác suất của chiến lược là:
 
 
-![image.png](/images/blog/0ad9f131cdb8cc2d73fb9ab1945bfad8.png)
+![image.png](/images/blog/3a6fe1157a81e3e1223f5ca02ef52627.png)
 
 
 Công thức trông khá phức tạp, nhưng có thể hiểu đơn giản qua từng phần:
 
 
-![image.png](/images/blog/888ad28a57e97c286b0f3d97a6594fa5.png)
+![image.png](/images/blog/9de7f07a67c0c78fb2ee73fdbca081ec.png)
 
 
 Nói cách khác, công thức này cộng các trường hợp có thể giúp chúng ta chọn đúng người giỏi nhất để tính ra xác suất thành công chung.
@@ -90,7 +89,7 @@ Nói cách khác, công thức này cộng các trường hợp có thể giúp 
 Khi số ứng viên đủ lớn, ta có thể dùng tích phân để xấp xỉ tổng trong công thức. Đây là cách chuyển một phép cộng nhiều số hạng thành một biểu thức gọn hơn.
 
 
-![image.png](/images/blog/76852d067cc982a68bb6fbe73b3afd18.png)
+![image.png](/images/blog/3b163a44dc977d9f1ac56b7bd7dde668.png)
 
 
 Tức là khoảng **36,8%, thường được làm tròn thành 37%**.
@@ -161,4 +160,3 @@ Dĩ nhiên, một mô hình chỉ hữu ích khi những giả định của nó
 
 
 Đôi khi, điều đáng học không phải là mang một con số từ toán học áp vào mọi quyết định, mà là học cách đặt câu hỏi, xác định giới hạn và tìm kiếm một chiến lược có cơ sở hơn cho những lựa chọn của mình.
-

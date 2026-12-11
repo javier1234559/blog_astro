@@ -12,7 +12,6 @@ categories:
     color: "green"
 readingTime: "4 min read"
 ---
-
 Có lẽ ai rồi cũng đến giai đoạn bắt đầu tự hỏi:
 
 
@@ -143,7 +142,7 @@ nhưng cảm giác sống động đó – nó khiến mình biết rằng **mì
 “Dù nhỏ thôi, nhưng mình vẫn còn muốn sống tốt hơn hôm qua.”
 
 
-![image.png](/images/blog/2338828b1f05f5323ee2c0e5525a79d8.png)
+![image.png](/images/blog/d43ae0a2ecc03d6203f9ecb884357b52.png)
 
 
 ## **4. Bình tĩnh trước khi bão đến**
@@ -198,4 +197,3 @@ mình vẫn còn lại một điều:
 
 
 **sự bình tĩnh mà hôm nay mình đang tập để có.**
-

@@ -13,7 +13,6 @@ categories:
     color: "red"
 readingTime: "6 min read"
 ---
-
 Bạn không biết code nhưng muốn tự làm một website đơn giản để phục vụ công việc?
 
 
@@ -43,7 +42,7 @@ Trước khi bắt đầu, chúng ta cần chuẩn bị một vài tài khoản 
 Đối với Github cli thì cần cài thông qua Terminal. Mở giao diện Window Search tìm “PowerShell”
 
 
-![image.png](/images/blog/279b6e8222a35ec886a383531d2d0a05.png)
+![image.png](/images/blog/203badd8856b12b088dac1d405e02a7c.png)
 
 
 ### Đăng nhập
@@ -65,7 +64,7 @@ gh auth login
 ```
 
 
-![image.png](/images/blog/fcba9398df15060abc9d9cde14e1d55e.png)
+![image.png](/images/blog/a0e448471c89e08048cf7546eec77258.png)
 
 
 Cuối cùng kiểm tra trạng thái:
@@ -76,7 +75,7 @@ gh auth status
 ```
 
 
-![image.png](/images/blog/2c45dae9d8953b7ac97e7f580acbf065.png)
+![image.png](/images/blog/40424eca88e6ecd697763b945e45770c.png)
 
 
 Nếu mọi thứ đã sẵn sàng, chúng ta có thể bắt đầu.
@@ -172,7 +171,7 @@ Bạn sẽ thấy những file mà Codex vừa tạo đang được lưu trên G
 **Folder → Codex → Website → GitHub**
 
 
-![image.png](/images/blog/3a1d27f4e0a1462d13c46c4d5fb90346.png)
+![image.png](/images/blog/30aaf1b2e91116ef6df233d3550b709d.png)
 
 
 ## 5. Bắt đầu xây dựng website thật
@@ -216,7 +215,7 @@ Nếu có phần nào chưa đúng, bạn có thể tiếp tục nói cho Codex 
 **Yêu cầu → Generate → Kiểm tra → Feedback → Sửa → Kiểm tra lại.**
 
 
-![image.png](/images/blog/4aac087c6d50bf1f45a41e350229e965.png)
+![image.png](/images/blog/c98419a4f7e9bc70cf6f5478d7ae9c77.png)
 
 
 ## 6. Push website lên GitHub
@@ -239,7 +238,7 @@ Codex sẽ thực hiện các thao tác cần thiết dựa trên project hiện
 Sau đó mở repository trên GitHub và kiểm tra xem code đã được push thành công hay chưa.
 
 
-![image.png](/images/blog/c60ead9302347765e0cb4bdab5052a01.png)
+![image.png](/images/blog/49f0136dbf38c2be439cc082dc7ad0ed.png)
 
 
 ## 7. Publish website với GitHub Pages
@@ -272,11 +271,10 @@ Nếu website xuất hiện, vậy là xong.
 🎉 **Bạn vừa đi từ một folder trống đến một website được publish online bằng Codex.**
 
 
-![image.png](/images/blog/0e71cca5b7216384ca5546cf38be3963.png)
+![image.png](/images/blog/64e57268ef51f4db230712e5ea247784.png)
 
 
 ## Kết Luận
 
 
 Hi vọng video này sẽ có ích cho những ai muốn ứng dụng Codex để tự tạo một website phục vụ công việc. Từ những kiến thức cơ bản này, bạn có thể tiếp tục làm rất nhiều thứ khác trong công việc hằng ngày của bản thân 👍
-

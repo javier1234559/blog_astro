@@ -16,7 +16,6 @@ categories:
     color: "gray"
 readingTime: "2 min read"
 ---
-
 # Giải thích
 
 
@@ -97,5 +96,4 @@ Nghĩa là: bất kỳ request nào đến (dù là `/about`, v.v...)
 đều sẽ được **redirect nội bộ (rewrite)** về `/`, tức là file `index.html`Sau đó, **React Router** sẽ xử lý tiếp phần routing phía client.
 
 
-![image.png](/images/blog/f07f72e6ee15b124852110b56ba42207.png)
-
+![image.png](/images/blog/572f24c0e2adeda393584e2971250df6.png)

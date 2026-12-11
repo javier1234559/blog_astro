@@ -14,7 +14,6 @@ categories:
     color: "purple"
 readingTime: "11 min read"
 ---
-
 Từ giả thuyết Sapir–Whorf mà mình đã liên tưởng đến cách sử dụng AI, mình nhận ra một vấn đề: chúng ta thường hình dung nhiều hơn những gì mình có thể diễn đạt. Và để AI hiểu đúng điều mình muốn, trước hết mình cần học cách suy nghĩ và giao tiếp rõ ràng hơn.
 
 
@@ -37,7 +36,7 @@ Chúng ta vẫn có thể cảm nhận được những khác biệt ấy dù ch
 Giả thuyết này cũng truyền cảm hứng cho bộ phim khoa học viễn tưởng nổi tiếng _Arrival_ (2016), kể về nỗ lực giải mã hệ thống chữ viết hình tròn của người ngoài hành tinh,  một nhiệm vụ có thể quyết định liệu nhân loại sẽ tìm được cách giao tiếp hay đẩy thế giới đến bờ vực chiến tranh.
 
 
-![image.png](/images/blog/c588d2c145f08190fb5a9843d1e31cb9.png)
+![image.png](/images/blog/927efed747ac7bd3db11ff0caed93803.png)
 
 
 ## VÀI BÀI HỌC NHỎ TỪ MỘT VIDEO CHIA SẺ VỀ GIẢ THUYẾT NÀY
@@ -114,7 +113,7 @@ Khi giải thích vấn đề cho chính mình bằng ngôn ngữ dễ hiểu, c
 Bốn bài học này không phải những nguyên lý được Sapir–Whorf trực tiếp đề xuất, nhưng chúng giúp mình suy ngẫm về cách ngôn ngữ liên hệ với khả năng tư duy và diễn đạt.
 
 
-![image.png](/images/blog/dd80580de0be2f713de4b6bbc75a1015.png)
+![image.png](/images/blog/8782221def31cf15ecc96d0aa6673351.png)
 
 
 ## KHI AI XUẤT HIỆN, KHOẢNG CÁCH GIỮA Ý TƯỞNG VÀ NGÔN NGỮ TRỞ NÊN RÕ RÀNG HƠN
@@ -207,4 +206,3 @@ Có lẽ trước khi yêu cầu AI tạo ra thứ mình muốn, chúng ta vẫn
 
 
 **Mình đã thực sự hiểu điều mình muốn tạo ra hay chưa?**
-

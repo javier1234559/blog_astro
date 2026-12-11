@@ -12,7 +12,6 @@ categories:
     color: "default"
 readingTime: "2 min read"
 ---
-
 Khi làm việc trong **WSL (Windows Subsystem for Linux)**, nhiều dev đã quen gõ `code .` để mở Visual Studio Code. Nhưng nếu bạn dùng **Windsurf** thay cho VS Code, thì mặc định lệnh `code .` sẽ không chạy.
 
 
@@ -177,4 +176,3 @@ wf .
 
 
 👉 Windsurf trên Windows sẽ mở đúng project bạn đang đứng trong WSL.
-

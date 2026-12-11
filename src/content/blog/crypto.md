@@ -14,7 +14,6 @@ categories:
     color: "blue"
 readingTime: "28 min read"
 ---
-
 ## 1. Tiền tệ và lòng tin
 
 
@@ -36,7 +35,7 @@ Nhưng tiền không chỉ là giấy bạc hay kim loại. Bản chất của n
 Nói cách khác, tiền là công cụ giúp con người trao đổi giá trị, còn lòng tin là một phần quan trọng giúp công cụ đó hoạt động.
 
 
-![image.png](/images/blog/b2e94e896a0a6d74d995c89e6ad303bf.png)
+![image.png](/images/blog/511c71f0c88a3dedb2a16d355b3e6d22.png)
 
 
 ### Tiền hiện đại hoạt động như thế nào?
@@ -81,7 +80,7 @@ Hãy tưởng tượng nếu một quốc gia rơi vào khủng hoảng nghiêm 
 Điều này không có nghĩa chính phủ có thể tùy ý thay đổi giá trị tiền mà không chịu hậu quả. Các thể chế, chính sách và điều kiện kinh tế tạo ra những giới hạn thực tế. Tuy nhiên, lịch sử cho thấy niềm tin vào tiền tệ có thể suy yếu và sức mua của đồng tiền có thể giảm mạnh.
 
 
-![image.png](/images/blog/1521e0b726f524b7449986f473d18dc8.png)
+![image.png](/images/blog/5fb3183dc7528bdc4f5d6dde379e49e8.png)
 
 
 ### Nếu không cần một tổ chức trung tâm thì sao?
@@ -99,7 +98,7 @@ Vậy có cách nào để nhiều người cùng sử dụng một hệ thống
 Để hiểu vì sao ý tưởng này đặc biệt, hãy bắt đầu từ một tình huống rất nhỏ: năm người bạn và một cuốn sổ ghi chép tiền ăn vặt.
 
 
-![image.png](/images/blog/5e55de8d55fac2ac90107c75c3b56630.png)
+![image.png](/images/blog/44537e1c44200f5bad034b2aa9c24333.png)
 
 
 ## 2. Câu chuyện năm người bạn và cuốn sổ giao dịch
@@ -290,7 +289,7 @@ Cả nhóm quyết định rằng mỗi trang sổ sẽ có một cấu trúc ch
 Để dễ hình dung, cả nhóm tưởng tượng rằng những thông tin này được tổng hợp thành một con số trung bình. Con số đó chỉ là cách đơn giản hóa trong câu chuyện, giúp họ có một thông tin đầu vào để thiết lập điều kiện cho trang sổ.
 
 
-![image.png](/images/blog/994b5fcab0d3a4625f054c9e15db793f.png)
+![image.png](/images/blog/85192e677e5c8b913aa5868bebdea9e5.png)
 
 
 Cả nhóm còn có một chiếc ổ khóa thông minh. Muốn chốt trang sổ, mọi người phải tìm được một kết quả phù hợp với điều kiện của chiếc khóa.
@@ -321,7 +320,7 @@ Nếu ai đó muốn sửa một trang sổ cũ, họ không chỉ phải thay �
 Đây chính là mô hình giúp chúng ta hình dung những ý tưởng cốt lõi của Bitcoin: gom giao dịch, tìm kết quả hợp lệ, kiểm tra trang sổ và liên kết lịch sử.
 
 
-![image.png](/images/blog/249f79862715dc51c6b8bffd25858ff1.png)
+![image.png](/images/blog/b9b3176ccd3c2987cb8949ef01890108.png)
 
 
 Tất nhiên, đây chỉ là một mô hình đơn giản. Bitcoin không dùng số trung bình hay xúc xắc thật. Trong thực tế, thợ đào liên tục thay đổi dữ liệu đầu vào để tính hash, còn các node kiểm tra block bằng những quy tắc chung của giao thức.
@@ -435,7 +434,7 @@ Thợ đào cứ thử liên tục. Nếu hash chưa đạt Target, họ thử t
 Độ khó đào được điều chỉnh định kỳ để thời gian tạo block trung bình của toàn mạng hướng tới khoảng 10 phút. Đây là thời gian trung bình, không phải lịch đóng sổ cố định.
 
 
-![image.png](/images/blog/4cc56132def09d1560498189e7708716.png)
+![image.png](/images/blog/c2d0b469bef5b85149351a2256e58326.png)
 
 
 ### Các node kiểm tra block như thế nào?
@@ -581,4 +580,3 @@ Crypto không giải quyết được mọi vấn đề, cũng không chắc ch�
 
 
 Có lẽ, đó mới là điều thú vị nhất khi tìm hiểu crypto.
-

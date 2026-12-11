@@ -12,7 +12,6 @@ categories:
     color: "green"
 readingTime: "5 min read"
 ---
-
 Nếu bạn thường xuyên lướt TikTok thời gian gần đây, chắc chắn bạn đã từng ít nhất một lần nổi da gà trước giai điệu ma mị của ca khúc **Tinh Vệ (精卫)** kết hợp với đoạn voice-off đầy cay đắng: 
 
 > _Cái gọi là 'cầu mà không được' trên thế gian này, chẳng qua đều do lòng người tựa vực không đáy..."_.
@@ -40,7 +39,7 @@ Trong thần thoại, Tinh Vệ là biểu tượng của ý chí bất khuất.
 Bài hát gửi gắm một thông điệp nhân sinh cay đắng: Trong cuộc sống, có những lúc sự kiên trì không đem lại quả ngọt, mà nó chỉ là sợi dây xích trói buộc chúng ta vào những tổn thương không lối thoát.
 
 
-![image.png](/images/blog/e4bf8e7a9a2cde9af8e6216facadeabb.png)
+![image.png](/images/blog/de230027fb8f9d7e044ee641f30216eb.png)
 
 
 ## **2. Lòng Người Tựa Vực Sâu Khó Lấp Đầy Hơn Cả Biển Khơi**
@@ -85,7 +84,7 @@ _"Dùng tiếng Trung của chúng ta mà nói, là tôi không đúng..."_.
 Đây chính là khoảnh khắc nhân vật hoàn toàn thức tỉnh sau những chuỗi ngày tự hành hạ bản thân.
 
 
-![image.png](/images/blog/00bea77461bc0091a7b86b7df32af788.png)
+![image.png](/images/blog/2df81d67f2d1079b4d3b3f81d76f9158.png)
 
 
 Hóa ra, Tinh Vệ đau khổ không phải vì biển quá rộng, mà vì nàng **không chịu buông bỏ tư thù**. Chúng ta đau khổ trong tình yêu không phải vì đối phương quá tàn nhẫn, mà vì chúng ta tự biến mình thành "nạn nhân cao thượng", tự xây nên một ảo tưởng rồi đắm chìm vào đó. Câu nói _"Là tôi không đúng"_ là lời tự trách, nhưng cũng là chiếc chìa khóa duy nhất để mở trói cho tâm hồn. Muốn bình yên, bắt buộc phải học cách chấp nhận và buông tay.
@@ -98,4 +97,3 @@ Nghe _Tinh Vệ_, chúng ta giật mình nhận ra bản thân cũng từng có 
 
 
 Đừng dùng cả cuộc đời để lấp một vũng lầy không đáy, hãy để dành những viên đá thanh xuân ấy để xây nên tòa lâu đài hạnh phúc cho chính bản thân mình.
-

@@ -14,7 +14,6 @@ categories:
     color: "red"
 readingTime: "13 min read"
 ---
-
 _"Hoa của Saint Laurent sẽ héo nhưng sẽ không bao giờ tàn lụi vì luôn có sự lãng mạn tưới tắm."_
 
 
@@ -42,7 +41,7 @@ Nhưng thế giới bên ngoài không phải lúc nào cũng dịu dàng với 
 Năm 17 tuổi, Yves chuyển đến Paris để theo đuổi giấc mơ thiết kế. Tài năng của ông nhanh chóng được chú ý, đặc biệt sau khi giành giải tại một cuộc thi thiết kế quốc tế. Những bản phác thảo của chàng trai trẻ lọt vào mắt xanh của Christian Dior – một trong những nhà thiết kế quyền lực nhất nước Pháp lúc bấy giờ.
 
 
-![image.png](/images/blog/e1afb46208ee765995cb6cdd3e8aaf02.png)
+![image.png](/images/blog/9cd51f2ff4835da12eae56e6e58e5e44.png)
 
 
 Và thế là, một cánh cửa lớn đã mở ra.
@@ -66,7 +65,7 @@ Hãy thử tưởng tượng cảm giác của một chàng trai trẻ, vừa b�
 Đó vừa là một vinh dự, vừa là một áp lực khổng lồ.
 
 
-![image.png](/images/blog/49aee44dd3bb6c7487c1492657312dff.png)
+![image.png](/images/blog/336d2631648f24eba8102abe3baf770a.png)
 
 
 Thế nhưng, Yves đã chứng minh rằng tài năng không phải lúc nào cũng phụ thuộc vào tuổi tác. Bộ sưu tập đầu tay Trapeze năm 1958 thành công vang dội, giúp Dior tiếp tục duy trì vị thế và đưa tên tuổi của ông trở thành hiện tượng trong giới thời trang.
@@ -105,7 +104,7 @@ Hai con người với những tính cách tưởng chừng trái ngược ấy 
 Năm 1961, với sự hỗ trợ về tài chính và kinh doanh của Pierre Bergé, nhà mốt Yves Saint Laurent chính thức được thành lập.
 
 
-![image.png](/images/blog/28ffc82f19b94a224f7fce6202490257.png)
+![image.png](/images/blog/c3e294499cca7a077b34beac86dbf414.png)
 
 
 Đây không đơn thuần là sự ra đời của một thương hiệu thời trang. Nó còn đánh dấu sự khởi đầu của một mối quan hệ cộng sinh đặc biệt: Yves sáng tạo, Pierre xây dựng nền móng để những sáng tạo ấy có thể tồn tại và phát triển.
@@ -153,7 +152,7 @@ Nổi bật nhất chính là Le Smoking – bộ tuxedo dành cho phụ nữ ra
 **Le Smoking – Khi phụ nữ không còn phải mặc theo những quy tắc do đàn ông đặt ra.**
 
 
-![image.png](/images/blog/fd9f39fa95fd5f30366dc09e16d530af.png)
+![image.png](/images/blog/60b84b31d647d434feaaa74a91cbe4be.png)
 
 
 Vào thời điểm đó, tuxedo vốn là trang phục trang trọng dành riêng cho nam giới. Việc một người phụ nữ xuất hiện trong bộ suit như vậy tại những buổi tiệc sang trọng vẫn bị xem là điều khác thường, thậm chí gây tranh cãi.
@@ -240,7 +239,7 @@ Những thiết kế của Yves vẫn tiếp tục xuất hiện trên các sàn
 Ngày nay, thương hiệu tiếp tục phát triển dưới sự dẫn dắt của những nhà thiết kế mới, trong đó có Anthony Vaccarello – người đảm nhiệm vị trí giám đốc sáng tạo từ năm 2016.
 
 
-![image.png](/images/blog/732d147616686298b7aa6f7235ea0d2e.png)
+![image.png](/images/blog/a4c461e38dd83aa9bc1c70db249bb96c.png)
 
 
 Có thể nói, thời trang luôn thay đổi. Những xu hướng từng được xem là đỉnh cao rồi cũng sẽ nhường chỗ cho những điều mới mẻ hơn. Nhưng những ý tưởng thực sự có sức ảnh hưởng lại có khả năng sống lâu hơn chính người tạo ra chúng.
@@ -258,7 +257,7 @@ Một đóa hoa không thể chống lại thời gian. Một con người cũng
 Nhưng những gì ông tạo ra vẫn còn ở đó.
 
 
-![image.png](/images/blog/c2677f67f8ae81caac9483385a2c3bb2.png)
+![image.png](/images/blog/7e6b8146e3f0e0606d8fe35e1e7c3bdc.png)
 
 
 Có Pierre Bergé, người đã cùng ông nuôi dưỡng giấc mơ ấy. Có những người phụ nữ từng khoác lên mình Le Smoking và cảm nhận được sự tự do theo một cách hoàn toàn mới. Có những thế hệ nhà thiết kế tiếp tục tìm thấy cảm hứng từ những di sản mà ông để lại.
@@ -271,4 +270,3 @@ Sau tất cả, có lẽ sự bất tử không nằm ở việc một thứ gì
 
 
 **Bởi những đóa hoa đẹp nhất không nhất thiết phải nở mãi mãi. Đôi khi, chỉ cần từng nở rực rỡ và để lại hương thơm trong ký ức của thế giới, như thế đã là một cách để bất tử.**
-

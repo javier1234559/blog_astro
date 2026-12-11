@@ -12,7 +12,6 @@ categories:
     color: "green"
 readingTime: "9 min read"
 ---
-
 Có một điều mình khá tò mò. Gần đây mình vừa xem xong một bộ phim và cảm giác như bản thân vừa học được một góc nhìn mới về cuộc sống. Không phải một kiến thức cụ thể hay một kỹ năng nào đó có thể đem ra sử dụng ngay, chỉ đơn giản là bộ phim khiến một quan niệm mà mình vốn tin trước giờ bắt đầu lung lay một chút.
 
 
@@ -140,4 +139,3 @@ _“Hmm... liệu có thật sự như vậy không?”_
 
 
 Có lẽ như vậy đã đủ rồi.
-

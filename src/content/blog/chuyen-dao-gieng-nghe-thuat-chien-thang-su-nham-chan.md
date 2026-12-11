@@ -12,7 +12,6 @@ categories:
     color: "green"
 readingTime: "6 min read"
 ---
-
 Đúng ngày sinh nhật mình, vào lúc cuối ngày khi mọi thứ đã lắng lại, mình vô tình được đề xuất một video tên "Chiến thắng sự nhàm chán". 
 
 
@@ -58,7 +57,7 @@ Ranh giới ở đây khá rõ: nếu có thông tin mới thật sự cho thấ
 Chi tiết làm mình suy nghĩ nhất: phần lớn người ta bỏ cuộc trong lúc mù, không biết mình đã đi được bao xa. Nhớ lại vài lần từng dừng, hoàn toàn có khả năng lúc đó mình đang đứng rất gần một cột mốc nào đó mà không nhìn thấy được, chỉ vì chẳng có gì báo trước.
 
 
-![image.png](/images/blog/1614e6ea7ca09442e1ee99261a4ef84b.png)
+![image.png](/images/blog/7f706c1ff6c76dc8c47466d75da382b7.png)
 
 
 ## 4. Ngưỡng chịu chán là thứ luyện được
@@ -92,4 +91,3 @@ Câu hỏi đặt ra ở đầu bài, đến giờ mình vẫn chưa trả lời
 
 
 “Giếng càng sâu, đất càng cứng,nhưng chưa từng cứng hơn cái cớ mình nghĩ ra để dừng lại “
-

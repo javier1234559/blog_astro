@@ -12,7 +12,6 @@ categories:
     color: "orange"
 readingTime: "12 min read"
 ---
-
 # Fundamental syntax
 
 
@@ -771,4 +770,3 @@ int main() {
     g.BFS(0);
 }
 ```
-

@@ -12,7 +12,6 @@ categories:
     color: "green"
 readingTime: "3 min read"
 ---
-
 **"Khi nghèo, ta học cách đứng lên. Khi giàu, ta phải học cách không quên mình từng biết đứng dậy."**
 
 
@@ -72,4 +71,3 @@ Dưới đây là những câu chuyện và lời khuyên **thấm đẫm máu v
 
 
 _"Kẻ mạnh không phải là người leo lên đỉnh núi, mà là người leo lên rồi vẫn tự đẩy mình xuống vách đá để tập leo lại từ đầu."_
-

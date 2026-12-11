@@ -12,7 +12,6 @@ categories:
     color: "green"
 readingTime: "5 min read"
 ---
-
 22 tuổi – một con số vừa chạm ngưỡng trưởng thành, vừa còn nhiều ngây ngô. Tôi hay nghĩ rằng, tuổi 22 giống như đang đứng giữa ngã ba đường: phía sau là những gì mình đã thử, đã thất bại, đã hối tiếc; phía trước là một khoảng rộng thênh thang đầy cơ hội và cả sự mơ hồ. Chính trong hành trình đó, tôi đã đúc kết cho mình những bài học nho nhỏ – những mảnh ghép giúp tôi sống có định hướng và bình thản hơn với cuộc đời.
 
 
@@ -118,4 +117,3 @@ Trong “Kim tứ đồ”  có 4 cách kiếm tiền, làm thuê, làm chủ, l
     - Học thiết kế bổ trợ cho Frontend Dev.
 
 P/s: Đây là những dòng tôi viết để nhắc chính mình: 22 tuổi, tôi không cần phải hoàn hảo, nhưng nhất định phải tiến bộ.
-

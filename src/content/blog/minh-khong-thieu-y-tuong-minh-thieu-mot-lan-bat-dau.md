@@ -12,7 +12,6 @@ categories:
     color: "green"
 readingTime: "5 min read"
 ---
-
 Dạo gần đây mình nhận ra một điều khá buồn cười về bản thân: mình có rất nhiều ý tưởng, nhiều đến mức nếu chỉ cần ý tưởng là đủ để tạo ra một thứ gì đó, có lẽ mình đã làm được rất nhiều thứ rồi. Một project mới, một sản phẩm mới, một cách học tiếng Anh mới, một hướng làm content mới, một ý tưởng automation mới, mỗi lần nghĩ đến một thứ gì đó, đầu mình lại tự động mở ra thêm hàng chục khả năng khác. Nhưng vấn đề nằm ở chỗ: mình nghĩ rất nhiều, còn bắt đầu thì rất ít.
 
 
@@ -56,4 +55,3 @@ Có lẽ lần này mình không cần tìm thêm một câu trả lời nữa. 
 
 
 **"Đừng cố tìm câu trả lời hoàn hảo rồi mới bắt đầu. Hãy bắt đầu xây dựng, vì chính hành động và thực tế sẽ trả lời những câu hỏi mà bạn đang cố tìm."**
-

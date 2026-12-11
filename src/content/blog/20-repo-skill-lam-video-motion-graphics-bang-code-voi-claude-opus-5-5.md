@@ -16,7 +16,6 @@ categories:
     color: "purple"
 readingTime: "13 min read"
 ---
-
 Vài tháng trước, muốn có một video giới thiệu sản phẩm có chữ bay, logo xoay, số liệu chạy lên… bạn gần như chỉ có hai lựa chọn: tự học After Effects, hoặc thuê người dựng.
 
 

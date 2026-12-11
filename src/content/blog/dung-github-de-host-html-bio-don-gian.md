@@ -14,7 +14,6 @@ categories:
     color: "purple"
 readingTime: "2 min read"
 ---
-
 # Github Example
 
 
@@ -83,4 +82,3 @@ Create a premium, minimalist personal bio landing page using the information abo
 
 The page should look modern, elegant, and realistic—as if it were a real personal website ready to deploy on GitHub Pages.
 ```
-

@@ -12,7 +12,6 @@ categories:
     color: "green"
 readingTime: "9 min read"
 ---
-
 Các bộ phim lấy chủ đề về thực trạng xã hội đang chạm tới nhiều người hiện nay , cái hay của những bộ phim kiểu này không cần cốt truyện quá cao siêu như có năng lực siêu nhiên hay đến một thế giới đặc biệt nào đó . Nó chỉ đơn thuần thể hiện rõ những vấn đề mà ta đang đối mặt hằng ngày , thông qua nét điện ảnh của phim đã khiến chúng ta nhìn rõ hơn về vấn đề của hơn thôi . 
 
 
@@ -62,7 +61,7 @@ Câu chuyện của Cao Chí Luỹ dù có hậu nhưng vô tình **tô hồng 
 Một trong những bình luận mà mình đã gặp được trên reddit .
 
 
-![image.png](/images/blog/eac0efcad6cc498000b02f6ef9897ee9.png)
+![image.png](/images/blog/8a15158d938d3e3f2500a559d3dd9fde.png)
 
 
 Anh bạn này chỉ ra được một số góc nhìn rằng kết phim vẫn đang cố thỏa mãn khát khao được thành công của chúng ta . Cứ cố gắng rồi sẽ tới cái kết có hậu . Nhưng liệu cuộc đời này có dễ dàng như vậy ? 
@@ -97,4 +96,3 @@ Như nhà xã hội học Zygmunt Bauman từng nói: _"Trong thế giới phi�
 
 
 Một cái kết có thể sẽ tốt hơn, Cao Chí Luỹ tự mình tạo app để "sống sót", nhưng điều này duy trì tư duy **cạnh tranh đơn lẻ**. Trong khi đó, nếu các shipper hợp tác để **đàm phán tập thể** với công ty, họ có thể đòi hỏi mức lương công bằng hơn hoặc thành lập **các hiệp hội lao động tự quản**, nơi người lao động cùng nhau đấu tranh cho quyền lợi thay vì chạy đua leo thang cá nhân. Như lời nhân vật chính: _"Khi ở đáy vực, cách duy nhất là bò lên"_ – nhưng sẽ tốt hơn nếu xã hội không để ai rơi xuống vực ngay từ đầu.
-

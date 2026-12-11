@@ -14,14 +14,13 @@ categories:
     color: "purple"
 readingTime: "7 min read"
 ---
-
 # TLDR
 
 
 Các dùng rất đơn giản chỉ cần thay đổi nội dung và chọn style vào template sau → mở 1 chat hoàn toàn mới trên gemini chọn tạo ảnh và paste prompt đầy đủ
 
 
-![image.png](/images/blog/83b7234806149a61224b641d73fdff24.png)
+![image.png](/images/blog/a0979f381126e4103d15d1dcacbcdf5c.png)
 
 
 ```json
@@ -55,7 +54,7 @@ Transform the content above into this style
 # SketchFrame Style
 
 
-![image.png](/images/blog/137b615aff350041c4d56ecfa0ce53c9.png)
+![image.png](/images/blog/05dc91edb994a6dad043ce209206af04.png)
 
 
 ```json
@@ -219,7 +218,7 @@ Tags:
 # Canvas Notes
 
 
-![image.png](/images/blog/26bc9392dc48ddeb950fbf7286c43bee.png)
+![image.png](/images/blog/cc9616847d4725d3d5420b0bc21d48e4.png)
 
 
 ```json
@@ -375,7 +374,7 @@ Tags:
 # Marker Atlas
 
 
-![image.png](/images/blog/25c065be7711842d2c37d40e6e0b71ef.png)
+![image.png](/images/blog/c20fa9a254c13e213be60fe891e0fbec.png)
 
 
 ```json
@@ -534,4 +533,3 @@ Tags:
 * Information Design
 * Marker Illustration
 ```
-

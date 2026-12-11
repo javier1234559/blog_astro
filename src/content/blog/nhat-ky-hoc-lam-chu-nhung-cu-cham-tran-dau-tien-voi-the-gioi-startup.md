@@ -14,7 +14,6 @@ categories:
     color: "default"
 readingTime: "5 min read"
 ---
-
 Trước giờ, mình vốn là người có tư duy khá truyền thống và an toàn: Cứ đi làm thuê tích lũy cho dư dả, học đủ nghề, có cái vốn lận lưng rồi mới ra kinh doanh cho chắc ăn. Mình gọi đó là kiểu "lấy mỡ nó rán nó".
 
 
@@ -69,4 +68,3 @@ Con đường thông minh để kiểm tra xem thị trường có thực sự c
 - **Nguồn lực và May mắn:** Bên cạnh một cái đầu nhạy bén, kinh doanh thành công hay thất bại còn phụ thuộc rất nhiều vào việc bạn có bao nhiêu bệ đỡ xung quanh và vận may có mỉm cười vào đúng thời điểm quyết định hay không.
 
 Nghĩ lại, tư duy "làm thuê tích vốn" của mình không hề cũ kỹ, nó là một nền tảng bền vững. Thế giới cần những gã điên rồ dám đốt tiền để tạo ra công nghệ đột phá, nhưng cũng cần cả những người thực tế để giữ cho mọi thứ an toàn. Buổi tối hôm nay thế là quá đủ cho một bài học vỡ lòng về thế giới làm chủ!
-

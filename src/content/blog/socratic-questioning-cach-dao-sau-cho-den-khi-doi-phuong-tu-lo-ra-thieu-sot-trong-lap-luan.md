@@ -12,7 +12,6 @@ categories:
     color: "green"
 readingTime: "11 min read"
 ---
-
 Có một người trong nhóm bạn mà mình khá ngại tranh luận cùng. Không phải vì người này biết quá nhiều hay thường đưa ra những lập luận quá phức tạp, mà vì cách anh ấy tranh luận khá khó chịu. Ít nhất là đối với mình lúc đầu.
 
 
@@ -176,4 +175,3 @@ Chỉ là có lẽ thay vì luôn nghĩ _“Mình nên trả lời thế nào?�
 
 
 _“Hmm... mình nên hỏi tiếp câu gì?”_
-

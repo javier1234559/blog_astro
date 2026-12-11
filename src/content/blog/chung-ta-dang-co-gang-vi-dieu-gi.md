@@ -12,7 +12,6 @@ categories:
     color: "green"
 readingTime: "6 min read"
 ---
-
 Hôm nay mình tự hỏi một câu khá thú vị.
 
 

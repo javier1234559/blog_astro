@@ -14,7 +14,6 @@ categories:
     color: "brown"
 readingTime: "13 min read"
 ---
-
 Gần đây mình để ý đến một thói quen của bản thân: mỗi khi thật sự muốn một điều gì đó, mình rất dễ tưởng tượng đến kết quả rồi “sống trước trong nó”.
 
 
@@ -142,7 +141,7 @@ Mà nằm ở việc mình có đang vô thức biến hy vọng thành dự đo
 Mình bắt đầu tìm hiểu về chuyện này và tình cờ biết đến một hình ảnh trong _Trang Tử ( một triết gia và tác gia vĩ đại của Đạo giáo thời Chiến Quốc trong lịch sử Trung Quốc )_  mà mình rất ấn tượng
 
 
-![image.png](/images/blog/0f7404f8c2e0938d32baf042ba5f06cc.png)
+![image.png](/images/blog/02751191040c0d1ef4e55641738eeab4.png)
 
 
 Trang Tử từng dùng hình ảnh trời đất như một lò rèn lớn, nơi vạn vật không ngừng biến đổi. Trong câu chuyện đó có hình ảnh một cục sắt đang được rèn. Nếu cục sắt ấy nhảy lên và nói:
@@ -467,7 +466,7 @@ Nhưng mình chỉ là một cục sắt.
 Mình không thể chỉ vì mình muốn trở thành một thanh kiếm mà bắt cả lò rèn phải thay đổi để đáp ứng mong muốn đó. Mình không thể bắt người thợ rèn phải gõ đúng những nhát búa mình muốn, hay bắt thế giới phải sắp xếp mọi thứ theo hình ảnh mà mình đã tưởng tượng.
 
 
-![image.png](/images/blog/5919dd34de4345686d932a6063914f48.png)
+![image.png](/images/blog/0a69147f816fe51e7d3a05dfe387a009.png)
 
 
 Có lẽ phải ngược lại.
@@ -501,4 +500,3 @@ Mình chỉ là một cục sắt đang ở giữa một quá trình mà mình c
 
 
 Điều mình chỉ có thể làm là hy vọng, chuẩn bị cho khả năng mình có thể kiểm soát được và cố gắng, rồi để thực tại nói cho mình biết mình sẽ trở thành gì..
-

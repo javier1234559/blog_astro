@@ -18,7 +18,6 @@ categories:
     color: "red"
 readingTime: "13 min read"
 ---
-
 Gần đây mình biết đến một khái niệm khá thú vị trong tâm lý học, đó là định luật Weber. Điều khiến mình chú ý đến nó không hẳn nằm ở bản thân định luật, mà là cách mình có thể liên hệ nó với một số trải nghiệm đã từng xảy ra trong các mối quan hệ của mình.
 
 
@@ -47,7 +46,7 @@ Hiểu đơn giản, cùng một mức thay đổi có thể dễ nhận ra tron
 Ví dụ, khi đang cầm một vật nặng 100 g, việc tăng thêm một lượng trọng lượng nhỏ có thể khiến mình nhận ra sự khác biệt. Nhưng nếu đang cầm một vật nặng 10 kg, cùng một lượng trọng lượng được thêm vào có thể gần như không tạo ra cảm giác khác biệt rõ rệt.
 
 
-![image.png](/images/blog/7bbb6e68704e37e47456db53c1017e31.png)
+![image.png](/images/blog/4b0c7fc958e8e741a9860fab648babd3.png)
 
 
 Điều này xảy ra vì khả năng nhận biết sự thay đổi của chúng ta không chỉ phụ thuộc vào mức thay đổi tuyệt đối, mà còn phụ thuộc vào mức kích thích ban đầu. Trong những điều kiện nhất định, mức thay đổi cần thiết để nhận ra sự khác biệt sẽ tăng lên cùng với cường độ ban đầu của kích thích.
@@ -161,7 +160,7 @@ Dù vậy, mình cũng không nghĩ mình cần phải phủ nhận nhu cầu đ
 Đôi khi, mình cần chấp nhận rằng có những người không phù hợp với cách mình yêu thương. Và cũng có những mối quan hệ mà dù mình cố gắng thêm bao nhiêu, sự tương hỗ vẫn không xuất hiện.
 
 
-![image.png](/images/blog/78337efedbfca2bb928cb74daca2c041.png)
+![image.png](/images/blog/685472c1fdf759e2265c15e4bfc4ac26.png)
 
 
 ## CÓ LẼ MÌNH KHÔNG CẦN TRỞ NÊN ÍT TỐT BỤNG HƠN
@@ -210,4 +209,3 @@ Và có lẽ, câu hỏi mình cần tự trả lời không còn là làm thế
 
 
 Mình vẫn chưa có câu trả lời hoàn chỉnh cho điều đó. Nhưng ít nhất, bây giờ mình hiểu rằng mình không cần phải liên tục cho đi nhiều hơn để chứng minh rằng mình xứng đáng được trân trọng.
-

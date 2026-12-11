@@ -14,7 +14,6 @@ categories:
     color: "purple"
 readingTime: "10 min read"
 ---
-
 Hôm nay, mình vô tình thấy một trang sách được chụp lại trên TikTok. Có ba câu khiến mình chú ý, đại ý rằng muốn nâng cao tỷ lệ thắng và mở ra một vũ trụ song song tốt đẹp hơn, chúng ta cần hiểu về ba loại chênh lệch: chênh lệch số phận, chênh lệch thông tin và chênh lệch nhận thức.
 
 
@@ -36,7 +35,7 @@ Mình tò mò về những ý tưởng này nên bắt đầu tìm hiểu và bi
 Con mèo Schrödinger là một thí nghiệm tư tưởng trong vật lý lượng tử. Một con mèo được đặt trong chiếc hộp kín cùng một cơ chế có thể khiến nó sống hoặc chết. Thí nghiệm này thường được dùng để minh họa cho khái niệm chồng chập lượng tử, khi một hệ thống được mô tả bằng nhiều trạng thái trước khi được quan sát.
 
 
-![image.png](/images/blog/5268f09b01739b7cca7afcec590e4ff1.png)
+![image.png](/images/blog/5f5628b9fec7c6dfaa2de152d5421f8b.png)
 
 
 Mình thấy hình ảnh này khá thú vị khi liên hệ với cuộc sống. Trước khi đưa ra một quyết định, chúng ta thường đứng trước nhiều khả năng khác nhau. Có những con đường mà mình chưa từng đi, những cơ hội mà mình chưa từng thử, và những phiên bản của bản thân mà mình chưa có cơ hội trở thành.
@@ -72,7 +71,7 @@ Trong cuộc sống, chúng ta thường muốn có một câu trả lời rõ r
 Mình nghĩ đây là một góc nhìn khá hữu ích. Không phải lúc nào cũng cần phải quyết định thật nhanh. Có những lúc, việc tiếp tục học hỏi, thử nghiệm và giữ thêm những cánh cửa mở cũng chính là một quyết định.
 
 
-![image.png](/images/blog/75e7372e4058297b6f92e6951b588f01.png)
+![image.png](/images/blog/8e7a751e7593dfbb8a654d70a423b160.png)
 
 
 **3. Xác suất và những ngã rẽ cuộc đời**
@@ -87,7 +86,7 @@ Một quyết định tốt không đồng nghĩa với việc chắc chắn s�
 Nếu chỉ đánh giá một lựa chọn dựa trên kết quả cuối cùng, chúng ta rất dễ đưa ra những kết luận sai lầm. Điều cần quan tâm không chỉ là mình đã thắng hay thua, mà còn là quyết định đó được đưa ra dựa trên những thông tin nào, mức độ rủi ro ra sao và liệu nó có hợp lý ở thời điểm ấy hay không.
 
 
-![image.png](/images/blog/d934070796e9e07f9aef914464191b53.png)
+![image.png](/images/blog/2b22865c4899ed7ea4e1bc1cac1ed875.png)
 
 
 Điều này khiến mình nghĩ rằng có lẽ nên học cách đánh giá quyết định thay vì chỉ đánh giá kết quả. Bởi nếu một phương pháp tốt nhưng chưa mang lại kết quả ngay lập tức, việc từ bỏ quá sớm có thể khiến mình bỏ lỡ những cơ hội mà chỉ cần kiên trì thêm một chút đã có thể đạt được.
@@ -114,7 +113,7 @@ Mình thấy điều này khá đúng trong việc học và làm bất cứ th�
 Mặc dù không thể kiểm soát mọi yếu tố xảy ra trong cuộc sống, chúng ta vẫn có thể chủ động gia tăng cơ hội gặp được những điều tốt đẹp bằng cách tạo ra nhiều cơ hội hơn, học hỏi, thử nghiệm và kết nối với thế giới xung quanh.
 
 
-![image.png](/images/blog/32dbc38b2e27ca313f4ac37b93467230.png)
+![image.png](/images/blog/081031b9fb8dc3d4b14d62c6f5988c83.png)
 
 
 Một người có thể không gặp may trong lần thử đầu tiên, nhưng nếu họ liên tục thử những phương án hợp lý, học từ những sai lầm và không đặt tất cả hy vọng vào một kết quả duy nhất, xác suất tìm được cơ hội phù hợp sẽ dần tăng lên.
@@ -135,7 +134,7 @@ Cuối cùng, vẫn phải có hành động.
 Mình nghĩ đây là phần quan trọng nhất, bởi đôi khi chúng ta đọc rất nhiều sách, học rất nhiều phương pháp và có thể giải thích mọi thứ khá rõ ràng, nhưng cuộc sống lại không thay đổi tương ứng.
 
 
-![image.png](/images/blog/a115ac13bd83d6e7c227ea0aec31b520.png)
+![image.png](/images/blog/fdcd645b606336b9c5930df414df3180.png)
 
 
 Một lựa chọn không cần phải hoàn hảo ngay từ đầu. Điều quan trọng có lẽ là bắt đầu, quan sát kết quả, điều chỉnh và tiếp tục. Nếu cứ chờ đến khi hiểu hết mọi thứ mới hành động, có thể chúng ta sẽ chẳng bao giờ thực sự bắt đầu.
@@ -190,4 +189,3 @@ Cuộc sống có rất nhiều ngã rẽ. Chúng ta không thể biết trướ
 
 
 Và có lẽ, một vũ trụ khác tốt đẹp hơn không bắt đầu từ một quyết định thật lớn. Nó có thể bắt đầu từ việc hôm nay mình chọn làm một điều mà trước đây mình chưa từng làm.
-
