@@ -58,7 +58,7 @@ Ranh giới ở đây khá rõ: nếu có thông tin mới thật sự cho thấ
 Chi tiết làm mình suy nghĩ nhất: phần lớn người ta bỏ cuộc trong lúc mù, không biết mình đã đi được bao xa. Nhớ lại vài lần từng dừng, hoàn toàn có khả năng lúc đó mình đang đứng rất gần một cột mốc nào đó mà không nhìn thấy được, chỉ vì chẳng có gì báo trước.
 
 
-![image.png](/images/blog/ecdb55e947aa3ab8ae364386073faa3e.png)
+![image.png](/images/blog/e68279a905934bbdd3ffaac53f8e70b2.png)
 
 
 ## 4. Ngưỡng chịu chán là thứ luyện được
